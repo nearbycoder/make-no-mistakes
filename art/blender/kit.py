@@ -11,7 +11,9 @@ COL = dict(wall="d9cfb8", trim="8c8577", wood="b98350", wood_dark="5b3520", meta
            black="1d1f23", beige="cdbf9f", fabric="3f6f78", fabric2="d9793a", leather="4a2a1e", screen="9fe0d0", art="c9a86a", paper="f5f1e6",
            leaf="4f7f3c", soil="3b2a1d", ceramic="e4572e", brass="c79a45", red="c8382b", green="3f9a5b", yellow="e8b93a", led="6fd0ff",
            led2="ffb15c", stone="8d8f90", skin="e2ab84", hair="3b2a20", hoodie="46505f", denim="3c5478", hay="d8b25a", cake="c98a3d", icing="fdf8ec",
-           lemon="f2cf3b", gold="e0ad3c", rubber="26282b", light="fff6df", bark="6b4a34", cloth="b9b2a5", glass="a9c8cf", grass="6d9b45", carpet="55707a", cloud="ffffff")
+           lemon="f2cf3b", gold="e0ad3c", rubber="26282b", light="fff6df", bark="6b4a34", cloth="b9b2a5", glass="a9c8cf", grass="6d9b45", carpet="55707a", cloud="ffffff",
+           felt="8b9384", felt_black="1b1c1e", felt_navy="33435a", felt_sage="7f9079", felt_ochre="b98a3c", felt_rust="a4553a", felt_grey="6f7376", boucle="cfc7b8", linen="d8d2c4", rug="5f6b5c",
+           enamel_sage="7f9079", enamel_ochre="b98a3c", enamel_white="ece8df", lamp="ffd9a8", light_dim="ffe6c4", led_red="ff2a18", frost="dfe6e6", marble="d9d4ca")
 
 
 def mat(n):

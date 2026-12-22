@@ -1,0 +1,19 @@
+{
+ "scan_pocket_watch_0": {
+  "cut": false,
+  "color": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "glass": true,
+  "ms": "scan_pocket_watch_0_ms.png"
+ },
+ "scan_pocket_watch_1": {
+  "cut": false,
+  "diff": "scan_pocket_watch_1_diff.jpg",
+  "nor": "scan_pocket_watch_1_nor.jpg",
+  "ms": "scan_pocket_watch_1_ms.png"
+ }
+}

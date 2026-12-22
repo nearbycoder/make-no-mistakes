@@ -1,6 +1,6 @@
 #!/bin/bash
-# Play every ending at once with the test build.   script/endings.sh [fast|shots] [ending...]     logs and pictures in .work/end
-cd "$(dirname "$0")/.."; R=$PWD; APP="$R/.work/test/Sam.app/Contents/MacOS/Make No Mistakes"; MODE=${1:-fast}; shift; ALL="paperclips pause board citation limit vibe lemon onebit sunset grass horse glazing reward deploy prologue"; mkdir -p .work/end
-for e in ${@:-$ALL}; do rm -rf .work/end/$e .work/end/$e.log; X="-seen 0"; case $e in reward|deploy) X="-seen 5";; esac; S=""; [ $MODE = shots ] && S="-shots $R/.work/end/$e -pace ${PACE:-1.1} -w 960 -h 540"
-  perl -e "alarm ${CAP:-90}; exec @ARGV" "$APP" -batchmode -ending $e -fast $X $S -limit 75 -logFile "$R/.work/end/$e.log" >/dev/null 2>&1 & done; wait
+# Play every ending with the test build, JOBS (3) at a time.   script/endings.sh [fast|shots] [ending...]     logs and pictures in .work/end
+cd "$(dirname "$0")/.."; R=$PWD; APP="${APPDIR:-$R/.work/test/Sam.app}/Contents/MacOS/Make No Mistakes"; MODE=${1:-fast}; WH=${WH:-960x540}; shift; A="paperclips pause board citation limit vibe lemon onebit sunset grass horse glazing"; B="reward deploy attention recursion turing benchmark ratings demo bubble poached unsubscribe bridge"; C="picker trolley safety fairuse tea teleop orbital anypercent sandbox openweights prologue"; ALL="$A $B $C"; case ${1:-} in A) set -- $A;; B) set -- $B;; C) set -- $C;; esac; mkdir -p .work/end
+for e in ${@:-$ALL}; do rm -rf .work/end/$e .work/end/$e.log; X="${SEEN:+-seen $SEEN}"; S=""; [ $MODE = shots ] && S="-shots $R/.work/end/$e -pace ${PACE:-1.1} -w ${WH%x*} -h ${WH#*x}"
+  nice -n 15 perl -e "alarm ${CAP:-90}; exec @ARGV" "$APP" -batchmode -ending $e -fast $X $S ${EXTRA:-} -limit 75 -logFile "$R/.work/end/$e.log" >/dev/null 2>&1 & while [ $(jobs -rp | wc -l) -ge ${JOBS:-3} ]; do sleep .3; done; done; wait
 for e in ${@:-$ALL}; do grep -h "^AUTOPILOT" .work/end/$e.log | cut -c1-${W:-420} || echo "AUTOPILOT $e: no result"; done

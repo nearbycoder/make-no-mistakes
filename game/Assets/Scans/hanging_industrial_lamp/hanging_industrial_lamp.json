@@ -1,0 +1,21 @@
+{
+ "scan_hanging_industrial_lamp_0": {
+  "cut": false,
+  "nor": "scan_hanging_industrial_lamp_0_nor.jpg",
+  "color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929,
+   1.0
+  ],
+  "rough": 0.10000000149011612,
+  "metal": 0.0,
+  "glass": true
+ },
+ "scan_hanging_industrial_lamp_1": {
+  "cut": false,
+  "diff": "scan_hanging_industrial_lamp_1_diff.jpg",
+  "nor": "scan_hanging_industrial_lamp_1_nor.jpg",
+  "ms": "scan_hanging_industrial_lamp_1_ms.png"
+ }
+}

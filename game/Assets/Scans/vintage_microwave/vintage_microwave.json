@@ -1,0 +1,14 @@
+{
+ "scan_vintage_microwave_0": {
+  "cut": true,
+  "diff": "scan_vintage_microwave_0_diff.png",
+  "nor": "scan_vintage_microwave_0_nor.jpg",
+  "ms": "scan_vintage_microwave_0_ms.png"
+ },
+ "scan_vintage_microwave_1": {
+  "cut": false,
+  "diff": "scan_vintage_microwave_1_diff.jpg",
+  "nor": "scan_vintage_microwave_1_nor.jpg",
+  "ms": "scan_vintage_microwave_1_ms.png"
+ }
+}

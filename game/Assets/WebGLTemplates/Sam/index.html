@@ -47,8 +47,10 @@ const gl = document.createElement("canvas").getContext("webgl2"); if (gl && !gl.
 gl?.getExtension("WEBGL_lose_context")?.loseContext()
 setTimeout(() => { $("t").innerHTML = "Make no<br>mistakes." }, 2600)
 canvas.addEventListener("contextmenu", e => e.preventDefault())
-createUnityInstance(canvas, config, p => { $("fill").style.width = p * 100 + "%"; $("bar").setAttribute("aria-valuenow", Math.round(p * 100)); $("say").textContent = says.filter(s => p >= s[0]).pop()[1] })
-  .then(u => { window.unity = u; $("load").classList.add("gone"); canvas.focus() })
+const bar = p => { $("fill").style.width = p * 100 + "%"; $("bar").setAttribute("aria-valuenow", Math.round(p * 100)) }, open = () => { $("load").classList.add("gone"); canvas.focus() }
+window.samWarm = p => { bar(.9 + .1 * p); $("say").textContent = "Turning the lights on, one room at a time"; if (p >= 1) open() }   // the game calls this while it draws every room once
+createUnityInstance(canvas, config, p => { bar(p * .9); $("say").textContent = says.filter(s => p >= s[0]).pop()[1] })
+  .then(u => { window.unity = u; setTimeout(open, 45000) })
   .catch(e => { $("say").innerHTML = "The game couldn't start in this browser. It needs WebGL 2 and about a gigabyte of free memory. <a href=\"../#download\">Download it instead</a>."; console.error(e) })
 </script>
 </body>

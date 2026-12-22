@@ -1,0 +1,14 @@
+{
+ "scan_vintage_radio_transceiver_0": {
+  "cut": false,
+  "diff": "scan_vintage_radio_transceiver_0_diff.jpg",
+  "nor": "scan_vintage_radio_transceiver_0_nor.jpg",
+  "ms": "scan_vintage_radio_transceiver_0_ms.png"
+ },
+ "scan_vintage_radio_transceiver_1": {
+  "cut": false,
+  "diff": "scan_vintage_radio_transceiver_1_diff.jpg",
+  "nor": "scan_vintage_radio_transceiver_1_nor.jpg",
+  "ms": "scan_vintage_radio_transceiver_1_ms.png"
+ }
+}

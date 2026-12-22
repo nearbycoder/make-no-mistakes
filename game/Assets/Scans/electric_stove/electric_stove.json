@@ -1,0 +1,14 @@
+{
+ "scan_electric_stove_0": {
+  "cut": true,
+  "diff": "scan_electric_stove_0_diff.png",
+  "nor": "scan_electric_stove_0_nor.jpg",
+  "ms": "scan_electric_stove_0_ms.png"
+ },
+ "scan_electric_stove_1": {
+  "cut": false,
+  "diff": "scan_electric_stove_1_diff.jpg",
+  "nor": "scan_electric_stove_1_nor.jpg",
+  "ms": "scan_electric_stove_1_ms.png"
+ }
+}

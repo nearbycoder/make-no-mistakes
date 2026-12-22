@@ -1,0 +1,8 @@
+{
+ "scan_moon_rock_01_0": {
+  "cut": false,
+  "diff": "scan_moon_rock_01_0_diff.jpg",
+  "nor": "scan_moon_rock_01_0_nor.jpg",
+  "ms": "scan_moon_rock_01_0_ms.png"
+ }
+}

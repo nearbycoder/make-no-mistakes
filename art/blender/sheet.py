@@ -1,7 +1,7 @@
 """Contact sheet of the props, each scaled to fit its cell."""
 import bpy, math
 from mathutils import Vector
-def render(made, path, cols=9, res=(1800, 0)):
+def render(made, path, cols=7, res=(1800, 0)):
     s = bpy.context.scene; n = len(made); rows = math.ceil(n / cols)
     for i, (k, (o, t)) in enumerate(made.items()):
         c = [Vector(v) for v in o.bound_box]; lo = Vector([min(v[a] for v in c) for a in range(3)]); hi = Vector([max(v[a] for v in c) for a in range(3)])

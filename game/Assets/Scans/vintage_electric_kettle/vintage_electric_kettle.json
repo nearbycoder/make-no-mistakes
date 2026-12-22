@@ -1,0 +1,14 @@
+{
+ "scan_vintage_electric_kettle_0": {
+  "cut": true,
+  "diff": "scan_vintage_electric_kettle_0_diff.png",
+  "nor": "scan_vintage_electric_kettle_0_nor.jpg",
+  "ms": "scan_vintage_electric_kettle_0_ms.png"
+ },
+ "scan_vintage_electric_kettle_1": {
+  "cut": false,
+  "diff": "scan_vintage_electric_kettle_1_diff.jpg",
+  "nor": "scan_vintage_electric_kettle_1_nor.jpg",
+  "ms": "scan_vintage_electric_kettle_1_ms.png"
+ }
+}

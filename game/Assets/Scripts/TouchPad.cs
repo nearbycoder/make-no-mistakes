@@ -6,8 +6,9 @@ public class TouchPad : MonoBehaviour
 {
     public Vector2 move, look; public RectTransform ring, knob; int mv = -1, lk = -1; Vector2 from; bool use; float downAt, moved;
     void OnEnable() { EnhancedTouchSupport.Enable(); }
-    void OnDisable() { EnhancedTouchSupport.Disable(); }
+    void OnDisable() { EnhancedTouchSupport.Disable(); held = use = jump = false; move = look = Vector2.zero; mv = lk = -1; }   // a thumb that was down when the menu opened is not still down
     public void Use() { use = true; }
+    public bool held, crouch; bool jump; public void Jump() => jump = true; public bool TakeJump() { var j = jump; jump = false; return j; }
     public bool TakeUse() { var u = use; use = false; return u; }
     void Update()
     {

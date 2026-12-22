@@ -1,0 +1,8 @@
+{
+ "scan_carved_wooden_plate_0": {
+  "cut": false,
+  "diff": "scan_carved_wooden_plate_0_diff.jpg",
+  "nor": "scan_carved_wooden_plate_0_nor.jpg",
+  "ms": "scan_carved_wooden_plate_0_ms.png"
+ }
+}

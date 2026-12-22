@@ -31,7 +31,8 @@ kbd { font: inherit; font-weight: 800; display: inline-grid; place-items: center
 #pano { position: absolute; inset: 0; width: 100%; height: 100% } #pano.away { opacity: 0 } #pano { transition: opacity .28s }
 .over { position: absolute; left: 0; top: 0; right: 0; padding: clamp(28px, 5vw, 64px) 0 90px; pointer-events: none; background: linear-gradient(#0b0c10b8, #0b0c1000) } .over p { padding: 10px var(--pad) 0; margin: 0; max-width: none; text-shadow: 0 1px 10px #000 }
 .tabs { pointer-events: auto; width: fit-content; max-width: 100%; padding: 14px calc(var(--pad) - 14px) 0; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none }
-.tabs button { flex: none; background: none; border: 0; padding: 10px 14px; color: #e9e4d8; border-bottom: 3px solid transparent; text-shadow: 0 1px 6px #000 } .tabs button:hover { color: #fff } .tabs [aria-current] { color: var(--amber); border-color: var(--amber) }
+.tabs button { flex: none; background: #0b0c10b8; border: 0; border-radius: 8px; padding: 9px 14px; color: #e9e4d8 } .tabs button:hover { color: #fff; background: #0b0c10 } .tabs [aria-current], .tabs [aria-current]:hover { color: #17120a; background: var(--amber); font-weight: 800 }
+@media (min-width: 761px) { .tabs { flex-wrap: wrap; gap: 7px; padding-left: var(--pad); max-width: 1060px } }
 #spots { position: absolute; inset: 0; overflow: hidden; pointer-events: none }
 .spot { position: absolute; left: 0; top: 0; pointer-events: auto; border: 0; background: none; padding: 0; width: 56px; height: 56px; margin: -28px 0 0 -28px; will-change: transform }
 .spot::before { content: ""; position: absolute; inset: 15px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 5px #0b0c1099, 0 0 26px 6px #ffb74dbb } .spot::after { content: ""; position: absolute; inset: 8px; border-radius: 50%; border: 2px solid var(--amber); animation: ping 2.2s ease-out infinite }
@@ -50,6 +51,7 @@ kbd { font: inherit; font-weight: 800; display: inline-grid; place-items: center
 
 /* the report */
 .split { display: flex; justify-content: space-between; align-items: end; gap: 24px; max-width: calc(1240px + 2 * var(--pad)) } .tally { margin: 0; padding: 0 var(--pad) 1em 0; color: var(--dim); display: flex; align-items: baseline; gap: 12px } .tally b { font: 400 clamp(80px, 11vw, 170px)/.8 var(--serif); color: var(--amber) }
+.next { padding: 0 var(--pad); margin: 18px 0 0; color: var(--dim); max-width: none } .next b { color: var(--ink) }
 #ends { list-style: none; margin: 26px 0 0; padding: 0 var(--pad); max-width: calc(1240px + 2 * var(--pad)); columns: 2; column-gap: clamp(28px, 5vw, 80px) }
 #ends li { break-inside: avoid; border-top: 1px solid #ffffff1c; padding: 14px 0 15px; display: grid; grid-template-columns: 2.2em 1fr; align-items: baseline } #ends li > b { font: 500 17px/1 var(--mono); color: var(--dim) }
 #ends button { border: 0; padding: 0; text-align: left; font: 400 26px/1.15 var(--serif); background: #000; color: transparent; border-radius: 2px; transition: background .5s, color .3s; box-shadow: 0 0 0 1px #ffffff14; justify-self: start } #ends button:hover { background: #1d1e25 }

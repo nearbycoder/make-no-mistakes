@@ -1,0 +1,19 @@
+{
+ "scan_classic_laptop_0": {
+  "cut": false,
+  "color": [
+   0.018754420801997185,
+   0.018754420801997185,
+   0.018754420801997185,
+   1.0
+  ],
+  "rough": 0.6000000238418579,
+  "metal": 0.0
+ },
+ "scan_classic_laptop_1": {
+  "cut": false,
+  "diff": "scan_classic_laptop_1_diff.jpg",
+  "nor": "scan_classic_laptop_1_nor.jpg",
+  "ms": "scan_classic_laptop_1_ms.png"
+ }
+}

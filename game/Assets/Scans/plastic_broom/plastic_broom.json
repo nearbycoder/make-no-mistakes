@@ -1,0 +1,14 @@
+{
+ "scan_plastic_broom_0": {
+  "cut": true,
+  "diff": "scan_plastic_broom_0_diff.png",
+  "nor": "scan_plastic_broom_0_nor.jpg",
+  "ms": "scan_plastic_broom_0_ms.png"
+ },
+ "scan_plastic_broom_1": {
+  "cut": false,
+  "diff": "scan_plastic_broom_1_diff.jpg",
+  "nor": "scan_plastic_broom_1_nor.jpg",
+  "ms": "scan_plastic_broom_1_ms.png"
+ }
+}

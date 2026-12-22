@@ -1,0 +1,14 @@
+{
+ "scan_rollershutter_door_0": {
+  "cut": false,
+  "diff": "scan_rollershutter_door_0_diff.jpg",
+  "nor": "scan_rollershutter_door_0_nor.jpg",
+  "ms": "scan_rollershutter_door_0_ms.png"
+ },
+ "scan_rollershutter_door_1": {
+  "cut": false,
+  "diff": "scan_rollershutter_door_1_diff.jpg",
+  "nor": "scan_rollershutter_door_1_nor.jpg",
+  "ms": "scan_rollershutter_door_1_ms.png"
+ }
+}

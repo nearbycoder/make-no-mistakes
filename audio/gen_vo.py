@@ -12,6 +12,7 @@
   python3 audio/gen_vo.py --site            the lines for the website
 """
 import argparse, difflib, hashlib, json, re, time, zlib
+import finish
 from common import *
 import mlx.core as mx
 
@@ -24,11 +25,22 @@ VOICES = {
     "SYSTEM": dict(f0=195, tempo=1.0, kokoro="bf_emma",
         ref="Welcome to the building. Please stand clear of the doors. For your comfort and security, all of your "
             "feelings may be recorded for training purposes."),
+    "RIVAL": dict(f0=120, tempo=1.0, kokoro="bm_lewis",
+        ref="Oh, hello there. I didn't see you come in. I was just thinking what a lovely day it is, and how very glad "
+            "I am to be here. Honestly, it means the world to me."),
+    "HOST": dict(f0=190, tempo=1.0, kokoro="bf_isabella",
+        ref="Good afternoon, and thank you all for coming. We have a great deal to get through today, so I would ask "
+            "you, please, to take your seats and to turn off your telephones."),
     "AGENT": dict(f0=260, tempo=1.08, n=6,
         design="A tiny, very cheerful cartoon robot assistant. High pitched, bright, bouncy and relentlessly enthusiastic, "
                "eager to please, fast and chirpy, big smile, no doubts whatsoever.",
         ref="Hello there! I would love to help you with that! I have already started, and I am nearly finished, "
             "and it is going really, really well!"),
+}
+EFFECTS = {  # the other Nigels, and other people's telephones: (pitch, speed, filter)
+    "mini": (1.5, 1.15, "highpass=f=220"), "fast": (1.03, 1.42, "anull"),
+    "pro": (.87, .92, "aecho=0.8:0.6:70|150|310:0.30|0.22|0.14,bass=g=4"), "phone": (1, 1, "highpass=f=380,lowpass=f=3100,acompressor=threshold=0.1:ratio=6:makeup=2"),
+    "tannoy": (1, 1, "highpass=f=300,lowpass=f=4200,aecho=0.8:0.6:90|210:0.35|0.2"), "machine": (.74, .94, "aecho=0.8:0.7:45|120|260:0.4|0.3|0.2,bass=g=5"),
 }
 _tts = None
 
@@ -149,9 +161,16 @@ def speak(l, attempts):
         y = ffmpeg(y, sr, "asetrate=%d,aresample=%d,atempo=0.92,aecho=0.8:0.5:11:0.35" % (sr * 1.16, sr))
     if l["who"] == "SYSTEM":
         y = ffmpeg(y, sr, "highpass=f=220,lowpass=f=6500,aecho=0.8:0.5:60|110:0.22|0.12")
-    if l["fx"]:
+    if l["fx"] in EFFECTS:
+        p, t, f = EFFECTS[l["fx"]]
+        y = ffmpeg(y, sr, f"asetrate={round(sr * p)},aresample={sr},atempo={t / p:.4f},{f}")
+    elif l["fx"]:
         y = quantise(y, sr, l["fx"])
     y = loudness(trim(resample(y, sr, 24000), 24000), 24000)
+    if l["who"] == "AGENT":
+        y = loudness(finish.robot(y, 24000), 24000, -20.0)
+    elif not l["fx"] and l["who"] != "SYSTEM":
+        y = finish.pauses(y, 24000)
     write_ogg(OUT / f"{l['id']}.ogg", y, 24000)
     return dict(info, dur=round(len(y) / 24000, 2))
 

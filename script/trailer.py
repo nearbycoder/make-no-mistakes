@@ -3,7 +3,13 @@ import subprocess, os, re, glob
 from PIL import Image, ImageDraw, ImageFont
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R); FPS = 30; V, S, M = ("game/Assets/Resources/" + x for x in ("VO/", "SFX/", "Music/")); I = "site/img/"
 # piece, from, to (seconds inside the piece), extra sounds (file, when inside the piece, volume)
-CUT = [("a", 0, 10.85, []), ("b", .3, 14.1, [(S + "key.ogg", 1.6, .5), (S + "dive.ogg", 7.4, .7)]), ("c", 0, 6.65, []), ("d", .1, 9.1, []), ("e", .45, 4.5, [(S + "glitch.ogg", .5, .35)]), ("f", .55, 4.8, [(S + "clip_rain.ogg", .5, .5)]), ("g", .25, 5.5, [(S + "notify.ogg", .4, .4), (S + "notify.ogg", 1.8, .4), (S + "notify.ogg", 3.3, .4)]), ("j", .3, 5.5, []), ("i", .45, 4.1, [(S + "wrong.ogg", .45, .3)]), ("h", .2, 7.9, []), ("k", 0, 11.5, [])]
+# or: piece, line, seconds before it, how long, extra sounds (from the start of the cut). Runs differ by a second or two, so these find their own place.
+CUT = [("a", 0, 10.85, []), ("b", .3, 14.1, [(S + "key.ogg", 1.6, .5), (S + "dive.ogg", 7.4, .7)]), ("c", 0, 6.65, []), ("d", "OFF.4", .2, 9.1, []), ("e", "VIB.9", .22, 4.0, [(S + "glitch.ogg", .05, .35)]), ("p", "DEM.4", .3, 7.3, [(S + "applause.ogg", .1, .3)]), ("f", "SHP.8", .22, 4.2, [(S + "clip_rain.ogg", 0, .5)]),
+       ("n", "ORB.6", .25, 3.1, []), ("g", "BOA.6", .2, 3.8, [(S + "notify.ogg", .1, .4), (S + "notify.ogg", 1.6, .4)]), ("j", "HAL.2", .25, 5.2, []), ("m", "BRI.9", .4, 3.6, []), ("o", "TEA.12", .3, 5.7, []), ("h", "HRS.1", .25, 7.2, []), ("k", 0, 11.5, [])]
+def place(c):
+    if not isinstance(c[1], str): return c
+    w = float(re.search(rf"^FILM (\S+) {re.escape(c[1])} ", open(f".work/film/{c[0]}/log").read(), re.M)[1]); a = w - c[2]; assert a >= 0, c; return c[0], a, a + c[3], [(f, a + t, v) for f, t, v in c[4]]
+CUT = [place(c) for c in CUT]
 MUSIC = [("title", "a", "b", .5, 7.6), ("office", "c", "d", .42, None), ("coup", "e", "h", .42, None), ("title", "k", "k", .75, None)]   # track, first piece, last piece, volume, stop this far into the last piece
 text = {l.split("|")[0].strip(): l.split("|", 3)[3].split("||")[0].strip() for l in open("script/lines.txt") if l.count("|") >= 3}
 at, t, sounds, caps, frames = {}, 0, [], [], []
@@ -16,7 +22,7 @@ for n, a, b, fx in CUT:
 W = ".work/film/cut"; subprocess.run(["rm", "-rf", W]); os.makedirs(W)
 for i, f in enumerate(frames): os.link(f, f"{W}/{i:05d}.jpg")
 card = Image.new("RGBA", (1920, 1080)); d = ImageDraw.Draw(card); F = lambda n, s: ImageFont.truetype(f"game/Assets/Fonts/{n}.ttf", s)
-d.text((130, 1000), "nearbycoder.github.io/make-no-mistakes", (255, 183, 77), F("Archivo-ExtraBold", 40)); d.text((130, 955), "Free, in your browser or on almost anything with a screen", (237, 232, 219), F("Archivo-Medium", 32)); card.save(W + "/card.png")
+d.text((130, 944), "nearbycoder.github.io/make-no-mistakes", (255, 183, 77), F("Archivo-ExtraBold", 40)); d.text((130, 902), "Free, in your browser or on almost anything with a screen", (237, 232, 219), F("Archivo-Medium", 32)); card.save(W + "/card.png")
 inp, fil = [], []
 for i, (f, w, v) in enumerate(sounds): inp += ["-i", f]; fil.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,volume={v},adelay={int(max(0, w) * 1000)}:all=1[s{i}]")
 k = len(sounds); mus = []

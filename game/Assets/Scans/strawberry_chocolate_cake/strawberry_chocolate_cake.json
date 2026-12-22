@@ -1,0 +1,8 @@
+{
+ "scan_strawberry_chocolate_cake_0": {
+  "cut": false,
+  "diff": "scan_strawberry_chocolate_cake_0_diff.jpg",
+  "nor": "scan_strawberry_chocolate_cake_0_nor.jpg",
+  "ms": "scan_strawberry_chocolate_cake_0_ms.png"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "scan_portable_generator_0": {
+  "cut": true,
+  "diff": "scan_portable_generator_0_diff.png",
+  "nor": "scan_portable_generator_0_nor.jpg",
+  "glass": true,
+  "ms": "scan_portable_generator_0_ms.png"
+ },
+ "scan_portable_generator_1": {
+  "cut": false,
+  "diff": "scan_portable_generator_1_diff.jpg",
+  "nor": "scan_portable_generator_1_nor.jpg",
+  "ms": "scan_portable_generator_1_ms.png"
+ }
+}

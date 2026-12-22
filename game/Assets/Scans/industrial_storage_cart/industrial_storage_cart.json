@@ -1,0 +1,8 @@
+{
+ "scan_industrial_storage_cart_0": {
+  "cut": false,
+  "diff": "scan_industrial_storage_cart_0_diff.jpg",
+  "nor": "scan_industrial_storage_cart_0_nor.jpg",
+  "ms": "scan_industrial_storage_cart_0_ms.png"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "scan_vintage_spacecraft_instrument_0": {
+  "cut": true,
+  "diff": "scan_vintage_spacecraft_instrument_0_diff.png",
+  "nor": "scan_vintage_spacecraft_instrument_0_nor.jpg",
+  "ms": "scan_vintage_spacecraft_instrument_0_ms.png"
+ },
+ "scan_vintage_spacecraft_instrument_1": {
+  "cut": false,
+  "diff": "scan_vintage_spacecraft_instrument_1_diff.jpg",
+  "nor": "scan_vintage_spacecraft_instrument_1_nor.jpg",
+  "ms": "scan_vintage_spacecraft_instrument_1_ms.png"
+ }
+}

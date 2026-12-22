@@ -1,0 +1,13 @@
+{
+ "scan_vintage_grandfather_clock_01_0": {
+  "cut": true,
+  "diff": "scan_vintage_grandfather_clock_01_0_diff.png",
+  "ms": "scan_vintage_grandfather_clock_01_0_ms.png"
+ },
+ "scan_vintage_grandfather_clock_01_1": {
+  "cut": false,
+  "diff": "scan_vintage_grandfather_clock_01_1_diff.jpg",
+  "nor": "scan_vintage_grandfather_clock_01_1_nor.jpg",
+  "ms": "scan_vintage_grandfather_clock_01_1_ms.png"
+ }
+}

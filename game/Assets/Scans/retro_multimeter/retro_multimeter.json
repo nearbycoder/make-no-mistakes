@@ -1,0 +1,14 @@
+{
+ "scan_retro_multimeter_0": {
+  "cut": true,
+  "diff": "scan_retro_multimeter_0_diff.png",
+  "nor": "scan_retro_multimeter_0_nor.jpg",
+  "ms": "scan_retro_multimeter_0_ms.png"
+ },
+ "scan_retro_multimeter_1": {
+  "cut": false,
+  "diff": "scan_retro_multimeter_1_diff.jpg",
+  "nor": "scan_retro_multimeter_1_nor.jpg",
+  "ms": "scan_retro_multimeter_1_ms.png"
+ }
+}

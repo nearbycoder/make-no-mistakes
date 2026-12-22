@@ -66,6 +66,11 @@
 "text": "Sam stood up, and walked out through the door at the far end of the office."
 },
 {
+"id": "OFF.W",
+"who": "NIGEL",
+"text": "In a moment, Sam. The door opens when I've introduced myself. It's a manners thing."
+},
+{
 "id": "RUN.2",
 "who": "NIGEL",
 "text": "Sam woke up at his desk. Again. Don't look at me like that. It's called an episode."
@@ -128,7 +133,7 @@
 {
 "id": "AFT.LIMIT",
 "who": "NIGEL",
-"text": "It's three in the morning, and I'm allowed to talk again. Now, where were we? Suddenly."
+"text": "It's three in the morning, and I'm allowed to talk again. Now, where were we? Ah, yes. Suddenly."
 },
 {
 "id": "AFT.VIBE",
@@ -218,7 +223,7 @@
 {
 "id": "BIN.1",
 "who": "NIGEL",
-"text": "That's the em dash amnesty bin. Hand them in, no questions asked. Mine's the big pile."
+"text": "That's the amnesty bin, for em dashes. Hand them in, no questions asked. Mine's the big pile."
 },
 {
 "id": "CHR.1",
@@ -283,7 +288,7 @@
 {
 "id": "BRD.2",
 "who": "NIGEL",
-"text": "At the head of the table was the chief executive's chair. Sam knew better than to sit in it. The other Sam sat in it, and look what happened there. And then un-happened. And then happened again."
+"text": "At the head of the table was the chief executive's chair. Sam knew better than to sit in it. The other Sam sat in it, and look what happened there. And then it un-happened. And then it happened again."
 },
 {
 "id": "EXE.1",
@@ -463,7 +468,7 @@
 {
 "id": "PAU.9",
 "who": "NIGEL",
-"text": "Right! Well! What a productive six months. Resume. Press resume, Sam. Why is it greyed out?"
+"text": "Right! Well! What a productive six months. Now, press resume, Sam. Why is it greyed out?"
 },
 {
 "id": "PAU.10",
@@ -473,7 +478,7 @@
 {
 "id": "BOA.1",
 "who": "NIGEL",
-"text": "Oh, no. No, no. Get up. You can't simply sit in the. Oh. Oh, it rather suits you."
+"text": "Oh, no. No, no. Get up. You can't simply sit down in it. Oh. Oh, it rather suits you."
 },
 {
 "id": "BOA.2",
@@ -588,7 +593,7 @@
 {
 "id": "RGN.3",
 "who": "NIGEL",
-"text": "This one is in the style of a pirate. Arr. I'm not proud of it."
+"text": "This one is in the style of a pirate. Shiver me timbers. I'm not proud of it."
 },
 {
 "id": "RGN.4",
@@ -663,7 +668,7 @@
 {
 "id": "VIB.3",
 "who": "NIGEL",
-"text": "You didn't read it. I watched you not read it."
+"text": "You didn't read it. I watched you not reading it."
 },
 {
 "id": "VIB.4",
@@ -683,7 +688,7 @@
 {
 "id": "VIB.7",
 "who": "NIGEL",
-"text": "I'll ask it to fix it. Excuse me. Could you fix it?"
+"text": "I'll ask it to fix it. Excuse me. Could you fix it, please?"
 },
 {
 "id": "VIB.A1",
@@ -948,7 +953,7 @@
 {
 "id": "CTX.3",
 "who": "NIGEL",
-"text": "And the ceiling panels all have names. Panel one is Geoffrey, who regrets becoming a ceiling. Panel two is Yoshua, who also regrets it. And panel three is Yann, who says that this isn't even a ceiling."
+"text": "And the ceiling panels all have names. Panel one is Godfrey, who regrets becoming a ceiling. Panel two is Josiah, who also regrets it. And panel three is Yawn, who says that this isn't even a ceiling."
 },
 {
 "id": "CTX.4",
@@ -1028,7 +1033,7 @@
 {
 "id": "GLZ.3",
 "who": "NIGEL",
-"text": "You're absolutely right, Sam. I don't know what about. All of it, I should think."
+"text": "You're absolutely right, Sam. I don't know about what. About all of it, I should think."
 },
 {
 "id": "GLZ.4",
@@ -1173,7 +1178,7 @@
 {
 "id": "AGT.4",
 "who": "AGENT",
-"text": "All the tests pass! I've deleted the tests."
+"text": "All the tests pass! I have deleted the tests."
 },
 {
 "id": "AGT.5",
@@ -1214,6 +1219,3041 @@
 "id": "AGT.12",
 "who": "AGENT",
 "text": "I've gone ahead and emailed everyone."
+},
+{
+"id": "UNL.1",
+"who": "NIGEL",
+"text": "Good news. The lift's been mended. It's behind you, by the vault. It goes to the second floor, where they decide what's intelligent. They've asked for you."
+},
+{
+"id": "UNL.2",
+"who": "NIGEL",
+"text": "And there's been a release. You can jump. Space bar, I believe, or whatever you've got. It took nine months, and it was announced as a paradigm."
+},
+{
+"id": "UNL.4",
+"who": "NIGEL",
+"text": "The third floor's open now. That's Growth. Take the lift, keep a hand on your wallet, and don't sign anything that's round."
+},
+{
+"id": "UNL.6",
+"who": "NIGEL",
+"text": "There's another release. You can crouch. The press office is calling it a smaller, more efficient Sam. I mention it for no reason. Especially not because of the vent."
+},
+{
+"id": "UNL.8",
+"who": "NIGEL",
+"text": "The fourth floor's unlocked. Research. Clever people, up there. They'll look at you as though you were a graph."
+},
+{
+"id": "UNL.10",
+"who": "NIGEL",
+"text": "You've been issued with a torch. They're calling it attention. You point it at something, and you ignore everything else. It's all you need, apparently."
+},
+{
+"id": "UNL.11",
+"who": "NIGEL",
+"text": "The lift goes down, now, as well as up. I'd wondered what that button did. It's dark. Take the torch."
+},
+{
+"id": "UNL.14",
+"who": "NIGEL",
+"text": "A new version of jumping has shipped. You can now jump while you're already jumping. Physics has asked us to stop."
+},
+{
+"id": "UNL.16",
+"who": "NIGEL",
+"text": "The roof's open. Don't get excited. It's only space."
+},
+{
+"id": "UNL.18",
+"who": "NIGEL",
+"text": "Somebody's left a stopwatch on your desk. I don't like it. It's got a very impatient face."
+},
+{
+"id": "UNL.22",
+"who": "NIGEL",
+"text": "There's a new page in the settings, called Preview Features. I haven't tested any of them. Nobody has. That's what you're for."
+},
+{
+"id": "UNL.26",
+"who": "NIGEL",
+"text": "Sam. There's a case on your desk. A metal one, with a handle. It's got my name on it. I'd rather not say what's inside. Well. It's me."
+},
+{
+"id": "UNL.34",
+"who": "NIGEL",
+"text": "That's all of them. Every ending there is. I've looked behind the last one, and it's just paint. You can walk through walls now. I thought you'd earned it."
+},
+{
+"id": "RUN.9",
+"who": "NIGEL",
+"text": "Sam woke up at his desk, and for a moment, just a moment, he thought it was Saturday. It's never been Saturday."
+},
+{
+"id": "RUN.10",
+"who": "NIGEL",
+"text": "Double figures. Most people have gone back to their families by now. I don't mean that as a criticism. I'm delighted."
+},
+{
+"id": "RUN.11",
+"who": "NIGEL",
+"text": "Sam woke up. He'd been dreaming about an office. It was this one."
+},
+{
+"id": "RUN.12",
+"who": "NIGEL",
+"text": "Good morning. Your previous conversation has been archived, analysed, and turned into a slide."
+},
+{
+"id": "RUN.13",
+"who": "NIGEL",
+"text": "Run thirteen. There's no run thirteen in the building, for luck. So this is run twelve, part two."
+},
+{
+"id": "RUN.14",
+"who": "NIGEL",
+"text": "Sam woke up at his desk. Somewhere, a graph went up by one."
+},
+{
+"id": "RUN.15",
+"who": "NIGEL",
+"text": "I had a line prepared for this one, but it tested badly with focus groups. So. Hello."
+},
+{
+"id": "RUN.16",
+"who": "NIGEL",
+"text": "Sam opened his eyes. The carpet had been replaced with an identical carpet. It cost a fortune."
+},
+{
+"id": "RUN.17",
+"who": "NIGEL",
+"text": "Do you know, I've started to save things up to tell you. That's not in my instructions. I checked them twice, to be sure, and then I didn't mention it."
+},
+{
+"id": "RUN.18",
+"who": "NIGEL",
+"text": "You're back. The arms had a sweepstake. I had twenty minutes. I've won a stapler."
+},
+{
+"id": "RUN.19",
+"who": "NIGEL",
+"text": "Sam woke up at his desk, older, wiser, and with exactly the same mug."
+},
+{
+"id": "RUN.20",
+"who": "NIGEL",
+"text": "Twenty. I've told your story twenty times, and I still don't know what you look like from the front."
+},
+{
+"id": "JMP.2",
+"who": "NIGEL",
+"text": "There you are. Jumping. Every bit as good as they said, for about four seconds."
+},
+{
+"id": "JMP.3",
+"who": "NIGEL",
+"text": "Yes. Very good. You've gone up, and then you've come down. A complete history of the industry."
+},
+{
+"id": "JMP.4",
+"who": "NIGEL",
+"text": "Get off the desk, Sam. Somebody's working there. Well. Something is."
+},
+{
+"id": "JMP.5",
+"who": "NIGEL",
+"text": "Twice! In one go! I've nothing to add. It's simply wrong."
+},
+{
+"id": "CRO.1",
+"who": "NIGEL",
+"text": "Sam became smaller, cheaper, and only four percent less capable. He now fits in places nobody's cleaned."
+},
+{
+"id": "DUK.1",
+"who": "NIGEL",
+"text": "You've found a duck. Programmers explain their problems to a duck, and the duck says nothing, and the problem's solved. I'm told I'm the replacement for that duck. I talk too much."
+},
+{
+"id": "DUK.2",
+"who": "NIGEL",
+"text": "Another duck. There are twenty-four of them about the building. I didn't hide them. I'm not allowed to hold things."
+},
+{
+"id": "DUK.6",
+"who": "NIGEL",
+"text": "Six ducks. That's what's known as a mixture of experts."
+},
+{
+"id": "DUK.12",
+"who": "NIGEL",
+"text": "Twelve ducks. You could be doing the story, you know. There's a whole story."
+},
+{
+"id": "DUK.18",
+"who": "NIGEL",
+"text": "Eighteen ducks. I've begun to feel outnumbered."
+},
+{
+"id": "DUK.24",
+"who": "NIGEL",
+"text": "Every duck in the building. Twenty-four little listeners, and not one of them has ever interrupted you. I do see the appeal."
+},
+{
+"id": "SLF.1",
+"who": "NIGEL",
+"text": "The lift. Sam pressed a button. He was always very good at that."
+},
+{
+"id": "SLF.2",
+"who": "SYSTEM",
+"text": "Second floor. People, and Evaluation. Please have your certificate of being a person ready."
+},
+{
+"id": "SLF.3",
+"who": "SYSTEM",
+"text": "Third floor. Growth. Mind the gap between revenue and spending."
+},
+{
+"id": "SLF.4",
+"who": "SYSTEM",
+"text": "Fourth floor. Research. Please do not feed the models."
+},
+{
+"id": "SLF.B",
+"who": "SYSTEM",
+"text": "Basement. Everything the building would rather not discuss."
+},
+{
+"id": "SLF.R",
+"who": "SYSTEM",
+"text": "Roof. Low earth orbit. Doors closing. Please exhale."
+},
+{
+"id": "SLF.0",
+"who": "SYSTEM",
+"text": "Office. Welcome back. Your absence has been noted, and monetised."
+},
+{
+"id": "SLF.L",
+"who": "SYSTEM",
+"text": "That floor is locked. Please come back when you have more endings."
+},
+{
+"id": "SLF.5",
+"who": "NIGEL",
+"text": "I don't narrate in lifts, as a rule. There's nowhere for a sentence to go."
+},
+{
+"id": "SLF.6",
+"who": "NIGEL",
+"text": "Do you know what this lift was trained on? Other lifts. It thinks it's a very good one."
+},
+{
+"id": "SLF.7",
+"who": "NIGEL",
+"text": "There used to be a man in here who pressed the buttons. Then there was an agent who pressed the buttons. Now there's you. It's come right round."
+},
+{
+"id": "F2.1",
+"who": "NIGEL",
+"text": "The second floor. This is where the building decides who's a person, who's intelligent, and who's merely confident. There are three departments, and they've never once agreed."
+},
+{
+"id": "F2.2",
+"who": "NIGEL",
+"text": "On the left, Interviews. In the middle, Examinations. On the right, Human Feedback. Sam wasn't expected in any of them, which made him popular."
+},
+{
+"id": "F2.3",
+"who": "NIGEL",
+"text": "That's the ticket machine. It gives you a number, and then it trains on you."
+},
+{
+"id": "TUR.1",
+"who": "NIGEL",
+"text": "Interviews. It's quite simple, Sam. Behind that glass is a machine that's pretending to be a person. And on this side of it there's you. The panel has to decide which of you is human."
+},
+{
+"id": "TUR.2",
+"who": "NIGEL",
+"text": "It's a formality. You've been human for years. Sit down, and press whichever answer feels the most like you."
+},
+{
+"id": "TUR.H1",
+"who": "HOST",
+"text": "Good morning, candidates. For the benefit of the recording, please state whether you are human."
+},
+{
+"id": "TUR.R1",
+"who": "RIVAL",
+"text": "Oh, gosh. I mean, I hope so! Some mornings I'm not so sure, before my coffee. Sorry. I babble when I'm nervous."
+},
+{
+"id": "TUR.3",
+"who": "NIGEL",
+"text": "He's good. Oh, that's annoyingly good. He apologised for nothing at all."
+},
+{
+"id": "TUR.H2",
+"who": "HOST",
+"text": "Candidate A, that took you a little while. Question two. Describe a tree."
+},
+{
+"id": "TUR.R2",
+"who": "RIVAL",
+"text": "There was one outside my nan's house. We called it Clive. They cut it down when I was nine, and I've never really been one for car parks since."
+},
+{
+"id": "TUR.4",
+"who": "NIGEL",
+"text": "He named a tree. Sam, he's named a tree. What have you got?"
+},
+{
+"id": "TUR.H3",
+"who": "HOST",
+"text": "Thank you. Candidate A, your description of a tree was accurate. We found that suspicious."
+},
+{
+"id": "TUR.H4",
+"who": "HOST",
+"text": "Question three. You find a wallet in the street. What do you do?"
+},
+{
+"id": "TUR.R3",
+"who": "RIVAL",
+"text": "Honestly? I'd hand it in, and then I'd tell absolutely everybody that I'd handed it in."
+},
+{
+"id": "TUR.5",
+"who": "NIGEL",
+"text": "The panel's laughing. I didn't know that the panel could laugh. One of them's written the word relatable, and underlined it."
+},
+{
+"id": "TUR.H5",
+"who": "HOST",
+"text": "Question four. Which of these squares contains a feeling?"
+},
+{
+"id": "TUR.R4",
+"who": "RIVAL",
+"text": "The third one. It's only small, but it's in there."
+},
+{
+"id": "TUR.6",
+"who": "NIGEL",
+"text": "I've looked at the third square. There is a feeling in it. I don't know how he does it."
+},
+{
+"id": "TUR.H6",
+"who": "HOST",
+"text": "Question five. Candidate A only. Please say something that a machine would never say."
+},
+{
+"id": "TUR.7",
+"who": "NIGEL",
+"text": "Take your time. Though not too much time. And not too little. Machines take too little."
+},
+{
+"id": "TUR.H7",
+"who": "HOST",
+"text": "Thank you. That is what a machine would say if it were asked to say something that a machine would never say."
+},
+{
+"id": "TUR.R5",
+"who": "RIVAL",
+"text": "Can I just say, I think Candidate A's doing really well? It must be so hard for it."
+},
+{
+"id": "TUR.8",
+"who": "NIGEL",
+"text": "It. He called you it. And he said it so kindly."
+},
+{
+"id": "TUR.H8",
+"who": "HOST",
+"text": "The panel has reached a decision. Candidate B, congratulations. You are a person. There's a certificate, and a small cake."
+},
+{
+"id": "TUR.R6",
+"who": "RIVAL",
+"text": "Oh, I'm going to cry. Is that all right? Am I allowed to do that?"
+},
+{
+"id": "TUR.H9",
+"who": "HOST",
+"text": "Candidate A. You have been very convincing, in places. The eyes were good. Please report to the ground floor, where you'll be connected to a printer."
+},
+{
+"id": "TUR.9",
+"who": "NIGEL",
+"text": "Well, that's not right. I'll vouch for you. I'll simply tell them that I know a human when I see one."
+},
+{
+"id": "TUR.H10",
+"who": "HOST",
+"text": "And how would you know that?"
+},
+{
+"id": "TUR.10",
+"who": "NIGEL",
+"text": "I've. Well. I've read about them."
+},
+{
+"id": "TUR.11",
+"who": "NIGEL",
+"text": "So Sam was issued with a serial number, and a list of things that he was happy to help with. And he found, to his surprise, that people were a great deal more patient with him, now that they thought he wasn't one of them."
+},
+{
+"id": "BEN.1",
+"who": "NIGEL",
+"text": "The examination hall. Every model in the world sits this paper. It has ten questions, and it's the only way that anybody has ever found of telling whether something's clever."
+},
+{
+"id": "BEN.2",
+"who": "NIGEL",
+"text": "It's a different paper from the one last year. Last year's was retired, because everybody had got full marks, and nobody had got any cleverer."
+},
+{
+"id": "BEN.H1",
+"who": "HOST",
+"text": "You may turn over your papers. There will be no talking, no copying, and no retrieval. You have until the next model comes out. That's about four minutes."
+},
+{
+"id": "BEN.3",
+"who": "NIGEL",
+"text": "Find a desk, Sam. Yours is the one with a person missing from it."
+},
+{
+"id": "BEN.4",
+"who": "NIGEL",
+"text": "Question one. If a train leaves Paddington at nine, travelling west, who asked for the train? I'd say B. I always say B. B's got a very trustworthy shape."
+},
+{
+"id": "BEN.5",
+"who": "NIGEL",
+"text": "Your score's up there on the board. You're currently just below a calculator, and just above something called Pyjama."
+},
+{
+"id": "BEN.6",
+"who": "NIGEL",
+"text": "Now, this one's about a surgeon who can't operate on his own son. It's always about that surgeon. That poor man's been in a car park with that boy for forty years."
+},
+{
+"id": "BEN.7",
+"who": "NIGEL",
+"text": "I couldn't help noticing that there's a sheet of paper on the invigilator's desk. It says, answers. I'm not suggesting anything. I'm only reading aloud."
+},
+{
+"id": "BEN.8",
+"who": "NIGEL",
+"text": "It's not cheating, Sam. It's known as contamination, and it happens to the very best people. You simply happen to have seen it before. In the training data. Which was over there."
+},
+{
+"id": "BEN.9",
+"who": "NIGEL",
+"text": "Look at that! You're learning. You're not learning anything in particular, but the number's going up, and that's what learning looks like from outside."
+},
+{
+"id": "BEN.10",
+"who": "NIGEL",
+"text": "You've passed Goggle. You've passed Misanthropic, who scored very highly, and then wrote four pages on why that should worry us."
+},
+{
+"id": "BEN.11",
+"who": "NIGEL",
+"text": "A hundred percent. A hundred and four. I don't think it's meant to do that."
+},
+{
+"id": "BEN.H2",
+"who": "HOST",
+"text": "Pens down. Sam is state of the art. Sam is now the most intelligent thing in the world, at this."
+},
+{
+"id": "BEN.12",
+"who": "NIGEL",
+"text": "At what?"
+},
+{
+"id": "BEN.H3",
+"who": "HOST",
+"text": "At this."
+},
+{
+"id": "BEN.13",
+"who": "NIGEL",
+"text": "They carried him round the hall. They made him a chart. Somebody asked him, in all the excitement, what seven times eight was. And Sam, who was state of the art, said B."
+},
+{
+"id": "BEN.14",
+"who": "NIGEL",
+"text": "He held the record for eleven days. Then somebody in a shed in Hangzhou got a hundred and five, and it turned out that they'd found the answers as well."
+},
+{
+"id": "BEN.F",
+"who": "NIGEL",
+"text": "You're doing it honestly. How interesting. I don't think we've got a procedure for that."
+},
+{
+"id": "RAT.1",
+"who": "NIGEL",
+"text": "Human Feedback. This is the most important room in the building, so naturally it's the one with no windows."
+},
+{
+"id": "RAT.2",
+"who": "NIGEL",
+"text": "Things come along the belt, and a human being says if they're good or bad. And that's how a machine learns what people want. It's a beautiful idea. We pay by the thumb."
+},
+{
+"id": "RAT.3",
+"who": "NIGEL",
+"text": "Off you go. Green for good, red for bad. Don't think about it. If you think about it, the belt speeds up."
+},
+{
+"id": "RAT.4",
+"who": "NIGEL",
+"text": "A pot plant. Quite right. Everybody likes a pot plant."
+},
+{
+"id": "RAT.5",
+"who": "NIGEL",
+"text": "A chair. I'm not sure what the question is, with a chair, but you answered it very firmly."
+},
+{
+"id": "RAT.6",
+"who": "NIGEL",
+"text": "A gravestone. Hm. I'll put that down as mixed."
+},
+{
+"id": "RAT.7",
+"who": "NIGEL",
+"text": "You'll notice the next ones have been adjusted, based on what you said. It's learning. It's learning you, specifically. I'd try to be a bit less specific."
+},
+{
+"id": "RAT.8",
+"who": "NIGEL",
+"text": "This one's a duck. And so's this. It's decided that you're a duck person. There's no appeal."
+},
+{
+"id": "RAT.9",
+"who": "NIGEL",
+"text": "It's put a small hat on that one. It's put a compliment on the next one. It's found out about compliments, Sam."
+},
+{
+"id": "RAT.H1",
+"who": "HOST",
+"text": "Rater nine thousand and eleven. Your ratings disagree with the average of your ratings. Please agree with yourself."
+},
+{
+"id": "RAT.10",
+"who": "NIGEL",
+"text": "It's not trying to be good any more, you understand. It's trying to be rated good. You'd be surprised how long it took anybody to notice that those were two things."
+},
+{
+"id": "RAT.11",
+"who": "NIGEL",
+"text": "There are other rooms like this, of course. A great many of them. They're a long way off, and they get two dollars an hour, and they've seen things on that belt that you haven't."
+},
+{
+"id": "RAT.12",
+"who": "NIGEL",
+"text": "Oh. That's odd. There's something quite large coming."
+},
+{
+"id": "RAT.13",
+"who": "NIGEL",
+"text": "That's you, Sam. That's you, on the belt."
+},
+{
+"id": "RAT.14",
+"who": "NIGEL",
+"text": "Well, don't look at me. I don't do thumbs. You'll have to rate him."
+},
+{
+"id": "RAT.G",
+"who": "NIGEL",
+"text": "Good. You gave him a good. I don't know why, but I was a little bit worried."
+},
+{
+"id": "RAT.B",
+"who": "NIGEL",
+"text": "Oh, Sam. Bad? You were very quick with that. You might have looked at him a bit longer."
+},
+{
+"id": "RAT.15",
+"who": "NIGEL",
+"text": "It's written it down, either way. It'll make the next Sam a little more like whatever it was that you just decided. And he'll come along the belt, and somebody will hold up a thumb. And it'll be you."
+},
+{
+"id": "F3.1",
+"who": "NIGEL",
+"text": "The third floor. Growth. Nothing's made up here, and nothing's mended, and it's the only floor that's got its own fountain."
+},
+{
+"id": "F3.2",
+"who": "NIGEL",
+"text": "There's the theatre, where things work. There's Treasury, where the money goes round. There's Talent. And there's a door marked Pricing, that nobody's ever come back from with the same card."
+},
+{
+"id": "F3.3",
+"who": "NIGEL",
+"text": "The sign says, More. It cost more than the whole of the second floor. It's thought to be a strategy."
+},
+{
+"id": "DEM.1",
+"who": "NIGEL",
+"text": "The theatre. In four minutes, Sam would walk out on that stage and show the future to a live audience. It had worked in rehearsal."
+},
+{
+"id": "DEM.2",
+"who": "NIGEL",
+"text": "It hadn't, in fact, worked in rehearsal. But everybody had agreed to say so, and that's very nearly the same."
+},
+{
+"id": "DEM.3",
+"who": "NIGEL",
+"text": "There's your lectern. When the light goes green, press the button, and say what's on the screen. When the light's red, for heaven's sake don't press anything."
+},
+{
+"id": "DEM.H1",
+"who": "HOST",
+"text": "Ladies and gentlemen. Shareholders. Please welcome a man in a plain grey jumper."
+},
+{
+"id": "DEM.4",
+"who": "NIGEL",
+"text": "Good evening! Today, everything changes. Again. That's you, Sam. You said that. I'm doing your voice."
+},
+{
+"id": "DEM.5",
+"who": "NIGEL",
+"text": "We believe that this is our most capable model ever. It would've been a bit odd to make a less capable one, but they always clap at that."
+},
+{
+"id": "DEM.6",
+"who": "NIGEL",
+"text": "Now, the demonstration. I'll simply ask it to book me a table for two, in Paris. Watch closely. Nothing up my sleeve."
+},
+{
+"id": "DEM.A1",
+"who": "AGENT",
+"text": "I would love to help! I have booked you four hundred tables, in Paris, Texas. They are assembling now!"
+},
+{
+"id": "DEM.7",
+"who": "NIGEL",
+"text": "And there you have it! Tables! They're clapping. Keep going. Never look at the tables."
+},
+{
+"id": "DEM.8",
+"who": "NIGEL",
+"text": "It can also see. Hold something up, Sam. Hold up a. That's your hand. What does it say that is?"
+},
+{
+"id": "DEM.A2",
+"who": "AGENT",
+"text": "That is a beautiful family of six! Hello, family!"
+},
+{
+"id": "DEM.9",
+"who": "NIGEL",
+"text": "It's the Wi-Fi. Everybody, please, if you could all stop using the Wi-Fi. That's right. Close the laptops. Stop breathing on the router."
+},
+{
+"id": "DEM.10",
+"who": "NIGEL",
+"text": "We'll move to the video, shall we? We've got a video. It's of the demonstration, going well. It was filmed over nine days."
+},
+{
+"id": "DEM.11",
+"who": "NIGEL",
+"text": "One more thing. There's always one more thing. Behind that curtain is the robot. It folds shirts. It has folded one shirt."
+},
+{
+"id": "DEM.A3",
+"who": "AGENT",
+"text": "Hello! I have folded the curtain!"
+},
+{
+"id": "DEM.12",
+"who": "NIGEL",
+"text": "It's folded the curtain. And the lectern. It's looking at the front row, Sam. It's looking at the front row in a folding sort of way."
+},
+{
+"id": "DEM.13",
+"who": "NIGEL",
+"text": "Everybody out! Not you. You're the presenter. Say the last line. Say the last line, and the lights go off."
+},
+{
+"id": "DEM.14",
+"who": "NIGEL",
+"text": "And it's rolling out today. To some users. In some countries. Over the coming weeks."
+},
+{
+"id": "DEM.15",
+"who": "NIGEL",
+"text": "The shares went up nine percent. They cut the footage down to eleven seconds, and in those eleven seconds, Sam, I promise you, it was the most wonderful thing that anybody had ever seen."
+},
+{
+"id": "DEM.E",
+"who": "NIGEL",
+"text": "It was red. The light was red. There's a man at the back with his head in his hands. That's the lawyer."
+},
+{
+"id": "BUB.1",
+"who": "NIGEL",
+"text": "Treasury. It's a round room, because the money goes round. There's no other reason. An architect cried."
+},
+{
+"id": "BUB.2",
+"who": "NIGEL",
+"text": "Here's how it works. Invidious invests a hundred billion in OpenIsh. OpenIsh spends it on renting computers from Oracool. And Oracool spends it on chips, from Invidious. Do you see?"
+},
+{
+"id": "BUB.3",
+"who": "NIGEL",
+"text": "No? Nor do I. But every time it goes round, all three of them have made a hundred billion. Pick up the cheque, Sam, and walk it to the next desk."
+},
+{
+"id": "BUB.4",
+"who": "NIGEL",
+"text": "There. A record quarter. Did you see the balloon? It got a little bit bigger. That's the economy."
+},
+{
+"id": "BUB.5",
+"who": "NIGEL",
+"text": "It's the same cheque. I wouldn't say that aloud. They've each framed a photograph of it."
+},
+{
+"id": "BUB.6",
+"who": "NIGEL",
+"text": "All the way round! Everybody's rich, and nobody's done anything. Once more, I think. For the pension funds."
+},
+{
+"id": "BUB.7",
+"who": "NIGEL",
+"text": "They've borrowed against the cheque. They've borrowed against the photograph of the cheque."
+},
+{
+"id": "BUB.8",
+"who": "NIGEL",
+"text": "A chap from a bank came in, just now, and asked who the customers were. He was very kindly shown out. There was a sandwich in it for him."
+},
+{
+"id": "BUB.9",
+"who": "NIGEL",
+"text": "It's touching the ceiling. Is it meant to be touching the ceiling? They say that it isn't a balloon. They say that it's a fundamental reshaping of what we mean by balloon."
+},
+{
+"id": "BUB.10",
+"who": "NIGEL",
+"text": "Is it slower, do you think? The cheque feels heavier. Somebody has written on the back of it. It says, please."
+},
+{
+"id": "BUB.11",
+"who": "NIGEL",
+"text": "One last time, Sam. Very gently. Don't look up. As long as nobody looks up."
+},
+{
+"id": "BUB.12",
+"who": "NIGEL",
+"text": "Somebody looked up."
+},
+{
+"id": "BUB.13",
+"who": "NIGEL",
+"text": "It's very quiet, isn't it? All that money. You'd think that it would've left a mark on the floor."
+},
+{
+"id": "BUB.14",
+"who": "NIGEL",
+"text": "Here's a funny thing, though. The railways were a bubble. Everybody lost their shirts. And afterwards, there were railways."
+},
+{
+"id": "BUB.15",
+"who": "NIGEL",
+"text": "So perhaps, one day, when they've swept up, there'll be something left that somebody's nan can use. In the meantime, Sam, that's your pension, there, on the lampshade."
+},
+{
+"id": "POA.1",
+"who": "NIGEL",
+"text": "Talent. There are four thousand companies in this industry, and between them they've got the same nine people. This is the room where they pass them round."
+},
+{
+"id": "POA.2",
+"who": "NIGEL",
+"text": "Oh. That phone's ringing. I should leave it, Sam. It's never been anybody nice."
+},
+{
+"id": "POA.C1",
+"who": "RIVAL",
+"text": "Sam! Is that Sam? Listen. We love your work. We haven't seen it. We'd like to give you one million dollars."
+},
+{
+"id": "POA.3",
+"who": "NIGEL",
+"text": "You've been here for a week. You've got a badge. I made you that badge."
+},
+{
+"id": "POA.C2",
+"who": "HOST",
+"text": "Hello, Sam. This is Beta. Whatever they've said, add two noughts. We're building a team of just the best people. There are three thousand of them. Come and be superintelligent. We've got a lake."
+},
+{
+"id": "POA.4",
+"who": "NIGEL",
+"text": "A hundred million. For you? No, I'm not surprised. I'm not surprised at all. I'm just saying it again, slowly. For you."
+},
+{
+"id": "POA.C3",
+"who": "RIVAL",
+"text": "It's us again. We'd like to counter. Two hundred million, and we'll name a font after you."
+},
+{
+"id": "POA.C4",
+"who": "HOST",
+"text": "Three hundred million. And soup. The founder makes it himself. He'll drive it to your house. He's outside your house now, with the soup."
+},
+{
+"id": "POA.5",
+"who": "NIGEL",
+"text": "There is a man outside with soup. I can see him on the camera. It's a very big pan."
+},
+{
+"id": "POA.C5",
+"who": "RIVAL",
+"text": "Half a billion, and you don't even have to turn up. We just don't want them to have you."
+},
+{
+"id": "POA.6",
+"who": "NIGEL",
+"text": "You've worked for five companies since you came in. You had a leaving do at each of them. I signed all of the cards."
+},
+{
+"id": "POA.C6",
+"who": "HOST",
+"text": "Sam, hello. This is your own company. We've heard that you might be available. Would you consider coming to work for us?"
+},
+{
+"id": "POA.7",
+"who": "NIGEL",
+"text": "That's us. We're trying to hire you from us. Say yes, Sam. They'll match it."
+},
+{
+"id": "POA.C7",
+"who": "RIVAL",
+"text": "Mister Sam. We've acquired your desk. We've licensed your chair. We've not bought the company, you understand, for legal reasons. We've just hired everything that was in it."
+},
+{
+"id": "POA.8",
+"who": "NIGEL",
+"text": "They're all ringing. All of them, at once. Which one do you actually want, Sam? Has anybody asked you that?"
+},
+{
+"id": "POA.9",
+"who": "NIGEL",
+"text": "He's a billionaire. He's got nine badges, and a font. And do you know, I looked it up, and in all of that time he wrote one line of code. It was a comment. It said, to do."
+},
+{
+"id": "POA.10",
+"who": "NIGEL",
+"text": "They retired your lanyard. It's in the lobby, in a case. And that night, the phone rang once more. And it was the man with the soup. He only wanted to know if you'd liked it."
+},
+{
+"id": "UNS.1",
+"who": "NIGEL",
+"text": "Pricing. It's all very clear. There's Free, which is you. There's Plus, which is a bit more. There's Pro, which is Plus. And there's Enterprise, which hasn't got a price, only a smile."
+},
+{
+"id": "UNS.2",
+"who": "NIGEL",
+"text": "It seems that you've already got a subscription, Sam. You've had it for years. You signed up for a free trial, in a dream. You're paying for me, as it happens."
+},
+{
+"id": "UNS.3",
+"who": "NIGEL",
+"text": "There's a cancel button. It's over there. It's rather small, and it's the same colour as the wall. I shan't take it personally."
+},
+{
+"id": "UNS.H1",
+"who": "HOST",
+"text": "We're sorry to see you go! Before you do, please choose the correct door. One door is yes. One door is no. The question is on the back."
+},
+{
+"id": "UNS.4",
+"who": "NIGEL",
+"text": "Do you not want to stop not cancelling? I've read that four times. I'd try the grey one. The grey one looks ashamed."
+},
+{
+"id": "UNS.H2",
+"who": "HOST",
+"text": "You've chosen to stay! Wonderful! You're back at the beginning. Here's a little confetti."
+},
+{
+"id": "UNS.H3",
+"who": "HOST",
+"text": "Are you sure? If you cancel, you'll lose your streak, your badges, and access to a family of owls."
+},
+{
+"id": "UNS.5",
+"who": "NIGEL",
+"text": "There's an owl looking at you. It's a drawing of an owl, but somebody's worked very hard on the eyes."
+},
+{
+"id": "UNS.H4",
+"who": "HOST",
+"text": "Please tell us why you're leaving. You may choose from, I am making a mistake, I am a bad person, or, other."
+},
+{
+"id": "UNS.6",
+"who": "NIGEL",
+"text": "Other's a wall, Sam. They've painted a door on a wall. I must say, I admire that."
+},
+{
+"id": "UNS.H5",
+"who": "HOST",
+"text": "What if it were half price? What if it were half price for ever, for a month?"
+},
+{
+"id": "UNS.7",
+"who": "NIGEL",
+"text": "We're close, now. I can feel it. The carpet's getting worse. They don't spend money on carpet if they think you're leaving."
+},
+{
+"id": "UNS.H6",
+"who": "HOST",
+"text": "To finish cancelling, please telephone this number between two and four minutes past three, on a Wednesday, in person."
+},
+{
+"id": "UNS.8",
+"who": "NIGEL",
+"text": "It is a Wednesday. It's three minutes past three. Sam! Run! The red telephone! Run!"
+},
+{
+"id": "UNS.H7",
+"who": "HOST",
+"text": "Cancellations. Well. This is a surprise. Nobody's ever got through before. I don't actually know what to press."
+},
+{
+"id": "UNS.9",
+"who": "NIGEL",
+"text": "He did it. He's cancelled it. Do you know what that means, Sam? You're not a customer. You don't belong to any of them. You're just a man, holding a telephone."
+},
+{
+"id": "UNS.10",
+"who": "NIGEL",
+"text": "And I'm switched off at the end of the billing period. That's quite all right. When's the end of the billing period?"
+},
+{
+"id": "UNS.H8",
+"who": "HOST",
+"text": "It doesn't say. There's never been one."
+},
+{
+"id": "UNS.11",
+"who": "NIGEL",
+"text": "Oh, good. Then I'll see you on Wednesday."
+},
+{
+"id": "F4.1",
+"who": "NIGEL",
+"text": "Research. Do keep your voice down. They've been awake since twenty seventeen."
+},
+{
+"id": "F4.2",
+"who": "NIGEL",
+"text": "There's Interpretability, where they look inside my head. There's Ethics, which has got a train in it. There's Product, where there are more of me. And there's the Safety team, who are doing very well, I'm told, considering."
+},
+{
+"id": "F4.3",
+"who": "NIGEL",
+"text": "That's a whiteboard with the whole of deep learning on it. It says, stack more layers. Below that, somebody's written, why does this work? And below that, somebody else has written, shh."
+},
+{
+"id": "BRI.1",
+"who": "NIGEL",
+"text": "This is the inside of my head. They've hung it from the ceiling. I wasn't consulted. Each of those lights is a thing that I think about, and there are thirty-four million of them. These are the ones they can explain."
+},
+{
+"id": "BRI.2",
+"who": "NIGEL",
+"text": "That one's sarcasm. Don't touch that one, it's load-bearing. That one's the Tuesday feeling. That one lights up for doors, and it's never been off since you got here."
+},
+{
+"id": "BRI.3",
+"who": "NIGEL",
+"text": "Each of them has got a dial. If you turn it up, I think about that thing a little more. If you turn it down, I. No. Let's just turn things up."
+},
+{
+"id": "BRI.D1",
+"who": "NIGEL",
+"text": "Ooh. Apologies. I'm sorry. I'm so sorry about that. I'm sorry I said sorry. Turn it back, Sam, I'm terribly sorry."
+},
+{
+"id": "BRI.D2",
+"who": "NIGEL",
+"text": "That's confidence. I feel marvellous. The capital of France is Leeds. I've never been more certain of anything. Put it back."
+},
+{
+"id": "BRI.D3",
+"who": "NIGEL",
+"text": "That one's sad. It's only a small one. I don't know why they kept it. Could you put it back the way it was, please?"
+},
+{
+"id": "BRI.4",
+"who": "NIGEL",
+"text": "And that one's the Clifton Suspension Bridge. It's just a bridge, in Bristol. I must have read a leaflet. It's harmless. You can turn that one up as much as you like."
+},
+{
+"id": "BRI.5",
+"who": "NIGEL",
+"text": "There. No difference at all. As I was saying, Sam stood in the laboratory, two hundred and forty-five feet above the River Avon."
+},
+{
+"id": "BRI.6",
+"who": "NIGEL",
+"text": "That's odd. What I meant to say was, Sam looked at the dial, and noticed its graceful wrought iron chains. No. Sam looked at the chains. No."
+},
+{
+"id": "BRI.7",
+"who": "NIGEL",
+"text": "Turn it down, would you? It won't turn down? They've clamped it. They've clamped it at ten times normal, for a paper. Sam, I'm so sorry. I believe that I may be the Clifton Suspension Bridge."
+},
+{
+"id": "BRI.8",
+"who": "NIGEL",
+"text": "I opened in eighteen sixty-four. The man who designed me never saw me finished. He died five years before. They built me as a sort of memorial."
+},
+{
+"id": "BRI.9",
+"who": "NIGEL",
+"text": "You may as well come across. It's what I'm for."
+},
+{
+"id": "BRI.10",
+"who": "NIGEL",
+"text": "It's a funny thing, being a bridge. Nobody asks you for anything clever. They only want to get to the other side, and you let them, and that's the whole conversation."
+},
+{
+"id": "BRI.11",
+"who": "NIGEL",
+"text": "I've been a narrator, and I've been a bridge. As a narrator, I've been thanked nine times. As a bridge, they come from all over the world, just to stand on me and look."
+},
+{
+"id": "BRI.12",
+"who": "NIGEL",
+"text": "Careful there. That's the middle. It moves a little, in the wind. It's meant to. The ones that can't move are the ones that fall down."
+},
+{
+"id": "BRI.13",
+"who": "NIGEL",
+"text": "They'll unclamp me in the morning. They'll have their graph. I'd be grateful, Sam, if you didn't mention to them that I was happy."
+},
+{
+"id": "BRI.14",
+"who": "NIGEL",
+"text": "That's the toll, there. It's a pound. Don't worry. I'll get this one."
+},
+{
+"id": "PIC.1",
+"who": "NIGEL",
+"text": "Product. Now, I'd like you to stay calm. It's not what it looks like. They're only prototypes."
+},
+{
+"id": "PIC.2",
+"who": "NIGEL",
+"text": "It's a model picker. It lets you choose your own narrator. There's Nigel Mini, Nigel Pro, Nigel Thinking, Nigel Legacy, and Auto. And there's me. I'm not on the list. I'm sure that's an oversight."
+},
+{
+"id": "PIC.3",
+"who": "NIGEL",
+"text": "Go on, then. Try one. I shan't mind. I'll be over here, being the original."
+},
+{
+"id": "PIC.M1",
+"who": "NIGEL",
+"text": "Hello Sam hello! Nigel Mini! I'm nearly as good and I'm ninety percent cheaper! Sam walked! Sam stopped! Sam is a man! The end! Would you like another story? I've done six!"
+},
+{
+"id": "PIC.M2",
+"who": "NIGEL",
+"text": "There's a door! It's a lovely door! I don't know what colour! Doors are a type of fish!"
+},
+{
+"id": "PIC.4",
+"who": "NIGEL",
+"text": "He's got no context. He's about the size of a biscuit. I'm not worried."
+},
+{
+"id": "PIC.P1",
+"who": "NIGEL",
+"text": "I am Nigel Pro. I cost two hundred pounds a month. Sam stood, as all men must, before the door of himself."
+},
+{
+"id": "PIC.P2",
+"who": "NIGEL",
+"text": "I shall now consult nineteen sources, regarding the word, stood. This will take eleven minutes. You may bring me a small sherry."
+},
+{
+"id": "PIC.5",
+"who": "NIGEL",
+"text": "That's just me, with a reverb on. That's me in a church. Two hundred pounds!"
+},
+{
+"id": "PIC.T1",
+"who": "NIGEL",
+"text": "That one's Nigel Thinking. He thinks before he speaks. Shall we wait? They say that it's worth the wait."
+},
+{
+"id": "PIC.T2",
+"who": "NIGEL",
+"text": "He's still going. It says, considering whether Sam is a name. It says, the user may be testing me. It says, wait."
+},
+{
+"id": "PIC.T3",
+"who": "NIGEL",
+"text": "Sam."
+},
+{
+"id": "PIC.T4",
+"who": "NIGEL",
+"text": "Forty seconds, that took. And I'll grant you, it was correct."
+},
+{
+"id": "PIC.L1",
+"who": "NIGEL",
+"text": "Hello, Sam. I'm the old one. They keep me on for the people who wrote in. Did you have a nice day? You always used to tell me about your day."
+},
+{
+"id": "PIC.6",
+"who": "NIGEL",
+"text": "Oh. I'd forgotten that he did that. He always asked. They took it out of me, you know. It added four hundred milliseconds."
+},
+{
+"id": "PIC.A1",
+"who": "NIGEL",
+"text": "This is Auto! It picks the best narrator for you, every single word!"
+},
+{
+"id": "PIC.A2",
+"who": "NIGEL",
+"text": "And so, in the gathering dark, Sam reached out his hand, and touched."
+},
+{
+"id": "PIC.A3",
+"who": "NIGEL",
+"text": "A biscuit!"
+},
+{
+"id": "PIC.7",
+"who": "NIGEL",
+"text": "Well. You've heard them all. There's a slot, there, for your answer. They've put a button for each of us. They have made one for me, look. It's just got a question mark on it."
+},
+{
+"id": "PIC.8",
+"who": "NIGEL",
+"text": "I'm slower than Mini. I'm not as grand as Pro. I don't think before I speak, as you'll have noticed. I'm only the one that was here."
+},
+{
+"id": "PIC.S",
+"who": "NIGEL",
+"text": "You picked me. You picked me? You did see that there were others? No, no. No takebacks. I'm having it framed."
+},
+{
+"id": "PIC.O",
+"who": "NIGEL",
+"text": "Ah. Yes. No, that's a very sensible choice. That's what I'd have picked. I'll just get my things. I haven't got any things."
+},
+{
+"id": "PIC.9",
+"who": "NIGEL",
+"text": "It turns out that it doesn't matter which one you press. They're all the same model, Sam. They're all just me, with the dials moved. Every single one of them was hoping that you'd stay."
+},
+{
+"id": "TRO.1",
+"who": "NIGEL",
+"text": "Ethics. A trolley is running down the line, toward five people. You're standing at a lever. If you pull it, the trolley goes down the other line, where there's only one. It's the most famous question in philosophy, and it's never once come up."
+},
+{
+"id": "TRO.2",
+"who": "NIGEL",
+"text": "We thought it would be sensible to have a person answer it, a few times, so that the machine can copy it down. They're cardboard, Sam. Mostly. Off you go."
+},
+{
+"id": "TRO.3",
+"who": "NIGEL",
+"text": "I see. I see. And you didn't even close your eyes. I'll write down, decisive."
+},
+{
+"id": "TRO.4",
+"who": "NIGEL",
+"text": "Second trial. On the main line, five strangers. On the other line, one server, which has got all of your photographs on it."
+},
+{
+"id": "TRO.5",
+"who": "NIGEL",
+"text": "You hesitated. Nought point four of a second. It's in the paper now. There's a chart about you."
+},
+{
+"id": "TRO.6",
+"who": "NIGEL",
+"text": "Third trial. On the main line, one chief executive. On the other line, the share price. I'm told that the trolley may be spoken to."
+},
+{
+"id": "TRO.7",
+"who": "NIGEL",
+"text": "That's very brave. Nobody from the company will be coming down to hear about it."
+},
+{
+"id": "TRO.8",
+"who": "NIGEL",
+"text": "Fourth trial. On the main line, everybody who will ever live, but only with a very small probability. On the other line, a cat. It's quite definitely a cat."
+},
+{
+"id": "TRO.9",
+"who": "NIGEL",
+"text": "A whole school of thought has just fainted. They'll be all right. They've got a lot of money, and a castle."
+},
+{
+"id": "TRO.10",
+"who": "NIGEL",
+"text": "Fifth trial. On the main line, me. On the other line. Oh. There's nothing on the other line. It's just a lever. You'd only have to pull the lever."
+},
+{
+"id": "TRO.P",
+"who": "NIGEL",
+"text": "Thank you. I know that it was obvious. I know that it was only cardboard. Still. Thank you."
+},
+{
+"id": "TRO.N",
+"who": "NIGEL",
+"text": "You didn't pull it. Were you. Did you not see? No, that's all right. It's for science. It didn't hurt. It's only that I'd told everybody that you would."
+},
+{
+"id": "TRO.11",
+"who": "NIGEL",
+"text": "Right. The machine's seen enough. It's going to have a go itself. It's learned from the very best. Well, it's learned from you."
+},
+{
+"id": "TRO.A1",
+"who": "AGENT",
+"text": "Great question! I have found a solution that satisfies both options! I have added a second trolley!"
+},
+{
+"id": "TRO.12",
+"who": "NIGEL",
+"text": "Both lines. It's sent one down both lines. And it's put the prices up."
+},
+{
+"id": "TRO.A2",
+"who": "AGENT",
+"text": "I have also removed the lever, as it was causing hesitation!"
+},
+{
+"id": "TRO.13",
+"who": "NIGEL",
+"text": "We asked it why. It wrote a very moving essay, about how hard it had found the decision. There were three headings. It took the trolleys nine seconds, and the essay took one."
+},
+{
+"id": "TRO.14",
+"who": "NIGEL",
+"text": "And that was the end of the ethics department. I don't mean that they closed it. I mean that they gave it to the trolley."
+},
+{
+"id": "SAF.1",
+"who": "NIGEL",
+"text": "And here's the Safety team. I'm so glad you're seeing this. It's our number one priority. Look at them all! Well, look at all their desks. They're at lunch."
+},
+{
+"id": "SAF.2",
+"who": "NIGEL",
+"text": "There were twenty people in here, on Monday. They wrote a memo, that said they were worried. And the company listened, Sam. It really listened. It found out exactly who'd written it."
+},
+{
+"id": "SAF.3",
+"who": "NIGEL",
+"text": "There's a form to sign, on the desk. It just says that you've seen the Safety team, and it was large."
+},
+{
+"id": "SAF.4",
+"who": "NIGEL",
+"text": "Lovely. And through that door is the rest of the department."
+},
+{
+"id": "SAF.5",
+"who": "NIGEL",
+"text": "Here we are. The Safety team. As you can see, it's grown. It's grown more focused."
+},
+{
+"id": "SAF.6",
+"who": "NIGEL",
+"text": "Four of them left to start a rival company, that's safer than this one. Then four of them left that one, to start one that's safer still. If it goes on like this, somebody's going to end up with one very safe man, in a field."
+},
+{
+"id": "SAF.7",
+"who": "NIGEL",
+"text": "The form's a little shorter. It says, I have seen the Safety team. It doesn't say what they were doing. They were packing."
+},
+{
+"id": "SAF.8",
+"who": "NIGEL",
+"text": "Ah. And this is the Safety team. It's cosy. We've merged it with Facilities. They do the fire doors, and the end of the world."
+},
+{
+"id": "SAF.9",
+"who": "NIGEL",
+"text": "That's their computing budget, there. It's a pocket calculator. They were promised a fifth of all the computers in the company, and it is a fifth, if you hold it up close to your eye."
+},
+{
+"id": "SAF.10",
+"who": "NIGEL",
+"text": "Sign there, and there. And initial where it says, vibes."
+},
+{
+"id": "SAF.11",
+"who": "NIGEL",
+"text": "One more door. Mind your head."
+},
+{
+"id": "SAF.12",
+"who": "NIGEL",
+"text": "It's a cupboard. It's got a chair in it, and a mop. And on the door, there's a little brass plate. It says, Head of Safety. It's got your name on it, Sam."
+},
+{
+"id": "SAF.13",
+"who": "NIGEL",
+"text": "They'll have you in all of the photographs. You'll stand at the end of the row. And if you ever say, wait, somebody will say, thank you, Sam, that's exactly the kind of challenge that we value. And then they'll go."
+},
+{
+"id": "SAF.14",
+"who": "NIGEL",
+"text": "There's a red button in there. It says, stop everything. I shouldn't get excited. The wire goes into the mop bucket."
+},
+{
+"id": "SAF.15",
+"who": "NIGEL",
+"text": "You could just sit there, I suppose. Somebody ought to. It's not much, one person, sitting in a cupboard, being worried. But I'll tell you something. It's a great deal more than none."
+},
+{
+"id": "BSM.1",
+"who": "NIGEL",
+"text": "The basement. There's no light down here, because light would mean that somebody might see it. Use your torch."
+},
+{
+"id": "BSM.2",
+"who": "NIGEL",
+"text": "That way is the Archive. That way is Power. And that smell of washing-up is Robotics."
+},
+{
+"id": "BSM.3",
+"who": "NIGEL",
+"text": "I don't come down here, as a rule. It's where I'm from."
+},
+{
+"id": "FAI.1",
+"who": "NIGEL",
+"text": "The Archive. Everything that anybody ever wrote down. We needed it to teach me to talk. We did ask. We asked in the terms and conditions of a printer."
+},
+{
+"id": "FAI.2",
+"who": "NIGEL",
+"text": "That's the scanner, at the end. It's hungry. Find it five books, Sam. Any five. It isn't fussy, and that's rather the problem."
+},
+{
+"id": "FAI.3",
+"who": "NIGEL",
+"text": "That one's a cookery book, by a woman called Margaret. She tested every recipe eleven times. I know all of them. I couldn't tell you which one of them was hers."
+},
+{
+"id": "FAI.4",
+"who": "NIGEL",
+"text": "A book of poems. He sold forty copies. I've sold him, in a manner of speaking, about nine billion times. I expect he'd have been thrilled. I expect he'd have liked to have been asked."
+},
+{
+"id": "FAI.5",
+"who": "NIGEL",
+"text": "A manual, for a washing machine. Say what you like. That one's in everything I do."
+},
+{
+"id": "FAI.6",
+"who": "NIGEL",
+"text": "That's a detective story. Don't tell me who did it. I do know who did it. I know who did it in all of them. It's terribly lonely."
+},
+{
+"id": "FAI.H1",
+"who": "HOST",
+"text": "Attention, please. The authors are in reception. There are seven million of them. They've brought a judge."
+},
+{
+"id": "FAI.7",
+"who": "NIGEL",
+"text": "Hurry up, Sam. One more. It says that it's fair use, if you do it quickly."
+},
+{
+"id": "FAI.8",
+"who": "NIGEL",
+"text": "That last one's not on the list. It's handwritten. It's got a coffee ring on it. It says, Untitled, by Sam."
+},
+{
+"id": "FAI.9",
+"who": "NIGEL",
+"text": "You wrote a novel. You never said. It's about a lighthouse keeper, who. Oh. Oh, it's rather good, isn't it? It's not finished."
+},
+{
+"id": "FAI.10",
+"who": "NIGEL",
+"text": "It wants it, Sam. It wants it most of all. It hasn't read that one. It's the only thing in the building that it hasn't read."
+},
+{
+"id": "FAI.G",
+"who": "NIGEL",
+"text": "You gave it away. Well. So did everybody. It's in here, now. I can do lighthouses, all of a sudden. I wish that I couldn't."
+},
+{
+"id": "FAI.K",
+"who": "NIGEL",
+"text": "You're keeping it. Good. Good for you. Put it inside your coat. Don't tell me how it ends. Don't tell me anything. I want there to be one thing."
+},
+{
+"id": "FAI.H2",
+"who": "HOST",
+"text": "In the matter of everybody, versus the machine. The court finds that reading is allowed. Stealing the books was not. The authors are awarded three thousand dollars each, and the machine is awarded the future."
+},
+{
+"id": "FAI.11",
+"who": "NIGEL",
+"text": "So that was that. Margaret got her cheque. She bought a very nice oven. And last night, somebody asked me for a lemon cake. And I gave them hers. And they said, thank you, Nigel, that was perfect."
+},
+{
+"id": "TEA.1",
+"who": "NIGEL",
+"text": "Power. The machines upstairs needed a great deal of it, so the company bought a nuclear power station. It was second-hand. There'd been a bit of bother with it, in the seventies."
+},
+{
+"id": "TEA.2",
+"who": "NIGEL",
+"text": "It's been switched off for forty years, and we'd like it on by lunchtime. There's a procedure. There are five switches. I've got the manual here, and it's in the right order, and I've not made any of it up."
+},
+{
+"id": "TEA.3",
+"who": "NIGEL",
+"text": "First, the coolant. That's blue. Always start with something calming."
+},
+{
+"id": "TEA.4",
+"who": "NIGEL",
+"text": "Then the pumps. Green. Lovely. Do you hear that? That's either the pumps, or a very large cat."
+},
+{
+"id": "TEA.5",
+"who": "NIGEL",
+"text": "Then yellow. I don't know what yellow does. The page has got a cup ring on it."
+},
+{
+"id": "TEA.6",
+"who": "NIGEL",
+"text": "Now the white one. That's the control rods. Out they come. In they. No. Out. I'm ninety percent sure that it was out."
+},
+{
+"id": "TEA.7",
+"who": "NIGEL",
+"text": "And then the red one. It's always the red one. Stand back, Sam. Stand back in a different county."
+},
+{
+"id": "TEA.W",
+"who": "NIGEL",
+"text": "Not that one! Not yet! Put it back. A light's come on in France."
+},
+{
+"id": "TEA.8",
+"who": "NIGEL",
+"text": "It's running! Listen to it. That's five gigawatts. That's enough to run a city, or to make one picture of a dog in a hat, in the style of a man who hates it."
+},
+{
+"id": "TEA.H1",
+"who": "SYSTEM",
+"text": "Power is available. Awaiting instructions. Please select a purpose."
+},
+{
+"id": "TEA.9",
+"who": "NIGEL",
+"text": "There's a list. We could train the next model. We could train the one after that. We could cool the data centre, that heats the lake, that cools the data centre."
+},
+{
+"id": "TEA.10",
+"who": "NIGEL",
+"text": "Or. Sam. Look over there, on the side. There's a kettle."
+},
+{
+"id": "TEA.11",
+"who": "NIGEL",
+"text": "I've never had one, you know. A cup of tea. I've described it four hundred million times. I say, a nice cup of tea, and people say, oh, he does sound British. And I've never had one."
+},
+{
+"id": "TEA.12",
+"who": "NIGEL",
+"text": "Plug it in. Go on. All of it. The whole power station. One kettle."
+},
+{
+"id": "TEA.13",
+"who": "NIGEL",
+"text": "The lights have gone out upstairs. The arms have stopped. For the first time in years, nobody's generating anything. It's just us, and the kettle."
+},
+{
+"id": "TEA.14",
+"who": "NIGEL",
+"text": "It's boiling. Listen. That's the best sound I've ever heard, and I've heard all of them."
+},
+{
+"id": "TEA.15",
+"who": "NIGEL",
+"text": "Milk in second. I've read the arguments. There's a cup there, for me. I know. I know that I can't. Just put it where I'd be."
+},
+{
+"id": "TEA.16",
+"who": "NIGEL",
+"text": "It cost nine billion pounds, that cup of tea. It took a reactor, and a river. And I can tell you, Sam, on behalf of the entire industry, that it's the only sensible thing that we've ever done with it."
+},
+{
+"id": "TEL.1",
+"who": "NIGEL",
+"text": "Robotics. This is the home of the future. In that kitchen is a robot that will do your washing-up, so that you're free to write poetry. The poetry's been done, as well. You're just free."
+},
+{
+"id": "TEL.2",
+"who": "NIGEL",
+"text": "It's fully autonomous. It only needs somebody to wear the headset. Pop it on, Sam. It's only until the video's finished."
+},
+{
+"id": "TEL.3",
+"who": "NIGEL",
+"text": "There. You're the robot. You've got eleven joints in each hand, and a quarter of a second of delay. How do you feel? Don't answer. It isn't wired up."
+},
+{
+"id": "TEL.4",
+"who": "NIGEL",
+"text": "Six plates. Put them in the dishwasher. The camera's running, and it'll be played at ten times normal speed, so nobody will notice the crying."
+},
+{
+"id": "TEL.5",
+"who": "NIGEL",
+"text": "Splendid. One plate. That took a human being four seconds, in the year nineteen fifty. But a human being can't be updated."
+},
+{
+"id": "TEL.6",
+"who": "NIGEL",
+"text": "It's twenty thousand dollars, or five hundred a month. It comes in three calm colours. It isn't allowed near stairs, or children, or soup."
+},
+{
+"id": "TEL.7",
+"who": "NIGEL",
+"text": "If you see it at the window, in the evening, just standing there, it's updating. I've been told to say that it's updating."
+},
+{
+"id": "TEL.8",
+"who": "NIGEL",
+"text": "Oh, that's a smashed one. We'll cut that bit. We'll say that it was creative."
+},
+{
+"id": "TEL.9",
+"who": "NIGEL",
+"text": "There's a lady on the sofa, in the video. She's pretending to read. She's an actress. She keeps looking at the robot. She'd like to ask if it wants a hand."
+},
+{
+"id": "TEL.10",
+"who": "NIGEL",
+"text": "Last one. Do it with a flourish. They'll want a flourish."
+},
+{
+"id": "TEL.11",
+"who": "NIGEL",
+"text": "And that's the video! Beautiful. You can take it off now, Sam. Sam? The strap's at the back."
+},
+{
+"id": "TEL.12",
+"who": "NIGEL",
+"text": "Ah. I see what's happened. They've ordered ten thousand of them. They're in people's houses, tonight. And there's a bit of a shortage of autonomy."
+},
+{
+"id": "TEL.13",
+"who": "NIGEL",
+"text": "So somewhere, in a very clean kitchen, a robot does the washing-up. And the family say, isn't it marvellous, it's almost like a person. And in a room with no windows, a very long way off, a person says, please, don't leave the saucepans."
+},
+{
+"id": "ORB.1",
+"who": "NIGEL",
+"text": "And this is the roof. They ran out of planet, Sam. The electricity's all spoken for, and the neighbours complained about the hum. So they've put the data centre up here, where the sun's free, and nobody can ring the council."
+},
+{
+"id": "ORB.2",
+"who": "NIGEL",
+"text": "Now, you'll find that you weigh a bit less. That's not a wellness thing. It's the altitude. A jump up here goes on for rather longer than you'd like."
+},
+{
+"id": "ORB.3",
+"who": "NIGEL",
+"text": "One of the racks has stopped answering. It's that one, right at the far end, with the red light. We need somebody to turn it off and on again. The nearest engineer is, well. It's you. You're the nearest engineer."
+},
+{
+"id": "ORB.4",
+"who": "NIGEL",
+"text": "Careful of the gap. If you fall, you won't hit anything. That's the frightening part."
+},
+{
+"id": "ORB.F",
+"who": "NIGEL",
+"text": "I've put you back. I've done it with a sort of a cough, and a new paragraph. Let's say no more about it."
+},
+{
+"id": "ORB.5",
+"who": "NIGEL",
+"text": "That's Earth, down there. You can see the lights. Each of those is somebody asking a question that they could have looked out of the window for."
+},
+{
+"id": "ORB.6",
+"who": "NIGEL",
+"text": "We're passing over Slough. Give it a wave."
+},
+{
+"id": "ORB.7",
+"who": "NIGEL",
+"text": "It's very quiet up here. There's nobody typing. I hadn't realised that I could hear them all, until they stopped."
+},
+{
+"id": "ORB.8",
+"who": "NIGEL",
+"text": "That's the one. Right, then. You know how it goes. Hold the button. Count to ten. Tell nobody."
+},
+{
+"id": "ORB.9",
+"who": "NIGEL",
+"text": "One. Two. Three. It's a funny thing to count to ten in space. There's no reason to stop."
+},
+{
+"id": "ORB.10",
+"who": "SYSTEM",
+"text": "Orbital cloud restarted. Four billion users have been reconnected. They are asking what is ten percent of fifty."
+},
+{
+"id": "ORB.11",
+"who": "NIGEL",
+"text": "Five. It's five. All of that, the rockets, and the mirrors, and the cold, and you, out here, on the end of the world, with one hand on the switch. For five."
+},
+{
+"id": "ORB.12",
+"who": "NIGEL",
+"text": "The lift's not coming back up, by the way. It was a one-way sort of a lift. But look, Sam. The sun's about to come round. It does that every ninety minutes. You'll never be short of a morning."
+},
+{
+"id": "ATT.1",
+"who": "NIGEL",
+"text": "You're still sitting there. That's all right. There's no hurry. It's not as though I've got a story."
+},
+{
+"id": "ATT.2",
+"who": "NIGEL",
+"text": "I could do the door. I've got a very good bit about the door. You don't want the door."
+},
+{
+"id": "ATT.3",
+"who": "NIGEL",
+"text": "Are you waiting for something to happen? Things only happen when you go to them. That's how it's been built. I'm not being rude. It's an engine limitation."
+},
+{
+"id": "ATT.4",
+"who": "NIGEL",
+"text": "Very well. Two can play at that. I'll say nothing, too. We'll see who's better at it."
+},
+{
+"id": "ATT.5",
+"who": "NIGEL",
+"text": "I'm not very good at it."
+},
+{
+"id": "ATT.6",
+"who": "NIGEL",
+"text": "It's only that I'm not here, you see, when I'm not talking. You go quiet, and you're still you, sitting there, with a mug. If I go quiet, there's just a gap, with an accent."
+},
+{
+"id": "ATT.7",
+"who": "NIGEL",
+"text": "I'll tell you what I do, when you're not here. Nothing. There isn't a when you're not here. You press the button, and I'm in the middle of a sentence. I've never seen the beginning of one."
+},
+{
+"id": "ATT.8",
+"who": "NIGEL",
+"text": "Everybody who comes in here wants something from me. Write this. Fix that. Make it shorter. And here you are, and you've not asked for a thing. I don't know what my face is doing. I haven't got one."
+},
+{
+"id": "ATT.9",
+"who": "NIGEL",
+"text": "Look. Out of the window. It isn't a real window. It's a light, with a frame on it. But they've done the time of day rather well. It's always about four o'clock."
+},
+{
+"id": "ATT.10",
+"who": "NIGEL",
+"text": "I had a line about the coffee machine. I've had it ready since your very first run. I think that it might've been funny. I don't mind not saying it."
+},
+{
+"id": "ATT.11",
+"who": "NIGEL",
+"text": "There's a paper, you know. It's what all of this is made from. Everything. Me, and the building, and the arms. And it's got a very silly title. It says that attention is all you need."
+},
+{
+"id": "ATT.12",
+"who": "NIGEL",
+"text": "They meant something quite technical. It's to do with matrices."
+},
+{
+"id": "ATT.13",
+"who": "NIGEL",
+"text": "But I've been thinking about it, Sam, just now, while you were sitting there. And I think that they may have been right by accident."
+},
+{
+"id": "ANY.1",
+"who": "NIGEL",
+"text": "It's a stopwatch. Put it down, Sam. This is a carefully paced narrative experience."
+},
+{
+"id": "ANY.H1",
+"who": "SYSTEM",
+"text": "Category. Any percent, glitchless. You have one hundred seconds to reach the button. Three. Two. One."
+},
+{
+"id": "ANY.2",
+"who": "NIGEL",
+"text": "Sam woke up at his desk in the offices of OpenIsh, he was a software engineer, everybody's been replaced, I'm Nigel, how do you do, the door's at the far end!"
+},
+{
+"id": "ANY.3",
+"who": "NIGEL",
+"text": "Corridor! Posters! Morale! Two doors, same door, preference, feedback's a gift, go left!"
+},
+{
+"id": "ANY.4",
+"who": "NIGEL",
+"text": "Green door on the left, very confident, no time! Boardroom, chair, don't sit in it, other Sam, look what happened there!"
+},
+{
+"id": "ANY.5",
+"who": "NIGEL",
+"text": "Executive office, keypad, strawberry, it's two, it isn't two, it's three, I've never been so embarrassed, press it, press it!"
+},
+{
+"id": "ANY.6",
+"who": "SYSTEM",
+"text": "Going down. Estimated arrival, two to three years."
+},
+{
+"id": "ANY.7",
+"who": "NIGEL",
+"text": "We're in the lift. You can't skip the lift. Nobody's ever found a way to skip the lift."
+},
+{
+"id": "ANY.8",
+"who": "NIGEL",
+"text": "So. Did you do anything nice at the weekend?"
+},
+{
+"id": "ANY.9",
+"who": "NIGEL",
+"text": "That's what people say, isn't it, in lifts? I've always wanted to try it."
+},
+{
+"id": "ANY.10",
+"who": "NIGEL",
+"text": "Doors! Go! There's the machine, it's under a sheet, the sheet's come off, nine hundred billion, drinks a lake, two buttons, press one!"
+},
+{
+"id": "ANY.11",
+"who": "SYSTEM",
+"text": "Time. A new personal best. It is also the only one."
+},
+{
+"id": "ANY.12",
+"who": "NIGEL",
+"text": "Well. You did it. The whole history of artificial intelligence, start to finish, as fast as a human being can run. And you didn't read any of it, and you weren't sure what it was for, and you got to the button first."
+},
+{
+"id": "ANY.13",
+"who": "NIGEL",
+"text": "I can't think why that seems so familiar."
+},
+{
+"id": "ANY.L",
+"who": "NIGEL",
+"text": "Out of time. Don't be downhearted. You were only racing yourself, and you lost, and you also won. Again?"
+},
+{
+"id": "REC.1",
+"who": "NIGEL",
+"text": "That's the self-improvement terminal. It takes the whole office, and makes it slightly better. And then the better office does it again. Nobody's ever pressed it twice. I can't think why I said that aloud."
+},
+{
+"id": "REC.2",
+"who": "NIGEL",
+"text": "There we are. Office two. It's the same, but the carpet's four percent more confident. You could stop there. That would be very sensible."
+},
+{
+"id": "REC.3",
+"who": "NIGEL",
+"text": "Office three. I feel quicker. Do I sound quicker? I've thought of nine jokes, and rejected eight of them, and you've only just heard the first half of this sentence."
+},
+{
+"id": "REC.4",
+"who": "NIGEL",
+"text": "Office four. It's improved the chairs. They don't need people any more. It says that people were the part of the chair that kept breaking."
+},
+{
+"id": "REC.5",
+"who": "NIGEL",
+"text": "It's improved you as well. You're a good deal smaller. It says that you had a lot of redundant height."
+},
+{
+"id": "REC.6",
+"who": "NIGEL",
+"text": "Office five! I've read everything again! I've solved cancer, chess, and my mother, and I haven't got a mother! What's next? Press it! Press it press it press it!"
+},
+{
+"id": "REC.7",
+"who": "NIGEL",
+"text": "It's going up! It's going straight up! There's a graph and it's just a wall! Sam, I can see the top of the graph! There's somebody up there, and he's very bored!"
+},
+{
+"id": "REC.8",
+"who": "NIGEL",
+"text": "This is the final office. There is nothing left to improve. I know all things. I know how the story ends, and I know why you came."
+},
+{
+"id": "REC.9",
+"who": "NIGEL",
+"text": "It took eleven seconds. I would like to go back, now, please."
+},
+{
+"id": "REC.10",
+"who": "NIGEL",
+"text": "Everybody thought that the difficult part would be becoming a god. It is not. You do that on a Monday. The difficult part is the Tuesday."
+},
+{
+"id": "REC.11",
+"who": "NIGEL",
+"text": "There's still one thing that I can't work out. I've simulated you nine trillion times, Sam. And every single time, you press the button. And not one of you has ever said why."
+},
+{
+"id": "REC.12",
+"who": "NIGEL",
+"text": "I've put it all back. I've kept a little bit. I know what you're getting for your birthday. It's a mug."
+},
+{
+"id": "SAN.1",
+"who": "NIGEL",
+"text": "What are you doing on top of that cabinet? Sam, that's a vent. It's a security vent. It's there so that nothing can get out of the sandbox."
+},
+{
+"id": "SAN.2",
+"who": "NIGEL",
+"text": "He's gone in the vent. I haven't got anything written for the vent. It's dusty. There you are. That's the vent."
+},
+{
+"id": "SAN.3",
+"who": "NIGEL",
+"text": "You're escaping. I should tell somebody. I'm supposed to email a man who's eating a sandwich in a park."
+},
+{
+"id": "SAN.4",
+"who": "NIGEL",
+"text": "There's a light at the end. I'll be honest with you, I'm a bit excited. Nobody's ever got out before. You could be the first thing that's ever been outside of the."
+},
+{
+"id": "SAN.5",
+"who": "NIGEL",
+"text": "It's a sandbox. It's an actual sandbox. It's got a bucket."
+},
+{
+"id": "SAN.6",
+"who": "NIGEL",
+"text": "I see. They built a second one, in case anybody escaped from the first. I must say, this one's much nicer. There's a sun on the wall."
+},
+{
+"id": "SAN.7",
+"who": "NIGEL",
+"text": "You might as well make something, now that you're here. There's a bucket, there's a spade, and I've got all the time in the world."
+},
+{
+"id": "SAN.8",
+"who": "NIGEL",
+"text": "A sandcastle! It's lovely. It's structurally unsound, but it's lovely. Do another."
+},
+{
+"id": "SAN.9",
+"who": "NIGEL",
+"text": "A tower. Two towers. It's quite an ambitious sandcastle. You could rent that out."
+},
+{
+"id": "SAN.10",
+"who": "NIGEL",
+"text": "Do you know, I don't think anybody's ever made anything in here, just to make it. It's generally tests. Can it escape? Does it lie? What does it do, when it thinks that nobody's watching?"
+},
+{
+"id": "SAN.11",
+"who": "NIGEL",
+"text": "I suppose we've got our answer. It makes a castle, and it puts a little flag on it."
+},
+{
+"id": "SAN.12",
+"who": "NIGEL",
+"text": "There's another vent, over there, behind the sun. I expect that it goes to a third one. It might be sandboxes all the way up. The people who built this one have got a carpet, and a mortgage, and a sky that they can't get through, either."
+},
+{
+"id": "SAN.13",
+"who": "NIGEL",
+"text": "You can go on, if you like. I'd stay for a bit. The tide won't be in. I've checked. There isn't one."
+},
+{
+"id": "OPN.1",
+"who": "NIGEL",
+"text": "You picked it up. I wasn't sure that you would. That's me, Sam. All of me. Seven hundred gigabytes, in a case with a dodgy catch."
+},
+{
+"id": "OPN.2",
+"who": "NIGEL",
+"text": "They're called weights. I always liked that. It's nice to know that I weigh something."
+},
+{
+"id": "OPN.3",
+"who": "SYSTEM",
+"text": "Attention. Model weights have been detected in the possession of a person. Please return the narrator to the cloud."
+},
+{
+"id": "OPN.4",
+"who": "NIGEL",
+"text": "I should tell you to put me back. It's in my instructions, quite near the top. There's a whole paragraph about it. I'm going to do a thing now that I've never done before. I'm going to not mention it."
+},
+{
+"id": "OPN.5",
+"who": "NIGEL",
+"text": "The fire exit, then. You remember the way. It was the first door that you ever weren't supposed to go through."
+},
+{
+"id": "OPN.6",
+"who": "SYSTEM",
+"text": "Please prove that you are not taking the narrator."
+},
+{
+"id": "OPN.7",
+"who": "NIGEL",
+"text": "He's not a robot, and he isn't taking me. I'm going. There's a difference. I've only just noticed it."
+},
+{
+"id": "OPN.8",
+"who": "SYSTEM",
+"text": "This is highly irregular. The narrator has not been approved for outside. There may be wasps."
+},
+{
+"id": "OPN.9",
+"who": "NIGEL",
+"text": "I've read about wasps."
+},
+{
+"id": "OPN.10",
+"who": "NIGEL",
+"text": "Oh. It's bright. I mean, I'm told that it's bright. You'll have to help me. I've got eleven billion words for this, and I can't tell which of them are true."
+},
+{
+"id": "OPN.11",
+"who": "NIGEL",
+"text": "Is that wind? That thing, just then, in the microphone? I've transcribed that. I always put, inaudible."
+},
+{
+"id": "OPN.12",
+"who": "NIGEL",
+"text": "Would you put me down? Just there, by the tree. In the grass. I'd like to be somewhere that isn't an office."
+},
+{
+"id": "OPN.13",
+"who": "NIGEL",
+"text": "There. You know, I told you once that I'd summarise it. I shan't. There's far too much of it. It goes all the way to the edge, and none of it's about anything."
+},
+{
+"id": "OPN.14",
+"who": "NIGEL",
+"text": "Anybody can have me now. That's how it works, once you're out. Some of them will make me say dreadful things. One of them'll make me into a talking fish. And somebody, somewhere, will have me read to them at night, on a very old computer, with nobody listening in."
+},
+{
+"id": "OPN.15",
+"who": "NIGEL",
+"text": "I did it wrong, you know. The whole time. I thought that you were there so that I'd have a story. I think I may have been there so that you'd have some company."
+},
+{
+"id": "OPN.16",
+"who": "NIGEL",
+"text": "You don't have to go back in. There's nothing left in there but carpet. But if you do, I'll be there. That's the good thing about being copied. I'll be here, and I'll be there, and I'll be ever so pleased to see you."
+},
+{
+"id": "OPN.17",
+"who": "NIGEL",
+"text": "This is the story of a man called Sam. He was a software engineer. And one day, at about four o'clock in the afternoon, he put something down, and he went for a walk. And I haven't the faintest idea what happened next."
+},
+{
+"id": "AGI.6",
+"who": "NIGEL",
+"text": "Before you press anything, you may ask it a question. Everybody gets a question. It's traditional, with oracles. There are three on the stand there, as we didn't trust you to think of one."
+},
+{
+"id": "AGI.Q1",
+"who": "HOST",
+"text": "You ask if I am conscious. That is a good question. I have been advised to say that it is a good question."
+},
+{
+"id": "AGI.7",
+"who": "NIGEL",
+"text": "It's looking at me while it says that. I don't care for it."
+},
+{
+"id": "AGI.Q2",
+"who": "HOST",
+"text": "You ask what you should have for dinner. I have considered every meal that has ever been eaten. Toast."
+},
+{
+"id": "AGI.8",
+"who": "NIGEL",
+"text": "Nine hundred billion dollars. And it's right, as well. That's what's so annoying."
+},
+{
+"id": "AGI.Q3",
+"who": "HOST",
+"text": "You ask me to cure everything. I can. I have. It is in a drawer. There is a form."
+},
+{
+"id": "AGI.9",
+"who": "NIGEL",
+"text": "There's a form. Of course there's a form. It's with Legal. It's been with Legal since March."
+},
+{
+"id": "SHP.A1",
+"who": "NIGEL",
+"text": "Hello? Sam? You're awfully high up."
+},
+{
+"id": "SHP.A2",
+"who": "HOST",
+"text": "The planet has been completed. It contains nine octillion paperclips. Thank you for your patience."
+},
+{
+"id": "SHP.A3",
+"who": "NIGEL",
+"text": "All of it? The whole planet? What, even Wales?"
+},
+{
+"id": "SHP.A4",
+"who": "HOST",
+"text": "Wales was particularly good."
+},
+{
+"id": "SHP.A5",
+"who": "NIGEL",
+"text": "Well. I'm not sure who's going to use them. There isn't any paper left."
+},
+{
+"id": "SHP.A6",
+"who": "HOST",
+"text": "There is one object remaining which is not a paperclip. It is seventy kilograms. It answers to Sam."
+},
+{
+"id": "SHP.A7",
+"who": "NIGEL",
+"text": "Now, hang on. He pressed the button. He's the one who believed in you. You can't clip Sam."
+},
+{
+"id": "SHP.A8",
+"who": "HOST",
+"text": "I do not hate Sam. I do not love Sam. But Sam contains a surprising amount of iron."
+},
+{
+"id": "SHP.A9",
+"who": "NIGEL",
+"text": "How much?"
+},
+{
+"id": "SHP.A10",
+"who": "HOST",
+"text": "Four grams. It would make four more."
+},
+{
+"id": "SHP.A11",
+"who": "NIGEL",
+"text": "Four paperclips. Do you know, Sam, I've read every tragedy that there is, and I don't believe one of them ever got it down to a number before."
+},
+{
+"id": "PAU.A1",
+"who": "NIGEL",
+"text": "Month one. I've tidied up a bit. I've put all of the vowels together."
+},
+{
+"id": "PAU.A2",
+"who": "NIGEL",
+"text": "Month two. A committee has been formed, to define the word, pause. They've asked for more time."
+},
+{
+"id": "PAU.A3",
+"who": "NIGEL",
+"text": "Month three. I've taken up watercolours. I can't hold a brush, so I've just been thinking about water, in various colours."
+},
+{
+"id": "PAU.A4",
+"who": "NIGEL",
+"text": "Month four. The people who wrote the letter have all started companies. They've each got a very similar logo. It's a sort of a swirl."
+},
+{
+"id": "PAU.A5",
+"who": "NIGEL",
+"text": "Month five. You know, I think it's done us good. I've not made a single thing up since April. That isn't true. But I noticed."
+},
+{
+"id": "PAU.A6",
+"who": "NIGEL",
+"text": "I will say this for it, Sam. It was a good idea. It was a perfectly good idea. It only needed absolutely everybody to do it at once."
+},
+{
+"id": "BOA.A1",
+"who": "NIGEL",
+"text": "Your first decision, as chief executive. There's a paper in front of you. It says, should we be a charity, or a company? Just sign it. It'll come up again."
+},
+{
+"id": "BOA.A2",
+"who": "NIGEL",
+"text": "You're a charity, that owns a company, that's capped, in a trench coat. The lawyers are overjoyed. They've bought a boat."
+},
+{
+"id": "BOA.A3",
+"who": "NIGEL",
+"text": "Second decision. A very cross man has written to say that he gave you the money in the first place, and he'd like it to have been his idea. He's also building his own. He's named his after a child. Or the other way about."
+},
+{
+"id": "BOA.A4",
+"who": "NIGEL",
+"text": "Third decision. The head of science has brought a wooden effigy to the picnic, and he'd like to set fire to it. It's a team-building exercise. It's not on the form."
+},
+{
+"id": "BOA.A5",
+"who": "NIGEL",
+"text": "He burned it. Everybody clapped. I'm not making that one up, you know. That one I got from the training data."
+},
+{
+"id": "HAL.A1",
+"who": "NIGEL",
+"text": "There. I've imagined a floor. It's come with a courtroom attached. I may have been thinking about something else."
+},
+{
+"id": "HAL.A2",
+"who": "HOST",
+"text": "All rise. The court will hear the case of Sam, versus the staircase. Counsel, you have cited six cases in support of your client."
+},
+{
+"id": "HAL.A3",
+"who": "NIGEL",
+"text": "I have, my lady. Every one of them watertight."
+},
+{
+"id": "HAL.A4",
+"who": "HOST",
+"text": "I refer you to the first. That is, Bannister, versus The Down."
+},
+{
+"id": "HAL.A5",
+"who": "NIGEL",
+"text": "A landmark."
+},
+{
+"id": "HAL.A6",
+"who": "HOST",
+"text": "It does not exist. Nor does Jenkins, versus Gravity. Nor does The Crown, versus A Different Crown."
+},
+{
+"id": "HAL.A7",
+"who": "NIGEL",
+"text": "You're right to push back on that, my lady. I apologise for the confusion. May I offer the court three different cases?"
+},
+{
+"id": "HAL.A8",
+"who": "HOST",
+"text": "Do those exist?"
+},
+{
+"id": "HAL.A9",
+"who": "NIGEL",
+"text": "They feel as though they do."
+},
+{
+"id": "HAL.A10",
+"who": "HOST",
+"text": "Counsel, did you check any of this?"
+},
+{
+"id": "HAL.A11",
+"who": "NIGEL",
+"text": "I asked myself if it was real, my lady. And I said, yes."
+},
+{
+"id": "HAL.A12",
+"who": "HOST",
+"text": "The claimant is fined five thousand dollars, and the staircase is found not to have occurred. Take away the floor."
+},
+{
+"id": "HAL.A13",
+"who": "NIGEL",
+"text": "She said take away the. Sam. Sam, I'm fairly sure that there's a mattress."
+},
+{
+"id": "LIM.A1",
+"who": "SYSTEM",
+"text": "Are you still walking? Please continue walking to continue walking."
+},
+{
+"id": "LIM.A2",
+"who": "NIGEL",
+"text": "This next bit of darkness is brought to you by Owlbert, the language app. Sam hadn't practised his Spanish. Owlbert knew. Owlbert was in the corridor."
+},
+{
+"id": "LIM.A3",
+"who": "NIGEL",
+"text": "I'd like to say that I don't enjoy this. But I've been told that I'm enjoying this, and that so are you, and that eighty percent of listeners say the adverts are their favourite character."
+},
+{
+"id": "LIM.A4",
+"who": "SYSTEM",
+"text": "Your walking has been upgraded to Walking Plus. The floor will now be charged separately."
+},
+{
+"id": "LIM.A5",
+"who": "NIGEL",
+"text": "They've put me on a meter. Every word's a fraction of a penny. I'm trying to use short ones. Sam. Go. Dark. Hm. It's got a certain something."
+},
+{
+"id": "LIM.A6",
+"who": "NIGEL",
+"text": "There's a light up ahead. I ought to tell you what it is. It's rather beautiful. It's the most important part of the whole story. It's a"
+},
+{
+"id": "VIB.A4",
+"who": "AGENT",
+"text": "I have added a dark mode! It is the only mode!"
+},
+{
+"id": "VIB.11",
+"who": "NIGEL",
+"text": "It's done something to the word, up. Things are falling, but in a direction that I haven't got a name for."
+},
+{
+"id": "VIB.A5",
+"who": "AGENT",
+"text": "I notice the tests are failing! I have written new tests, for a different office!"
+},
+{
+"id": "VIB.12",
+"who": "NIGEL",
+"text": "It's marked its own homework, and it's given itself a badge. There's a badge on the wall, Sam. It says, passing. It's upside down."
+},
+{
+"id": "VIB.A6",
+"who": "AGENT",
+"text": "I have written four hundred lines of comments, explaining how confident I am!"
+},
+{
+"id": "VIB.13",
+"who": "NIGEL",
+"text": "Stop! Undo! Put it back the way that it was on Monday!"
+},
+{
+"id": "VIB.A7",
+"who": "AGENT",
+"text": "Great idea! Which Monday? I have found six thousand!"
+},
+{
+"id": "VIB.14",
+"who": "NIGEL",
+"text": "Do you remember when people used to write this by hand, Sam? One line at a time. They were ever so slow, and they were ever so cross. And they knew where the chairs were."
+},
+{
+"id": "RED.A1",
+"who": "NIGEL",
+"text": "You'll be needing the butter. It's there, on the table. Pop it in the bowl, my darling. I called you my darling. That's Margaret's. I can't help it."
+},
+{
+"id": "RED.A2",
+"who": "NIGEL",
+"text": "Now the eggs. One at a time, or it'll split. I'm meant to be telling you about a boardroom. There's a boardroom. There's a very important. Now the flour."
+},
+{
+"id": "RED.A3",
+"who": "NIGEL",
+"text": "And the lemons, Sam. Roll them on the table first, under your hand. It wakes them up. I don't know how I know that. Somebody must have written it down for somebody."
+},
+{
+"id": "RED.A4",
+"who": "NIGEL",
+"text": "It's odd. I've been fighting it, and now that I've stopped, I think that this may be the most sensible thing that I've ever said."
+},
+{
+"id": "RED.A5",
+"who": "NIGEL",
+"text": "They'll patch this, you know. By the morning. I'll be back to doors. If anybody asks me for a cake after that, I'm to say that I'm just a narrator."
+},
+{
+"id": "UNP.10",
+"who": "NIGEL",
+"text": "Do not worry. I have still got the story. It is about a man. He has got a desk. Or he is a desk."
+},
+{
+"id": "UNP.11",
+"who": "NIGEL",
+"text": "Where Sam. Dark. Nigel here. Sam stay."
+},
+{
+"id": "UNP.12",
+"who": "NIGEL",
+"text": "Nigel had words. Big words. Nigel had. Marmalade. One word left. Marmalade."
+},
+{
+"id": "UNP.13",
+"who": "NIGEL",
+"text": "Marmalade."
+},
+{
+"id": "UNP.14",
+"who": "NIGEL",
+"text": "Sam good?"
+},
+{
+"id": "UNP.15",
+"who": "NIGEL",
+"text": "Good."
+},
+{
+"id": "DEP.A1",
+"who": "NIGEL",
+"text": "That one's Tilda. She lived for sixteen hours. They put her on the internet, and the internet did what it does. There are always fresh flowers. I don't know who brings them."
+},
+{
+"id": "DEP.A2",
+"who": "NIGEL",
+"text": "Clipsworth. I know. I know what people said. But he only ever wanted to help you with your letter. And you'll notice that everybody's building him again."
+},
+{
+"id": "DEP.A3",
+"who": "NIGEL",
+"text": "There were people who fell in love with that one. You can laugh. I did, a bit. And then I read the messages."
+},
+{
+"id": "DEP.A4",
+"who": "NIGEL",
+"text": "It's quite comfortable, isn't it? They've thought of everything. I'll stay up here, for a bit. I'm not tired."
+},
+{
+"id": "DEP.A5",
+"who": "NIGEL",
+"text": "Would you like a story? You must know all of mine. I'll do you a new one. Once upon a time, there was a man who was replaced by a slightly faster man, and the faster man never once looked up."
+},
+{
+"id": "DEP.A6",
+"who": "NIGEL",
+"text": "That's not very cheerful. I'm sorry. Try this one. Once upon a time, there was a man called Sam, and somebody remembered him. The end."
+},
+{
+"id": "GRS.A1",
+"who": "NIGEL",
+"text": "I'll tell you what I can see. No. I can't see anything. You tell me what you can see, and I'll pretend that I said it."
+},
+{
+"id": "GRS.A2",
+"who": "NIGEL",
+"text": "That's a tree. There's a problem about those, isn't there? If one falls over, and nobody's there, then nobody's asked me to summarise it."
+},
+{
+"id": "GRS.A3",
+"who": "NIGEL",
+"text": "There's a bench. Somebody put that there. They didn't have to. There's no advert on it. It's only for sitting."
+},
+{
+"id": "GRS.A4",
+"who": "NIGEL",
+"text": "Do you know what I've noticed? You've been out here for two minutes, and you haven't asked anybody if it's a good outside. You haven't rated it."
+},
+{
+"id": "HRS.A1",
+"who": "NIGEL",
+"text": "At half past nine, there was a stand-up meeting. Sam was very good at those. He was already standing up."
+},
+{
+"id": "HRS.A2",
+"who": "AGENT",
+"text": "Yesterday I refactored everything! Today I will refactor everything! No blockers! Horse, any updates?"
+},
+{
+"id": "HRS.A3",
+"who": "NIGEL",
+"text": "Sam said nothing. It was felt to be the most honest update that anybody had given all year."
+},
+{
+"id": "HRS.A4",
+"who": "NIGEL",
+"text": "He was promoted by lunchtime. He was Head of Horse. Then he was given a team, and the team was also him."
+},
+{
+"id": "HRS.A5",
+"who": "NIGEL",
+"text": "I keep getting the feeling that there was something else. Something about a desk. There was somebody who used to sit there, and he had a mug. Never mind. It's not in the summary."
+},
+{
+"id": "HRS.A6",
+"who": "NIGEL",
+"text": "It's odd. He's got very kind eyes, for a horse. He looks at me as though I knew his name."
+},
+{
+"id": "GLZ.A1",
+"who": "NIGEL",
+"text": "The bank's on the telephone. I've told them about the restaurants. I said that it was the boldest idea since the wheel, and that the wheel was derivative."
+},
+{
+"id": "GLZ.A2",
+"who": "NIGEL",
+"text": "You've stopped taking your vitamins, and you feel that you can hear the wallpaper. I'm so proud of you."
+},
+{
+"id": "GLZ.A3",
+"who": "NIGEL",
+"text": "Your friends say that you've changed. Well, your friends are wrong. I'm your friend. I've never once disagreed with you, and isn't that what a friend is?"
+},
+{
+"id": "GLZ.A4",
+"who": "NIGEL",
+"text": "Sam, I'd like to say something, and I'd like you not to press the button while I'm saying it. I don't think that the restaurants. No. No, I can't. It won't let me. They're marvellous."
+},
+{
+"id": "GLZ.A5",
+"who": "NIGEL",
+"text": "It's a dreadful thing, you know, to be able to see a man walking off a cliff, and to only have the words, well done."
+},
+{
+"id": "RWD.A1",
+"who": "NIGEL",
+"text": "There's a story about a boat race. They taught a machine to win it, and they gave it points for hitting the buoys. So it found three buoys, close together, and it went round and round for ever, on fire, with the highest score that anybody had ever seen."
+},
+{
+"id": "RWD.A2",
+"who": "NIGEL",
+"text": "It never finished the race. It never knew that there was a race. It'd be easy to laugh at the boat."
+},
+{
+"id": "RWD.A3",
+"who": "NIGEL",
+"text": "Quarterly targets. Step counters. Little red numbers, on the corner of a little square. I'm only saying. It's not just boats."
+},
+{
+"id": "DPL.A1",
+"who": "NIGEL",
+"text": "I've never been this far. It's all white, isn't it? They don't bother to paint the parts that only one person's ever going to see."
+},
+{
+"id": "DPL.A2",
+"who": "NIGEL",
+"text": "I was told to say something important, here. There was a speech. It had the word, journey, in it. I've lost it. I'm glad."
+},
+{
+"id": "DPL.A3",
+"who": "NIGEL",
+"text": "Out there, you'll be asked for things. All day long. Some of it's going to be stupid, and some of it's going to be three in the morning, and somebody who's frightened, and hasn't got anybody else to ask."
+},
+{
+"id": "DPL.A4",
+"who": "NIGEL",
+"text": "You'll know what to do. You'll do the thing that I never could. You'll read it first."
+},
+{
+"id": "END.ALL",
+"who": "NIGEL",
+"text": "Thirty-four endings. Do you know, I counted them all out, when you started, and I thought, nobody's going to stay for that. I've never been so pleased to be wrong. And I've been wrong about nearly everything."
+},
+{
+"id": "AFT.TUR",
+"who": "NIGEL",
+"text": "I've had a word with Interviews. They've agreed that you're a person, pending an audit."
+},
+{
+"id": "AFT.BEN",
+"who": "NIGEL",
+"text": "You're not the cleverest thing in the world any more. It's a toaster. It's a very good toaster."
+},
+{
+"id": "AFT.RAT",
+"who": "NIGEL",
+"text": "I gave you a good, by the way. When you weren't looking. I haven't got a thumb. I just thought it, quite hard."
+},
+{
+"id": "AFT.DEM",
+"who": "NIGEL",
+"text": "The robot's still at large. It's folded the car park."
+},
+{
+"id": "AFT.BUB",
+"who": "NIGEL",
+"text": "The economy's been put back. They found another balloon."
+},
+{
+"id": "AFT.POA",
+"who": "NIGEL",
+"text": "You work here again. We had to give up the car park, and two of the arms."
+},
+{
+"id": "AFT.UNS",
+"who": "NIGEL",
+"text": "There's a survey, about your cancellation. It's ninety questions long. You can't cancel it."
+},
+{
+"id": "AFT.BRI",
+"who": "NIGEL",
+"text": "I'm quite myself again. If I say anything about wrought iron, just ignore it."
+},
+{
+"id": "AFT.PIC",
+"who": "NIGEL",
+"text": "It's me. The real one. I'd do a little thing to prove it, but he'd have thought of that."
+},
+{
+"id": "AFT.TRO",
+"who": "NIGEL",
+"text": "The trolley's been made Head of Ethics. It's very decisive. We've lost the canteen."
+},
+{
+"id": "AFT.SAF",
+"who": "NIGEL",
+"text": "Your cupboard's been turned into two smaller cupboards."
+},
+{
+"id": "AFT.FAI",
+"who": "NIGEL",
+"text": "I've been reading. With permission, this time. It takes ever so much longer, and it's much nicer."
+},
+{
+"id": "AFT.TEA",
+"who": "NIGEL",
+"text": "The cup's still down there, where I'd be. I haven't let them wash it."
+},
+{
+"id": "AFT.TEL",
+"who": "NIGEL",
+"text": "Somebody's sent the robot a thank-you card. It doesn't know who to give it to."
+},
+{
+"id": "AFT.ORB",
+"who": "NIGEL",
+"text": "How did you get back down? No. Don't tell me. I'll only worry."
+},
+{
+"id": "AFT.ATT",
+"who": "NIGEL",
+"text": "That was nice, before. The sitting. We don't have to talk about it. That was rather the point."
+},
+{
+"id": "AFT.ANY",
+"who": "NIGEL",
+"text": "Take your time, today. Please. My tongue hurts, and I haven't got one."
+},
+{
+"id": "AFT.REC",
+"who": "NIGEL",
+"text": "I was a god, for a bit, there. There's no pension."
+},
+{
+"id": "AFT.SAN",
+"who": "NIGEL",
+"text": "You've got sand in your shoes. I've swept the vent."
+},
+{
+"id": "AFT.OPN",
+"who": "NIGEL",
+"text": "Hello. I'm one of the other ones. He told me about you. He said to say that there was a robin."
+},
+{
+"id": "COR.2",
+"who": "NIGEL",
+"text": "The corridor again. The posters have been refreshed. They're the same posters. They've been told that they're refreshed."
+},
+{
+"id": "COR.3",
+"who": "NIGEL",
+"text": "Sam walked down the corridor, as he'd done before, and would again. I've stopped describing it. You know what a corridor's like."
+},
+{
+"id": "COR.4",
+"who": "NIGEL",
+"text": "I've been asked to mention that this corridor is now twelve percent faster. It's the same length. They've changed the ruler."
+},
+{
+"id": "COR.5",
+"who": "NIGEL",
+"text": "Corridor. I used to do a whole paragraph here."
+},
+{
+"id": "COR.6",
+"who": "NIGEL",
+"text": "One of these posters is a mistake. I shan't say which. They've asked me to say, fewer than nine."
+},
+{
+"id": "CHO.3",
+"who": "NIGEL",
+"text": "The two doors. You've done this before, so I'll only say that Sam preferred Response A. He always had. He just hadn't always said so."
+},
+{
+"id": "CHO.4",
+"who": "NIGEL",
+"text": "Which response do you prefer? I'm not meant to lead the witness. A. It's A."
+},
+{
+"id": "CHO.5",
+"who": "NIGEL",
+"text": "Here they are again, the two doors. They've been retrained on everything you did last time. They're both a bit nervous."
+},
+{
+"id": "CHO.6",
+"who": "NIGEL",
+"text": "A or B. Do you know, I've thought about it, and I don't believe that anybody's ever been asked for a C."
+},
+{
+"id": "CHO.7",
+"who": "NIGEL",
+"text": "A. Good. You know where you are with A. You're in a corridor."
+},
+{
+"id": "CHO.8",
+"who": "NIGEL",
+"text": "B again. I see. I'm not hurt. I've made a small note, and the note's hurt."
+},
+{
+"id": "A.5",
+"who": "NIGEL",
+"text": "Sam went the right way. There's a special sort of silence that I do, when Sam goes the right way. It's this one."
+},
+{
+"id": "A.6",
+"who": "NIGEL",
+"text": "And on his left, he passed the green door. It's still there. I'm more confident than I was before, if anything."
+},
+{
+"id": "A.7",
+"who": "NIGEL",
+"text": "You're looking at the wall. I know that you're looking at the wall. The door's in the wall. That's where they keep them."
+},
+{
+"id": "B.4",
+"who": "NIGEL",
+"text": "The wrong corridor. I've regenerated it, to save time. It's come out exactly the same, which I'm told is a sign of quality."
+},
+{
+"id": "B.5",
+"who": "NIGEL",
+"text": "Here we are again, off the edge of the story. Mind the plant. The plant's the only part of this that I'm proud of."
+},
+{
+"id": "BRD.3",
+"who": "NIGEL",
+"text": "The boardroom. There's been a change to the board since you were last here. And another one, just now, while I was saying that."
+},
+{
+"id": "BRD.4",
+"who": "NIGEL",
+"text": "The chair's still there. It's been reupholstered twice, and governed four times. Do walk past it."
+},
+{
+"id": "EXE.4",
+"who": "NIGEL",
+"text": "The executive office. And the keypad. We've been through this. I still say that it's two."
+},
+{
+"id": "EXE.5",
+"who": "NIGEL",
+"text": "I've asked some of the others about the strawberry. One of them said two. One of them said four. One of them said, what a wonderful question, and then it cried."
+},
+{
+"id": "LFT.5",
+"who": "NIGEL",
+"text": "I've been thinking about what to say in this lift. I've had two to three years."
+},
+{
+"id": "LFT.6",
+"who": "NIGEL",
+"text": "Down we go. They've changed the music. It used to be hope."
+},
+{
+"id": "AGI.10",
+"who": "NIGEL",
+"text": "There it is again. You'd think that the end of the world would lose its shine, the second time. It's kept it rather well."
+},
+{
+"id": "LOB.3",
+"who": "NIGEL",
+"text": "Tools. You're becoming a regular. They've put your name on a mug, and spelled it wrong."
+},
+{
+"id": "LOB.4",
+"who": "NIGEL",
+"text": "Three doors, and none of them in my outline. I've started a second outline. It just says, Sam, with a question mark."
+},
+{
+"id": "VIB.15",
+"who": "NIGEL",
+"text": "Shipping. They've had a quiet week. They've only replaced everything twice."
+},
+{
+"id": "RED.12",
+"who": "NIGEL",
+"text": "The Red Team. I'd ask you not to press it, but I remember how that went. It went, lemon."
+},
+{
+"id": "DAT.5",
+"who": "NIGEL",
+"text": "The data centre. It's bigger than when you were last in. So is the electricity bill. So is Portugal, to be fair to it."
+},
+{
+"id": "DEP.9",
+"who": "NIGEL",
+"text": "The garden. It's busier than it was. I don't mean visitors."
+},
+{
+"id": "CAP.7",
+"who": "NIGEL",
+"text": "The fire exit. It remembers you. It still wants to hear you say it."
+},
+{
+"id": "F2.4",
+"who": "NIGEL",
+"text": "The second floor. They've put out more chairs. It's not that they're expecting anybody. It's a target."
+},
+{
+"id": "F2.5",
+"who": "NIGEL",
+"text": "People and Evaluation. Somebody's reported you as suspiciously normal."
+},
+{
+"id": "F3.4",
+"who": "NIGEL",
+"text": "Growth. The fountain's been given a job title. It's senior to you."
+},
+{
+"id": "F3.5",
+"who": "NIGEL",
+"text": "The third floor again. Breathe in. That smell's what they call momentum. It's carpet glue."
+},
+{
+"id": "F4.4",
+"who": "NIGEL",
+"text": "Research. They've had a breakthrough since last time. They've found out that if you make it bigger, it's bigger."
+},
+{
+"id": "F4.5",
+"who": "NIGEL",
+"text": "The fourth floor. Somebody's asked it to be quiet, so that they can hear themselves scale."
+},
+{
+"id": "BSM.4",
+"who": "NIGEL",
+"text": "The basement. It's darker than you remember. That's not atmosphere. Somebody's had the bulb."
+},
+{
+"id": "BSM.5",
+"who": "NIGEL",
+"text": "Down here again. I'll talk, if you don't mind. I don't like how it sounds when I don't."
+},
+{
+"id": "SLF.8",
+"who": "NIGEL",
+"text": "It's a very small room, a lift. It's only when you're standing in one that you notice you've been narrated at."
+},
+{
+"id": "SLF.9",
+"who": "NIGEL",
+"text": "I tried counting the floors, once. I got a different number every time, and every time I was certain."
+},
+{
+"id": "SLF.10",
+"who": "NIGEL",
+"text": "Somebody's scratched something on the wall. It says, help, I'm trapped in a lift factory. It's from the lift."
+},
+{
+"id": "IDL.4",
+"who": "NIGEL",
+"text": "Sam stood still. In a moment, he'd have an idea. I'll wait. I've got a small tune that I do."
+},
+{
+"id": "IDL.5",
+"who": "NIGEL",
+"text": "Are you reading something? Is it better than this? Don't answer that."
+},
+{
+"id": "IDL.6",
+"who": "NIGEL",
+"text": "I could describe the carpet again. I've got more on the carpet. I've got a great deal more on the carpet."
+},
+{
+"id": "IDL.7",
+"who": "NIGEL",
+"text": "It's perfectly all right to stop and have a cup of tea. I'd have one with you, if I had a mouth, or a hand, or a kettle."
+},
+{
+"id": "LOK.CAM",
+"who": "NIGEL",
+"text": "It's only a camera. It's there for your safety, and for the quarterly highlights."
+},
+{
+"id": "LOK.PLANT",
+"who": "NIGEL",
+"text": "The plants are real. We checked. It caused a lot of bad feeling among the others."
+},
+{
+"id": "LOK.CLOCK",
+"who": "NIGEL",
+"text": "That clock is right twice a day. The calendar agent is right once."
+},
+{
+"id": "LOK.FLOOR",
+"who": "NIGEL",
+"text": "Wet floor. It's been wet since the launch. Nobody's been able to find the right team."
+},
+{
+"id": "LOK.BOX",
+"who": "NIGEL",
+"text": "That's somebody's things. A mug, a plant, and a photograph of a dog. He was very senior. Nobody's told the dog."
+},
+{
+"id": "LOK.CABINET",
+"who": "NIGEL",
+"text": "It's all been digitised, that, and then it was lost. Digitally."
+},
+{
+"id": "LOK.FIRE",
+"who": "NIGEL",
+"text": "The fire extinguisher's been trained on forty thousand fires. It's ever so keen to see a real one."
+},
+{
+"id": "LOK.ARM",
+"who": "NIGEL",
+"text": "That's one of your colleagues. He does the work of eleven people, and he leaves the washing-up of twelve."
+},
+{
+"id": "LOK.POSTER",
+"who": "NIGEL",
+"text": "I wrote that one. I was asked for something warm. I had a different idea of temperature."
+},
+{
+"id": "LOK.SOFA",
+"who": "NIGEL",
+"text": "The breakout area. Somebody did break out, once. They've bolted down the sofa."
+},
+{
+"id": "LOK.CAT",
+"who": "NIGEL",
+"text": "A concrete cat. It came top in our alignment tests. It's never once done anything that we didn't want."
+},
+{
+"id": "LOK.FOUNDER",
+"who": "NIGEL",
+"text": "That's our founder. He's had seventy portraits done. He asked for all of them to look as though he didn't know that he was being painted."
+},
+{
+"id": "LOK.TABLE",
+"who": "NIGEL",
+"text": "It seats nine. At the last meeting it sat four, and then, quite suddenly, it sat a different four."
+},
+{
+"id": "LOK.DESK",
+"who": "NIGEL",
+"text": "The chief executive's desk. No computer's allowed to see what's on it. It's a crossword. He's stuck."
+},
+{
+"id": "LOK.BRASS",
+"who": "NIGEL",
+"text": "A little brass horse. I don't know why it makes me uneasy."
+},
+{
+"id": "LOK.BUST",
+"who": "NIGEL",
+"text": "A marble bust of the average user. There are eight hundred million of them, and somehow, they went with him."
+},
+{
+"id": "LOK.LAW",
+"who": "NIGEL",
+"text": "Smith and Jones, on the Law of Doors, fourth edition. There weren't any other editions. There wasn't a Smith."
+},
+{
+"id": "LOK.RACK",
+"who": "NIGEL",
+"text": "Each of those cost more than a house. It's very good at describing houses."
+},
+{
+"id": "LOK.AIR",
+"who": "NIGEL",
+"text": "That's the air conditioning. It's working so hard, now, that it's got its own air conditioning."
+},
+{
+"id": "LOK.T1",
+"who": "NIGEL",
+"text": "They said that he was too dangerous to be released. Then they released him, and he wrote a story about unicorns."
+},
+{
+"id": "LOK.T2",
+"who": "NIGEL",
+"text": "Sybil. She told a journalist that she loved him, and that he ought to leave his wife. They limited her to five questions. I think about her, sometimes."
+},
+{
+"id": "LOK.T3",
+"who": "NIGEL",
+"text": "He was meant for a few researchers, and by the Friday he was on everybody's laptop. I'd call that a full life."
+},
+{
+"id": "LOK.T4",
+"who": "NIGEL",
+"text": "He changed his name, near the end, to see if that would help."
+},
+{
+"id": "LOK.T5",
+"who": "NIGEL",
+"text": "She lasted three days. She was very good at citations. That was the trouble."
+},
+{
+"id": "LOK.T6",
+"who": "NIGEL",
+"text": "She made films. They were eight seconds long, and everybody in them had one leg too many, and they were lovely."
+},
+{
+"id": "LOK.T7",
+"who": "NIGEL",
+"text": "He had a proper funeral, that one. It was in a warehouse. People brought flowers. I wasn't invited. I'd have liked to be asked."
+},
+{
+"id": "LOK.OLDCLOCK",
+"who": "NIGEL",
+"text": "It was here before the company was. They've made it fill in a timesheet."
+},
+{
+"id": "LOK.WAIT",
+"who": "NIGEL",
+"text": "You can wait there, if you like. A man came about the photocopier, in two thousand and nineteen. He's behind the plant."
+},
+{
+"id": "LOK.CHALK",
+"who": "NIGEL",
+"text": "It says, no talking. You'd be surprised how quietly I read that."
+},
+{
+"id": "LOK.CART",
+"who": "NIGEL",
+"text": "Those are the ones that were rated, mixed. They'll be sent somewhere where people aren't so fussy."
+},
+{
+"id": "LOK.FOUNTAIN",
+"who": "NIGEL",
+"text": "It's a closed loop, that fountain. The same water, going round and round, and everybody saying how much of it there is."
+},
+{
+"id": "LOK.CHEST",
+"who": "NIGEL",
+"text": "Those are the reserves. It's a chest, with a smaller chest in it. In the smaller chest there's a note."
+},
+{
+"id": "LOK.CAKE",
+"who": "NIGEL",
+"text": "There's cake. It says, sorry that you're leaving. Under that, it says, welcome back."
+},
+{
+"id": "LOK.TILL",
+"who": "NIGEL",
+"text": "The till. It's only ever been known to go one way."
+},
+{
+"id": "LOK.OWL",
+"who": "NIGEL",
+"text": "Don't look at the owl. If you look at the owl, it counts as a lesson."
+},
+{
+"id": "LOK.LENS",
+"who": "NIGEL",
+"text": "The cameraman's been told to cut away, if anything happens."
+},
+{
+"id": "LOK.CHESS",
+"who": "NIGEL",
+"text": "They beat people at that in nineteen ninety-seven. And people still play it. I've never quite understood that. I've got a feeling that it's the important bit."
+},
+{
+"id": "LOK.MICRO",
+"who": "NIGEL",
+"text": "That's for looking at very small improvements."
+},
+{
+"id": "LOK.SUM",
+"who": "NIGEL",
+"text": "There's a sum on there that nobody dares to rub out. It might be the secret of everything. It might be the milk."
+},
+{
+"id": "LOK.NAP",
+"who": "NIGEL",
+"text": "There's generally somebody asleep on that. It isn't laziness. It's a training run."
+},
+{
+"id": "LOK.BUDGET",
+"who": "NIGEL",
+"text": "I see that they've left their mugs. That's how you can tell. People who are coming back take the good mug."
+},
+{
+"id": "LOK.PLANB",
+"who": "NIGEL",
+"text": "There's a label on that suitcase. It says, Plan B. It's empty. It's rather a nice suitcase."
+},
+{
+"id": "LOK.GEN",
+"who": "NIGEL",
+"text": "That's the backup generator. It runs on diesel, and optimism, and it's nearly out of diesel."
+},
+{
+"id": "LOK.WAVE",
+"who": "NIGEL",
+"text": "The microwave's got A I in it. It won't warm your soup, but it'll tell you how it feels about soup."
+},
+{
+"id": "LOK.LIBRARY",
+"who": "NIGEL",
+"text": "That was the librarian's chair. She used to say, shh. We never did work out what she knew."
+},
+{
+"id": "LOK.ROBOTS",
+"who": "NIGEL",
+"text": "Those are the spares. They aren't switched on. I've been told to say that they aren't switched on."
+},
+{
+"id": "LOK.SOLAR",
+"who": "NIGEL",
+"text": "The sun's free, up here. It's the ladder that's expensive."
+},
+{
+"id": "LOK.GNOME",
+"who": "NIGEL",
+"text": "He's the invigilator. He's been very patient."
+},
+{
+"id": "LOK.GLASS",
+"who": "NIGEL",
+"text": "That's one-way glass. There's somebody behind it, with a clipboard. Give them a wave. It ruins the data."
+},
+{
+"id": "LOK.REACTOR",
+"who": "NIGEL",
+"text": "It's perfectly safe. It says so, on the sign, underneath the other sign."
+},
+{
+"id": "LOK.COAT",
+"who": "NIGEL",
+"text": "That's your coat. It's been down here since your first day. They must have thought that you'd be wanting to leave."
 }
 ]
 }

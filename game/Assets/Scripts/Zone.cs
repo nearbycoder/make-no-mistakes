@@ -8,5 +8,5 @@ public class Zone : MonoBehaviour
     public float fogDensity;
     public Material sky;
     public string step = "carpet", bed = "room";
-    public float exposure; public GameObject[] own = { };   // lights that are only on while you are in here
+    public float exposure; public bool sun; public GameObject[] own = { };   // lights that are only on while you are in here
 }

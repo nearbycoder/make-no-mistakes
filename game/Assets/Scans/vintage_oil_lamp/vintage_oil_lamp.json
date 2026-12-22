@@ -1,0 +1,20 @@
+{
+ "scan_vintage_oil_lamp_0": {
+  "cut": true,
+  "diff": "scan_vintage_oil_lamp_0_diff.png",
+  "rough": 0.0,
+  "metal": 0.0
+ },
+ "scan_vintage_oil_lamp_1": {
+  "cut": false,
+  "diff": "scan_vintage_oil_lamp_1_diff.jpg",
+  "nor": "scan_vintage_oil_lamp_1_nor.jpg",
+  "ms": "scan_vintage_oil_lamp_1_ms.png"
+ },
+ "scan_vintage_oil_lamp_2": {
+  "cut": true,
+  "diff": "scan_vintage_oil_lamp_2_diff.png",
+  "nor": "scan_vintage_oil_lamp_2_nor.jpg",
+  "ms": "scan_vintage_oil_lamp_2_ms.png"
+ }
+}

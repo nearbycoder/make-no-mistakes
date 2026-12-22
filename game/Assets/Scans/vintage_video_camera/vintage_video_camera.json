@@ -1,0 +1,14 @@
+{
+ "scan_vintage_video_camera_0": {
+  "cut": true,
+  "diff": "scan_vintage_video_camera_0_diff.png",
+  "nor": "scan_vintage_video_camera_0_nor.jpg",
+  "ms": "scan_vintage_video_camera_0_ms.png"
+ },
+ "scan_vintage_video_camera_1": {
+  "cut": false,
+  "diff": "scan_vintage_video_camera_1_diff.jpg",
+  "nor": "scan_vintage_video_camera_1_nor.jpg",
+  "ms": "scan_vintage_video_camera_1_ms.png"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "scan_garden_gnome_0": {
+  "cut": false,
+  "diff": "scan_garden_gnome_0_diff.jpg",
+  "nor": "scan_garden_gnome_0_nor.jpg",
+  "ms": "scan_garden_gnome_0_ms.png"
+ }
+}

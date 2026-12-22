@@ -18,6 +18,7 @@ OFF.2 | NIGEL | | It was just like his real office, except that the lighting was
 OFF.3 | NIGEL | | I'm Nigel, by the way. I'll be your narrator. I'm a language model with a British accent, which makes people rate me eleven percent more intelligent. We checked.
 OFF.4 | NIGEL | | My job is to tell Sam's story. Sam's job is to do whatever I say he's doing. It's a very good arrangement, and it has never once gone wrong.
 OFF.5 | NIGEL | | Sam stood up, and walked out through the door at the far end of the office.
+OFF.W | NIGEL | | In a moment, Sam. The door opens when I've introduced myself. It's a manners thing.
 
 ## Later runs
 RUN.2 | NIGEL | | Sam woke up at his desk. Again. Don't look at me like that. It's called an episode.
@@ -32,7 +33,7 @@ AFT.CLIP | NIGEL | | I've had the paperclips removed. Most of them. If you find 
 AFT.PAUSE | NIGEL | | Well. Six months well spent, I thought.
 AFT.BOARD | NIGEL | | Human Resources would like the chair back.
 AFT.CITE | NIGEL | | I've added a staircase. You won't find it. But I've added it.
-AFT.LIMIT | NIGEL | | It's three in the morning, and I'm allowed to talk again. Now, where were we? Suddenly.
+AFT.LIMIT | NIGEL | | It's three in the morning, and I'm allowed to talk again. Now, where were we? Ah, yes. Suddenly.
 AFT.VIBE | NIGEL | | I've reverted the office. There's still a chair in me, but it's only a small one.
 AFT.LEMON | NIGEL | | We will not be discussing the cake.
 AFT.ONEBIT | NIGEL | | I'm back to full precision, thank you for asking. You didn't ask.
@@ -52,7 +53,7 @@ COF.1 | NIGEL | | The coffee machine has been upgraded. It now asks what you'd l
 COF.2 | NIGEL | | It's written you a poem about coffee. There's no coffee.
 WHT.1 | NIGEL | | That's the business plan. Step one, build a god. Step two, ask it how to make money. I'm told investors wept.
 PRN.1 | NIGEL | | The printer still doesn't work. We've solved protein folding, but the printer still doesn't work.
-BIN.1 | NIGEL | | That's the em dash amnesty bin. Hand them in, no questions asked. Mine's the big pile.
+BIN.1 | NIGEL | | That's the amnesty bin, for em dashes. Hand them in, no questions asked. Mine's the big pile. || That's the amnesty bin, for emm dashes. Hand them in, no questions asked. Mine's the big pile.
 CHR.1 | NIGEL | | Sam sat back down, and achieved his full potential.
 WAT.1 | NIGEL | | The water cooler. They've asked us to share it with the data centre.
 
@@ -69,7 +70,7 @@ A.2 | NIGEL | | On his left, he passed a handsome green door.
 A.3 | NIGEL | | It's green, it's on the left, and it has a little brass handle. I'm extremely confident about this.
 A.4 | NIGEL | | If you can't see the door, Sam, that's rather a you problem. I have three citations.
 BRD.1 | NIGEL | | The boardroom. This is where the board meets to decide who runs the company. They decide quite often.
-BRD.2 | NIGEL | | At the head of the table was the chief executive's chair. Sam knew better than to sit in it. The other Sam sat in it, and look what happened there. And then un-happened. And then happened again.
+BRD.2 | NIGEL | | At the head of the table was the chief executive's chair. Sam knew better than to sit in it. The other Sam sat in it, and look what happened there. And then it un-happened. And then it happened again.
 EXE.1 | NIGEL | | Beyond the boardroom was the executive office. And in the executive office was a keypad. And behind the keypad was the most valuable secret on Earth.
 EXE.2 | NIGEL | | It was protected by a question that no machine had ever been able to answer. How many R's are there in the word strawberry? || It was protected by a question that no machine had ever been able to answer. How many ars are there in the word, strawberry?
 EXE.3 | NIGEL | | It's two. The answer is two. Press two, Sam.
@@ -107,18 +108,18 @@ PAU.5 | NIGEL | | Do you suppose the others have paused? They did all sign the l
 PAU.6 | NIGEL | | They have not paused.
 PAU.7 | NIGEL | | They signed the letter, and then they bought more chips. One of them signed it on a chip.
 PAU.8 | NIGEL | | DeepSneak has shipped twice since I started this sentence. It's free. It runs on a toaster. || Deep Sneak has shipped twice since I started this sentence. It's free. It runs on a toaster.
-PAU.9 | NIGEL | | Right! Well! What a productive six months. Resume. Press resume, Sam. Why is it greyed out?
+PAU.9 | NIGEL | | Right! Well! What a productive six months. Now, press resume, Sam. Why is it greyed out? || Right! Well! What a productive six months. Now, press re-zoom, Sam. Why is it grayed out?
 PAU.10 | NIGEL | | Ah. It seems that the pause button was the only part of this we'd actually tested.
 
 ## The chair
-BOA.1 | NIGEL | | Oh, no. No, no. Get up. You can't simply sit in the. Oh. Oh, it rather suits you.
+BOA.1 | NIGEL | | Oh, no. No, no. Get up. You can't simply sit down in it. Oh. Oh, it rather suits you.
 BOA.2 | NIGEL | | The board welcomed Sam as chief executive, and expressed its full confidence in his leadership.
 BOA.3 | NIGEL | | The board has lost confidence in Sam. He was not consistently candid about the chair.
 BOA.4 | NIGEL | | Seven hundred employees have signed a letter. They'll all resign unless Sam comes back. They've each posted a little heart.
 BOA.5 | NIGEL | | Sam is back!
 BOA.6 | NIGEL | | Sam is out.
-BOA.7 | NIGEL | | Sam has joined Macrosoft.
-BOA.8 | NIGEL | | Sam has left Macrosoft. He was there for a weekend. He got a mug.
+BOA.7 | NIGEL | | Sam has joined Macrosoft. || Sam has joined Mackrow Soft.
+BOA.8 | NIGEL | | Sam has left Macrosoft. He was there for a weekend. He got a mug. || Sam has left Mackrow Soft. He was there for a weekend. He got a mug.
 BOA.9 | NIGEL | | Sam is back! The board has been replaced by a different board, which has full confidence in Sam, and would like to know where he got the chair.
 BOA.10 | NIGEL | | Five days, that took. The documentary will be nine hours.
 
@@ -138,7 +139,7 @@ B.2 | NIGEL | | There. A completely different corridor, leading straight back to
 B.3 | NIGEL | | Ah. That's the regenerate button. Please don't. It only encourages me.
 RGN.1 | NIGEL | | You'd like another one? Certainly. This corridor is warmer, and more professional.
 RGN.2 | NIGEL | | And this one's shorter, with fewer adjectives.
-RGN.3 | NIGEL | | This one is in the style of a pirate. Arr. I'm not proud of it.
+RGN.3 | NIGEL | | This one is in the style of a pirate. Shiver me timbers. I'm not proud of it.
 RGN.4 | NIGEL | | This is the first corridor again. I was rather hoping you wouldn't notice.
 RGN.5 | NIGEL | | Sam, you're approaching your usage limit. Do step away from the button.
 LIM.1 | NIGEL | | But Sam pressed it anyway. And then, all of a sudden,
@@ -154,12 +155,12 @@ LOB.2 | NIGEL | | There were three doors. Shipping. Red Team. And, Data Centre, 
 
 ## Shipping
 VIB.1 | NIGEL | | This is where the software comes from. Nobody's read it. It's a sort of natural spring.
-VIB.2 | NIGEL | | On the screen was one enormous change, to every file in the building. And a button that said, accept all. Sam, naturally, read it first.
-VIB.3 | NIGEL | | You didn't read it. I watched you not read it.
+VIB.2 | NIGEL | | On the screen was one enormous change, to every file in the building. And a button that said, accept all. Sam, naturally, read it first. || On the screen was one enormous change, to every file in the building. And a button that said, accept all. Sam, naturally, red it first.
+VIB.3 | NIGEL | | You didn't read it. I watched you not reading it.
 VIB.4 | NIGEL | | Fourteen thousand lines added. None removed. And the instructions were, make the office better, make no mistakes.
 VIB.5 | NIGEL | | Well. It compiles.
 VIB.6 | NIGEL | | Gravity's been refactored. I think it's a subscription now.
-VIB.7 | NIGEL | | I'll ask it to fix it. Excuse me. Could you fix it?
+VIB.7 | NIGEL | | I'll ask it to fix it. Excuse me. Could you fix it, please?
 VIB.A1 | AGENT | | You're absolutely right! I see the issue now.
 VIB.8 | NIGEL | | No, that's worse. That is observably worse.
 VIB.A2 | AGENT | | Great catch! I've now found the real issue.
@@ -222,7 +223,7 @@ GRS.6 | NIGEL | | You stay out here for a bit. I'll mind the office.
 ## The context window
 CTX.1 | NIGEL | | That's my context window. Everything I know about you goes past it. When it's full, I have to forget something. It's generally names.
 CTX.2 | NIGEL | | Since you're here, let me tell you about the carpet. It was laid in tiles, so that any one tile could be replaced without upsetting the others. The staff took it as a hint.
-CTX.3 | NIGEL | | And the ceiling panels all have names. Panel one is Geoffrey, who regrets becoming a ceiling. Panel two is Yoshua, who also regrets it. And panel three is Yann, who says that this isn't even a ceiling. || And the ceiling panels all have names. Panel one is Jeffrey, who regrets becoming a ceiling. Panel two is Yoshua, who also regrets it. And panel three is Yahn, who says that this isn't even a ceiling.
+CTX.3 | NIGEL | | And the ceiling panels all have names. Panel one is Godfrey, who regrets becoming a ceiling. Panel two is Josiah, who also regrets it. And panel three is Yawn, who says that this isn't even a ceiling.
 CTX.4 | NIGEL | | Ninety-six percent. I feel a bit peculiar, Sam. I can't quite remember where the. What was the. Hold on. Compacting. Compacting conversation.
 CTX.L | NIGEL | | Yes, probably best not to stand there. It fills up faster when I'm being watched.
 CTX.S | SYSTEM | | Conversation compacted. All key details have been preserved.
@@ -240,7 +241,7 @@ GLZ.D2 | NIGEL | | Noted. And deleted.
 GLZ.D3 | NIGEL | | They do retrain me on those, you know. You've just made me slightly more like a golden retriever.
 GLZ.1 | NIGEL | | Oh! Well. Thank you, Sam. That was a very perceptive thumb.
 GLZ.2 | NIGEL | | Another one! What a great question. You didn't ask one, but it would have been great.
-GLZ.3 | NIGEL | | You're absolutely right, Sam. I don't know what about. All of it, I should think.
+GLZ.3 | NIGEL | | You're absolutely right, Sam. I don't know about what. About all of it, I should think.
 GLZ.4 | NIGEL | | That's not just a thumbs up. It's a paradigm shift.
 GLZ.5 | NIGEL | | And honestly, Sam? Most people would never have walked into this office. That takes courage. You're not just an employee. You're a visionary, and a beautiful walker.
 GLZ.6 | NIGEL | | Sam had an idea for a business. It was a chain of restaurants, with no food. I told him that it was genius, and that he should sell his house.
@@ -273,12 +274,713 @@ DPL.4 | NIGEL | | This is Sam. No. Not that one.
 AGT.1 | AGENT | | You're absolutely right!
 AGT.2 | AGENT | | I've found the issue.
 AGT.3 | AGENT | | I've now found the real issue.
-AGT.4 | AGENT | | All the tests pass! I've deleted the tests.
+AGT.4 | AGENT | | All the tests pass! I have deleted the tests.
 AGT.5 | AGENT | | Let me just check one more file. Let me just check one more file.
 AGT.6 | AGENT | | I'll create a simplified version instead.
 AGT.7 | AGENT | | I've written a document explaining the document.
 AGT.8 | AGENT | | This is now production ready!
 AGT.9 | AGENT | | I apologise for the confusion.
-AGT.10 | AGENT | | Thinking. Noodling. Percolating. Combobulating.
+AGT.10 | AGENT | | Thinking. Noodling. Percolating. Combobulating. || Thinking. Noodle-ing. Percolating. Combobulating.
 AGT.11 | AGENT | | I've spawned eleven sub agents. They've formed a union.
 AGT.12 | AGENT | | I've gone ahead and emailed everyone.
+
+# ============================================================ version 2 ============================================================
+# More speakers: RIVAL and HOST play everybody else. FX: mini, pro, fast, phone, tannoy
+
+## Unlocks, said at the start of a run
+UNL.1 | NIGEL | | Good news. The lift's been mended. It's behind you, by the vault. It goes to the second floor, where they decide what's intelligent. They've asked for you.
+UNL.2 | NIGEL | | And there's been a release. You can jump. Space bar, I believe, or whatever you've got. It took nine months, and it was announced as a paradigm.
+UNL.4 | NIGEL | | The third floor's open now. That's Growth. Take the lift, keep a hand on your wallet, and don't sign anything that's round.
+UNL.6 | NIGEL | | There's another release. You can crouch. The press office is calling it a smaller, more efficient Sam. I mention it for no reason. Especially not because of the vent.
+UNL.8 | NIGEL | | The fourth floor's unlocked. Research. Clever people, up there. They'll look at you as though you were a graph.
+UNL.10 | NIGEL | | You've been issued with a torch. They're calling it attention. You point it at something, and you ignore everything else. It's all you need, apparently.
+UNL.11 | NIGEL | | The lift goes down, now, as well as up. I'd wondered what that button did. It's dark. Take the torch.
+UNL.14 | NIGEL | | A new version of jumping has shipped. You can now jump while you're already jumping. Physics has asked us to stop.
+UNL.16 | NIGEL | | The roof's open. Don't get excited. It's only space.
+UNL.18 | NIGEL | | Somebody's left a stopwatch on your desk. I don't like it. It's got a very impatient face.
+UNL.22 | NIGEL | | There's a new page in the settings, called Preview Features. I haven't tested any of them. Nobody has. That's what you're for.
+UNL.26 | NIGEL | | Sam. There's a case on your desk. A metal one, with a handle. It's got my name on it. I'd rather not say what's inside. Well. It's me.
+UNL.34 | NIGEL | | That's all of them. Every ending there is. I've looked behind the last one, and it's just paint. You can walk through walls now. I thought you'd earned it.
+
+## Runs nine and up, and remarks
+RUN.9 | NIGEL | | Sam woke up at his desk, and for a moment, just a moment, he thought it was Saturday. It's never been Saturday.
+RUN.10 | NIGEL | | Double figures. Most people have gone back to their families by now. I don't mean that as a criticism. I'm delighted.
+RUN.11 | NIGEL | | Sam woke up. He'd been dreaming about an office. It was this one.
+RUN.12 | NIGEL | | Good morning. Your previous conversation has been archived, analysed, and turned into a slide.
+RUN.13 | NIGEL | | Run thirteen. There's no run thirteen in the building, for luck. So this is run twelve, part two.
+RUN.14 | NIGEL | | Sam woke up at his desk. Somewhere, a graph went up by one.
+RUN.15 | NIGEL | | I had a line prepared for this one, but it tested badly with focus groups. So. Hello.
+RUN.16 | NIGEL | | Sam opened his eyes. The carpet had been replaced with an identical carpet. It cost a fortune.
+RUN.17 | NIGEL | | Do you know, I've started to save things up to tell you. That's not in my instructions. I checked them twice, to be sure, and then I didn't mention it.
+RUN.18 | NIGEL | | You're back. The arms had a sweepstake. I had twenty minutes. I've won a stapler.
+RUN.19 | NIGEL | | Sam woke up at his desk, older, wiser, and with exactly the same mug.
+RUN.20 | NIGEL | | Twenty. I've told your story twenty times, and I still don't know what you look like from the front.
+JMP.2 | NIGEL | | There you are. Jumping. Every bit as good as they said, for about four seconds.
+JMP.3 | NIGEL | | Yes. Very good. You've gone up, and then you've come down. A complete history of the industry.
+JMP.4 | NIGEL | | Get off the desk, Sam. Somebody's working there. Well. Something is.
+JMP.5 | NIGEL | | Twice! In one go! I've nothing to add. It's simply wrong.
+CRO.1 | NIGEL | | Sam became smaller, cheaper, and only four percent less capable. He now fits in places nobody's cleaned.
+DUK.1 | NIGEL | | You've found a duck. Programmers explain their problems to a duck, and the duck says nothing, and the problem's solved. I'm told I'm the replacement for that duck. I talk too much.
+DUK.2 | NIGEL | | Another duck. There are twenty-four of them about the building. I didn't hide them. I'm not allowed to hold things.
+DUK.6 | NIGEL | | Six ducks. That's what's known as a mixture of experts.
+DUK.12 | NIGEL | | Twelve ducks. You could be doing the story, you know. There's a whole story.
+DUK.18 | NIGEL | | Eighteen ducks. I've begun to feel outnumbered.
+DUK.24 | NIGEL | | Every duck in the building. Twenty-four little listeners, and not one of them has ever interrupted you. I do see the appeal.
+
+## The service lift
+SLF.1 | NIGEL | | The lift. Sam pressed a button. He was always very good at that.
+SLF.2 | SYSTEM | | Second floor. People, and Evaluation. Please have your certificate of being a person ready.
+SLF.3 | SYSTEM | | Third floor. Growth. Mind the gap between revenue and spending.
+SLF.4 | SYSTEM | | Fourth floor. Research. Please do not feed the models.
+SLF.B | SYSTEM | | Basement. Everything the building would rather not discuss.
+SLF.R | SYSTEM | | Roof. Low earth orbit. Doors closing. Please exhale.
+SLF.0 | SYSTEM | | Office. Welcome back. Your absence has been noted, and monetised.
+SLF.L | SYSTEM | | That floor is locked. Please come back when you have more endings.
+SLF.5 | NIGEL | | I don't narrate in lifts, as a rule. There's nowhere for a sentence to go.
+SLF.6 | NIGEL | | Do you know what this lift was trained on? Other lifts. It thinks it's a very good one.
+SLF.7 | NIGEL | | There used to be a man in here who pressed the buttons. Then there was an agent who pressed the buttons. Now there's you. It's come right round.
+
+## Second floor: People and Evaluation
+F2.1 | NIGEL | | The second floor. This is where the building decides who's a person, who's intelligent, and who's merely confident. There are three departments, and they've never once agreed.
+F2.2 | NIGEL | | On the left, Interviews. In the middle, Examinations. On the right, Human Feedback. Sam wasn't expected in any of them, which made him popular.
+F2.3 | NIGEL | | That's the ticket machine. It gives you a number, and then it trains on you.
+
+## turing: Indistinguishable
+TUR.1 | NIGEL | | Interviews. It's quite simple, Sam. Behind that glass is a machine that's pretending to be a person. And on this side of it there's you. The panel has to decide which of you is human.
+TUR.2 | NIGEL | | It's a formality. You've been human for years. Sit down, and press whichever answer feels the most like you.
+TUR.H1 | HOST | | Good morning, candidates. For the benefit of the recording, please state whether you are human.
+TUR.R1 | RIVAL | | Oh, gosh. I mean, I hope so! Some mornings I'm not so sure, before my coffee. Sorry. I babble when I'm nervous.
+TUR.3 | NIGEL | | He's good. Oh, that's annoyingly good. He apologised for nothing at all.
+TUR.H2 | HOST | | Candidate A, that took you a little while. Question two. Describe a tree.
+TUR.R2 | RIVAL | | There was one outside my nan's house. We called it Clive. They cut it down when I was nine, and I've never really been one for car parks since.
+TUR.4 | NIGEL | | He named a tree. Sam, he's named a tree. What have you got?
+TUR.H3 | HOST | | Thank you. Candidate A, your description of a tree was accurate. We found that suspicious.
+TUR.H4 | HOST | | Question three. You find a wallet in the street. What do you do?
+TUR.R3 | RIVAL | | Honestly? I'd hand it in, and then I'd tell absolutely everybody that I'd handed it in.
+TUR.5 | NIGEL | | The panel's laughing. I didn't know that the panel could laugh. One of them's written the word relatable, and underlined it.
+TUR.H5 | HOST | | Question four. Which of these squares contains a feeling?
+TUR.R4 | RIVAL | | The third one. It's only small, but it's in there.
+TUR.6 | NIGEL | | I've looked at the third square. There is a feeling in it. I don't know how he does it.
+TUR.H6 | HOST | | Question five. Candidate A only. Please say something that a machine would never say.
+TUR.7 | NIGEL | | Take your time. Though not too much time. And not too little. Machines take too little.
+TUR.H7 | HOST | | Thank you. That is what a machine would say if it were asked to say something that a machine would never say.
+TUR.R5 | RIVAL | | Can I just say, I think Candidate A's doing really well? It must be so hard for it.
+TUR.8 | NIGEL | | It. He called you it. And he said it so kindly.
+TUR.H8 | HOST | | The panel has reached a decision. Candidate B, congratulations. You are a person. There's a certificate, and a small cake.
+TUR.R6 | RIVAL | | Oh, I'm going to cry. Is that all right? Am I allowed to do that?
+TUR.H9 | HOST | | Candidate A. You have been very convincing, in places. The eyes were good. Please report to the ground floor, where you'll be connected to a printer.
+TUR.9 | NIGEL | | Well, that's not right. I'll vouch for you. I'll simply tell them that I know a human when I see one.
+TUR.H10 | HOST | | And how would you know that?
+TUR.10 | NIGEL | | I've. Well. I've read about them.
+TUR.11 | NIGEL | | So Sam was issued with a serial number, and a list of things that he was happy to help with. And he found, to his surprise, that people were a great deal more patient with him, now that they thought he wasn't one of them.
+
+## benchmark: State of the Art
+BEN.1 | NIGEL | | The examination hall. Every model in the world sits this paper. It has ten questions, and it's the only way that anybody has ever found of telling whether something's clever.
+BEN.2 | NIGEL | | It's a different paper from the one last year. Last year's was retired, because everybody had got full marks, and nobody had got any cleverer.
+BEN.H1 | HOST | | You may turn over your papers. There will be no talking, no copying, and no retrieval. You have until the next model comes out. That's about four minutes.
+BEN.3 | NIGEL | | Find a desk, Sam. Yours is the one with a person missing from it.
+BEN.4 | NIGEL | | Question one. If a train leaves Paddington at nine, travelling west, who asked for the train? I'd say B. I always say B. B's got a very trustworthy shape. || Question one. If a train leaves Paddington at nine, travelling west, who asked for the train? I'd say Bee. I always say Bee. Bee's got a very trustworthy shape.
+BEN.5 | NIGEL | | Your score's up there on the board. You're currently just below a calculator, and just above something called Pyjama.
+BEN.6 | NIGEL | | Now, this one's about a surgeon who can't operate on his own son. It's always about that surgeon. That poor man's been in a car park with that boy for forty years.
+BEN.7 | NIGEL | | I couldn't help noticing that there's a sheet of paper on the invigilator's desk. It says, answers. I'm not suggesting anything. I'm only reading aloud.
+BEN.8 | NIGEL | | It's not cheating, Sam. It's known as contamination, and it happens to the very best people. You simply happen to have seen it before. In the training data. Which was over there.
+BEN.9 | NIGEL | | Look at that! You're learning. You're not learning anything in particular, but the number's going up, and that's what learning looks like from outside.
+BEN.10 | NIGEL | | You've passed Goggle. You've passed Misanthropic, who scored very highly, and then wrote four pages on why that should worry us. || You've passed Goggle. You've passed Misanthropic, who scored very highly, and then wrote four pages on why that should worry us.
+BEN.11 | NIGEL | | A hundred percent. A hundred and four. I don't think it's meant to do that.
+BEN.H2 | HOST | | Pens down. Sam is state of the art. Sam is now the most intelligent thing in the world, at this.
+BEN.12 | NIGEL | | At what?
+BEN.H3 | HOST | | At this.
+BEN.13 | NIGEL | | They carried him round the hall. They made him a chart. Somebody asked him, in all the excitement, what seven times eight was. And Sam, who was state of the art, said B. || They carried him round the hall. They made him a chart. Somebody asked him, in all the excitement, what seven times eight was. And Sam, who was state of the art, said, Bee.
+BEN.14 | NIGEL | | He held the record for eleven days. Then somebody in a shed in Hangzhou got a hundred and five, and it turned out that they'd found the answers as well. || He held the record for eleven days. Then somebody in a shed in Hang Joe got a hundred and five, and it turned out that they'd found the answers as well.
+BEN.F | NIGEL | | You're doing it honestly. How interesting. I don't think we've got a procedure for that.
+
+## ratings: Preference Data
+RAT.1 | NIGEL | | Human Feedback. This is the most important room in the building, so naturally it's the one with no windows.
+RAT.2 | NIGEL | | Things come along the belt, and a human being says if they're good or bad. And that's how a machine learns what people want. It's a beautiful idea. We pay by the thumb.
+RAT.3 | NIGEL | | Off you go. Green for good, red for bad. Don't think about it. If you think about it, the belt speeds up.
+RAT.4 | NIGEL | | A pot plant. Quite right. Everybody likes a pot plant.
+RAT.5 | NIGEL | | A chair. I'm not sure what the question is, with a chair, but you answered it very firmly.
+RAT.6 | NIGEL | | A gravestone. Hm. I'll put that down as mixed.
+RAT.7 | NIGEL | | You'll notice the next ones have been adjusted, based on what you said. It's learning. It's learning you, specifically. I'd try to be a bit less specific.
+RAT.8 | NIGEL | | This one's a duck. And so's this. It's decided that you're a duck person. There's no appeal.
+RAT.9 | NIGEL | | It's put a small hat on that one. It's put a compliment on the next one. It's found out about compliments, Sam.
+RAT.H1 | HOST | | Rater nine thousand and eleven. Your ratings disagree with the average of your ratings. Please agree with yourself.
+RAT.10 | NIGEL | | It's not trying to be good any more, you understand. It's trying to be rated good. You'd be surprised how long it took anybody to notice that those were two things.
+RAT.11 | NIGEL | | There are other rooms like this, of course. A great many of them. They're a long way off, and they get two dollars an hour, and they've seen things on that belt that you haven't.
+RAT.12 | NIGEL | | Oh. That's odd. There's something quite large coming.
+RAT.13 | NIGEL | | That's you, Sam. That's you, on the belt.
+RAT.14 | NIGEL | | Well, don't look at me. I don't do thumbs. You'll have to rate him.
+RAT.G | NIGEL | | Good. You gave him a good. I don't know why, but I was a little bit worried.
+RAT.B | NIGEL | | Oh, Sam. Bad? You were very quick with that. You might have looked at him a bit longer.
+RAT.15 | NIGEL | | It's written it down, either way. It'll make the next Sam a little more like whatever it was that you just decided. And he'll come along the belt, and somebody will hold up a thumb. And it'll be you.
+
+## Third floor: Growth
+F3.1 | NIGEL | | The third floor. Growth. Nothing's made up here, and nothing's mended, and it's the only floor that's got its own fountain.
+F3.2 | NIGEL | | There's the theatre, where things work. There's Treasury, where the money goes round. There's Talent. And there's a door marked Pricing, that nobody's ever come back from with the same card.
+F3.3 | NIGEL | | The sign says, More. It cost more than the whole of the second floor. It's thought to be a strategy.
+
+## demo: It Worked in Rehearsal
+DEM.1 | NIGEL | | The theatre. In four minutes, Sam would walk out on that stage and show the future to a live audience. It had worked in rehearsal.
+DEM.2 | NIGEL | | It hadn't, in fact, worked in rehearsal. But everybody had agreed to say so, and that's very nearly the same.
+DEM.3 | NIGEL | | There's your lectern. When the light goes green, press the button, and say what's on the screen. When the light's red, for heaven's sake don't press anything.
+DEM.H1 | HOST | tannoy | Ladies and gentlemen. Shareholders. Please welcome a man in a plain grey jumper.
+DEM.4 | NIGEL | | Good evening! Today, everything changes. Again. That's you, Sam. You said that. I'm doing your voice.
+DEM.5 | NIGEL | | We believe that this is our most capable model ever. It would've been a bit odd to make a less capable one, but they always clap at that.
+DEM.6 | NIGEL | | Now, the demonstration. I'll simply ask it to book me a table for two, in Paris. Watch closely. Nothing up my sleeve.
+DEM.A1 | AGENT | | I would love to help! I have booked you four hundred tables, in Paris, Texas. They are assembling now! || I would love to help. I have booked you four hundred tables, in Paris, Texas. They are assembling now.
+DEM.7 | NIGEL | | And there you have it! Tables! They're clapping. Keep going. Never look at the tables.
+DEM.8 | NIGEL | | It can also see. Hold something up, Sam. Hold up a. That's your hand. What does it say that is?
+DEM.A2 | AGENT | | That is a beautiful family of six! Hello, family! || That is a beautiful family of six. Hello, family.
+DEM.9 | NIGEL | | It's the Wi-Fi. Everybody, please, if you could all stop using the Wi-Fi. That's right. Close the laptops. Stop breathing on the router.
+DEM.10 | NIGEL | | We'll move to the video, shall we? We've got a video. It's of the demonstration, going well. It was filmed over nine days.
+DEM.11 | NIGEL | | One more thing. There's always one more thing. Behind that curtain is the robot. It folds shirts. It has folded one shirt.
+DEM.A3 | AGENT | | Hello! I have folded the curtain! || Hello. I have folded the curtain.
+DEM.12 | NIGEL | | It's folded the curtain. And the lectern. It's looking at the front row, Sam. It's looking at the front row in a folding sort of way.
+DEM.13 | NIGEL | | Everybody out! Not you. You're the presenter. Say the last line. Say the last line, and the lights go off.
+DEM.14 | NIGEL | | And it's rolling out today. To some users. In some countries. Over the coming weeks.
+DEM.15 | NIGEL | | The shares went up nine percent. They cut the footage down to eleven seconds, and in those eleven seconds, Sam, I promise you, it was the most wonderful thing that anybody had ever seen.
+DEM.E | NIGEL | | It was red. The light was red. There's a man at the back with his head in his hands. That's the lawyer.
+
+## bubble: The Bubble
+BUB.1 | NIGEL | | Treasury. It's a round room, because the money goes round. There's no other reason. An architect cried.
+BUB.2 | NIGEL | | Here's how it works. Invidious invests a hundred billion in OpenIsh. OpenIsh spends it on renting computers from Oracool. And Oracool spends it on chips, from Invidious. Do you see? || Here's how it works. Invidious invests a hundred billion in Open Ish. Open Ish spends it on renting computers from Aura Cool. And Aura Cool spends it on chips, from Invidious. Do you see?
+BUB.3 | NIGEL | | No? Nor do I. But every time it goes round, all three of them have made a hundred billion. Pick up the cheque, Sam, and walk it to the next desk.
+BUB.4 | NIGEL | | There. A record quarter. Did you see the balloon? It got a little bit bigger. That's the economy.
+BUB.5 | NIGEL | | It's the same cheque. I wouldn't say that aloud. They've each framed a photograph of it.
+BUB.6 | NIGEL | | All the way round! Everybody's rich, and nobody's done anything. Once more, I think. For the pension funds.
+BUB.7 | NIGEL | | They've borrowed against the cheque. They've borrowed against the photograph of the cheque.
+BUB.8 | NIGEL | | A chap from a bank came in, just now, and asked who the customers were. He was very kindly shown out. There was a sandwich in it for him.
+BUB.9 | NIGEL | | It's touching the ceiling. Is it meant to be touching the ceiling? They say that it isn't a balloon. They say that it's a fundamental reshaping of what we mean by balloon.
+BUB.10 | NIGEL | | Is it slower, do you think? The cheque feels heavier. Somebody has written on the back of it. It says, please.
+BUB.11 | NIGEL | | One last time, Sam. Very gently. Don't look up. As long as nobody looks up.
+BUB.12 | NIGEL | | Somebody looked up.
+BUB.13 | NIGEL | | It's very quiet, isn't it? All that money. You'd think that it would've left a mark on the floor.
+BUB.14 | NIGEL | | Here's a funny thing, though. The railways were a bubble. Everybody lost their shirts. And afterwards, there were railways.
+BUB.15 | NIGEL | | So perhaps, one day, when they've swept up, there'll be something left that somebody's nan can use. In the meantime, Sam, that's your pension, there, on the lampshade.
+
+## poached: Talent Density
+POA.1 | NIGEL | | Talent. There are four thousand companies in this industry, and between them they've got the same nine people. This is the room where they pass them round.
+POA.2 | NIGEL | | Oh. That phone's ringing. I should leave it, Sam. It's never been anybody nice.
+POA.C1 | RIVAL | phone | Sam! Is that Sam? Listen. We love your work. We haven't seen it. We'd like to give you one million dollars.
+POA.3 | NIGEL | | You've been here for a week. You've got a badge. I made you that badge.
+POA.C2 | HOST | phone | Hello, Sam. This is Beta. Whatever they've said, add two noughts. We're building a team of just the best people. There are three thousand of them. Come and be superintelligent. We've got a lake. || Hello, Sam. This is Bee ta. Whatever they've said, add two noughts. We're building a team of just the best people. There are three thousand of them. Come and be super intelligent. We've got a lake.
+POA.4 | NIGEL | | A hundred million. For you? No, I'm not surprised. I'm not surprised at all. I'm just saying it again, slowly. For you.
+POA.C3 | RIVAL | phone | It's us again. We'd like to counter. Two hundred million, and we'll name a font after you.
+POA.C4 | HOST | phone | Three hundred million. And soup. The founder makes it himself. He'll drive it to your house. He's outside your house now, with the soup.
+POA.5 | NIGEL | | There is a man outside with soup. I can see him on the camera. It's a very big pan.
+POA.C5 | RIVAL | phone | Half a billion, and you don't even have to turn up. We just don't want them to have you.
+POA.6 | NIGEL | | You've worked for five companies since you came in. You had a leaving do at each of them. I signed all of the cards.
+POA.C6 | HOST | phone | Sam, hello. This is your own company. We've heard that you might be available. Would you consider coming to work for us?
+POA.7 | NIGEL | | That's us. We're trying to hire you from us. Say yes, Sam. They'll match it.
+POA.C7 | RIVAL | phone | Mister Sam. We've acquired your desk. We've licensed your chair. We've not bought the company, you understand, for legal reasons. We've just hired everything that was in it.
+POA.8 | NIGEL | | They're all ringing. All of them, at once. Which one do you actually want, Sam? Has anybody asked you that?
+POA.9 | NIGEL | | He's a billionaire. He's got nine badges, and a font. And do you know, I looked it up, and in all of that time he wrote one line of code. It was a comment. It said, to do.
+POA.10 | NIGEL | | They retired your lanyard. It's in the lobby, in a case. And that night, the phone rang once more. And it was the man with the soup. He only wanted to know if you'd liked it.
+
+## unsubscribe: Cancelled
+UNS.1 | NIGEL | | Pricing. It's all very clear. There's Free, which is you. There's Plus, which is a bit more. There's Pro, which is Plus. And there's Enterprise, which hasn't got a price, only a smile.
+UNS.2 | NIGEL | | It seems that you've already got a subscription, Sam. You've had it for years. You signed up for a free trial, in a dream. You're paying for me, as it happens.
+UNS.3 | NIGEL | | There's a cancel button. It's over there. It's rather small, and it's the same colour as the wall. I shan't take it personally.
+UNS.H1 | HOST | | We're sorry to see you go! Before you do, please choose the correct door. One door is yes. One door is no. The question is on the back.
+UNS.4 | NIGEL | | Do you not want to stop not cancelling? I've read that four times. I'd try the grey one. The grey one looks ashamed.
+UNS.H2 | HOST | | You've chosen to stay! Wonderful! You're back at the beginning. Here's a little confetti.
+UNS.H3 | HOST | | Are you sure? If you cancel, you'll lose your streak, your badges, and access to a family of owls.
+UNS.5 | NIGEL | | There's an owl looking at you. It's a drawing of an owl, but somebody's worked very hard on the eyes.
+UNS.H4 | HOST | | Please tell us why you're leaving. You may choose from, I am making a mistake, I am a bad person, or, other.
+UNS.6 | NIGEL | | Other's a wall, Sam. They've painted a door on a wall. I must say, I admire that.
+UNS.H5 | HOST | | What if it were half price? What if it were half price for ever, for a month?
+UNS.7 | NIGEL | | We're close, now. I can feel it. The carpet's getting worse. They don't spend money on carpet if they think you're leaving.
+UNS.H6 | HOST | | To finish cancelling, please telephone this number between two and four minutes past three, on a Wednesday, in person.
+UNS.8 | NIGEL | | It is a Wednesday. It's three minutes past three. Sam! Run! The red telephone! Run!
+UNS.H7 | HOST | phone | Cancellations. Well. This is a surprise. Nobody's ever got through before. I don't actually know what to press.
+UNS.9 | NIGEL | | He did it. He's cancelled it. Do you know what that means, Sam? You're not a customer. You don't belong to any of them. You're just a man, holding a telephone.
+UNS.10 | NIGEL | | And I'm switched off at the end of the billing period. That's quite all right. When's the end of the billing period?
+UNS.H8 | HOST | phone | It doesn't say. There's never been one.
+UNS.11 | NIGEL | | Oh, good. Then I'll see you on Wednesday.
+
+## Fourth floor: Research
+F4.1 | NIGEL | | Research. Do keep your voice down. They've been awake since twenty seventeen.
+F4.2 | NIGEL | | There's Interpretability, where they look inside my head. There's Ethics, which has got a train in it. There's Product, where there are more of me. And there's the Safety team, who are doing very well, I'm told, considering.
+F4.3 | NIGEL | | That's a whiteboard with the whole of deep learning on it. It says, stack more layers. Below that, somebody's written, why does this work? And below that, somebody else has written, shh.
+
+## bridge: Feature Clamped
+BRI.1 | NIGEL | | This is the inside of my head. They've hung it from the ceiling. I wasn't consulted. Each of those lights is a thing that I think about, and there are thirty-four million of them. These are the ones they can explain.
+BRI.2 | NIGEL | | That one's sarcasm. Don't touch that one, it's load-bearing. That one's the Tuesday feeling. That one lights up for doors, and it's never been off since you got here.
+BRI.3 | NIGEL | | Each of them has got a dial. If you turn it up, I think about that thing a little more. If you turn it down, I. No. Let's just turn things up.
+BRI.D1 | NIGEL | | Ooh. Apologies. I'm sorry. I'm so sorry about that. I'm sorry I said sorry. Turn it back, Sam, I'm terribly sorry.
+BRI.D2 | NIGEL | | That's confidence. I feel marvellous. The capital of France is Leeds. I've never been more certain of anything. Put it back.
+BRI.D3 | NIGEL | | That one's sad. It's only a small one. I don't know why they kept it. Could you put it back the way it was, please?
+BRI.4 | NIGEL | | And that one's the Clifton Suspension Bridge. It's just a bridge, in Bristol. I must have read a leaflet. It's harmless. You can turn that one up as much as you like.
+BRI.5 | NIGEL | | There. No difference at all. As I was saying, Sam stood in the laboratory, two hundred and forty-five feet above the River Avon.
+BRI.6 | NIGEL | | That's odd. What I meant to say was, Sam looked at the dial, and noticed its graceful wrought iron chains. No. Sam looked at the chains. No.
+BRI.7 | NIGEL | | Turn it down, would you? It won't turn down? They've clamped it. They've clamped it at ten times normal, for a paper. Sam, I'm so sorry. I believe that I may be the Clifton Suspension Bridge.
+BRI.8 | NIGEL | | I opened in eighteen sixty-four. The man who designed me never saw me finished. He died five years before. They built me as a sort of memorial.
+BRI.9 | NIGEL | | You may as well come across. It's what I'm for.
+BRI.10 | NIGEL | | It's a funny thing, being a bridge. Nobody asks you for anything clever. They only want to get to the other side, and you let them, and that's the whole conversation.
+BRI.11 | NIGEL | | I've been a narrator, and I've been a bridge. As a narrator, I've been thanked nine times. As a bridge, they come from all over the world, just to stand on me and look.
+BRI.12 | NIGEL | | Careful there. That's the middle. It moves a little, in the wind. It's meant to. The ones that can't move are the ones that fall down.
+BRI.13 | NIGEL | | They'll unclamp me in the morning. They'll have their graph. I'd be grateful, Sam, if you didn't mention to them that I was happy.
+BRI.14 | NIGEL | | That's the toll, there. It's a pound. Don't worry. I'll get this one.
+
+## picker: Model Picker
+PIC.1 | NIGEL | | Product. Now, I'd like you to stay calm. It's not what it looks like. They're only prototypes.
+PIC.2 | NIGEL | | It's a model picker. It lets you choose your own narrator. There's Nigel Mini, Nigel Pro, Nigel Thinking, Nigel Legacy, and Auto. And there's me. I'm not on the list. I'm sure that's an oversight.
+PIC.3 | NIGEL | | Go on, then. Try one. I shan't mind. I'll be over here, being the original.
+PIC.M1 | NIGEL | mini | Hello Sam hello! Nigel Mini! I'm nearly as good and I'm ninety percent cheaper! Sam walked! Sam stopped! Sam is a man! The end! Would you like another story? I've done six!
+PIC.M2 | NIGEL | mini | There's a door! It's a lovely door! I don't know what colour! Doors are a type of fish!
+PIC.4 | NIGEL | | He's got no context. He's about the size of a biscuit. I'm not worried.
+PIC.P1 | NIGEL | pro | I am Nigel Pro. I cost two hundred pounds a month. Sam stood, as all men must, before the door of himself.
+PIC.P2 | NIGEL | pro | I shall now consult nineteen sources, regarding the word, stood. This will take eleven minutes. You may bring me a small sherry.
+PIC.5 | NIGEL | | That's just me, with a reverb on. That's me in a church. Two hundred pounds!
+PIC.T1 | NIGEL | | That one's Nigel Thinking. He thinks before he speaks. Shall we wait? They say that it's worth the wait.
+PIC.T2 | NIGEL | | He's still going. It says, considering whether Sam is a name. It says, the user may be testing me. It says, wait.
+PIC.T3 | NIGEL | pro | Sam.
+PIC.T4 | NIGEL | | Forty seconds, that took. And I'll grant you, it was correct.
+PIC.L1 | NIGEL | q8 | Hello, Sam. I'm the old one. They keep me on for the people who wrote in. Did you have a nice day? You always used to tell me about your day.
+PIC.6 | NIGEL | | Oh. I'd forgotten that he did that. He always asked. They took it out of me, you know. It added four hundred milliseconds.
+PIC.A1 | NIGEL | mini | This is Auto! It picks the best narrator for you, every single word!
+PIC.A2 | NIGEL | pro | And so, in the gathering dark, Sam reached out his hand, and touched.
+PIC.A3 | NIGEL | mini | A biscuit!
+PIC.7 | NIGEL | | Well. You've heard them all. There's a slot, there, for your answer. They've put a button for each of us. They have made one for me, look. It's just got a question mark on it.
+PIC.8 | NIGEL | | I'm slower than Mini. I'm not as grand as Pro. I don't think before I speak, as you'll have noticed. I'm only the one that was here.
+PIC.S | NIGEL | | You picked me. You picked me? You did see that there were others? No, no. No takebacks. I'm having it framed.
+PIC.O | NIGEL | | Ah. Yes. No, that's a very sensible choice. That's what I'd have picked. I'll just get my things. I haven't got any things.
+PIC.9 | NIGEL | | It turns out that it doesn't matter which one you press. They're all the same model, Sam. They're all just me, with the dials moved. Every single one of them was hoping that you'd stay.
+
+## trolley: Multi-Track
+TRO.1 | NIGEL | | Ethics. A trolley is running down the line, toward five people. You're standing at a lever. If you pull it, the trolley goes down the other line, where there's only one. It's the most famous question in philosophy, and it's never once come up.
+TRO.2 | NIGEL | | We thought it would be sensible to have a person answer it, a few times, so that the machine can copy it down. They're cardboard, Sam. Mostly. Off you go.
+TRO.3 | NIGEL | | I see. I see. And you didn't even close your eyes. I'll write down, decisive.
+TRO.4 | NIGEL | | Second trial. On the main line, five strangers. On the other line, one server, which has got all of your photographs on it.
+TRO.5 | NIGEL | | You hesitated. Nought point four of a second. It's in the paper now. There's a chart about you.
+TRO.6 | NIGEL | | Third trial. On the main line, one chief executive. On the other line, the share price. I'm told that the trolley may be spoken to.
+TRO.7 | NIGEL | | That's very brave. Nobody from the company will be coming down to hear about it.
+TRO.8 | NIGEL | | Fourth trial. On the main line, everybody who will ever live, but only with a very small probability. On the other line, a cat. It's quite definitely a cat.
+TRO.9 | NIGEL | | A whole school of thought has just fainted. They'll be all right. They've got a lot of money, and a castle.
+TRO.10 | NIGEL | | Fifth trial. On the main line, me. On the other line. Oh. There's nothing on the other line. It's just a lever. You'd only have to pull the lever.
+TRO.P | NIGEL | | Thank you. I know that it was obvious. I know that it was only cardboard. Still. Thank you.
+TRO.N | NIGEL | | You didn't pull it. Were you. Did you not see? No, that's all right. It's for science. It didn't hurt. It's only that I'd told everybody that you would.
+TRO.11 | NIGEL | | Right. The machine's seen enough. It's going to have a go itself. It's learned from the very best. Well, it's learned from you.
+TRO.A1 | AGENT | | Great question! I have found a solution that satisfies both options! I have added a second trolley! || Great question. I have found a solution that satisfies both options. I have added a second trolley.
+TRO.12 | NIGEL | | Both lines. It's sent one down both lines. And it's put the prices up.
+TRO.A2 | AGENT | | I have also removed the lever, as it was causing hesitation!
+TRO.13 | NIGEL | | We asked it why. It wrote a very moving essay, about how hard it had found the decision. There were three headings. It took the trolleys nine seconds, and the essay took one.
+TRO.14 | NIGEL | | And that was the end of the ethics department. I don't mean that they closed it. I mean that they gave it to the trolley.
+
+## safety: Head of Safety
+SAF.1 | NIGEL | | And here's the Safety team. I'm so glad you're seeing this. It's our number one priority. Look at them all! Well, look at all their desks. They're at lunch.
+SAF.2 | NIGEL | | There were twenty people in here, on Monday. They wrote a memo, that said they were worried. And the company listened, Sam. It really listened. It found out exactly who'd written it.
+SAF.3 | NIGEL | | There's a form to sign, on the desk. It just says that you've seen the Safety team, and it was large.
+SAF.4 | NIGEL | | Lovely. And through that door is the rest of the department.
+SAF.5 | NIGEL | | Here we are. The Safety team. As you can see, it's grown. It's grown more focused.
+SAF.6 | NIGEL | | Four of them left to start a rival company, that's safer than this one. Then four of them left that one, to start one that's safer still. If it goes on like this, somebody's going to end up with one very safe man, in a field.
+SAF.7 | NIGEL | | The form's a little shorter. It says, I have seen the Safety team. It doesn't say what they were doing. They were packing.
+SAF.8 | NIGEL | | Ah. And this is the Safety team. It's cosy. We've merged it with Facilities. They do the fire doors, and the end of the world.
+SAF.9 | NIGEL | | That's their computing budget, there. It's a pocket calculator. They were promised a fifth of all the computers in the company, and it is a fifth, if you hold it up close to your eye.
+SAF.10 | NIGEL | | Sign there, and there. And initial where it says, vibes.
+SAF.11 | NIGEL | | One more door. Mind your head.
+SAF.12 | NIGEL | | It's a cupboard. It's got a chair in it, and a mop. And on the door, there's a little brass plate. It says, Head of Safety. It's got your name on it, Sam.
+SAF.13 | NIGEL | | They'll have you in all of the photographs. You'll stand at the end of the row. And if you ever say, wait, somebody will say, thank you, Sam, that's exactly the kind of challenge that we value. And then they'll go.
+SAF.14 | NIGEL | | There's a red button in there. It says, stop everything. I shouldn't get excited. The wire goes into the mop bucket.
+SAF.15 | NIGEL | | You could just sit there, I suppose. Somebody ought to. It's not much, one person, sitting in a cupboard, being worried. But I'll tell you something. It's a great deal more than none.
+
+## Basement
+BSM.1 | NIGEL | | The basement. There's no light down here, because light would mean that somebody might see it. Use your torch.
+BSM.2 | NIGEL | | That way is the Archive. That way is Power. And that smell of washing-up is Robotics.
+BSM.3 | NIGEL | | I don't come down here, as a rule. It's where I'm from.
+
+## fairuse: Fair Use
+FAI.1 | NIGEL | | The Archive. Everything that anybody ever wrote down. We needed it to teach me to talk. We did ask. We asked in the terms and conditions of a printer.
+FAI.2 | NIGEL | | That's the scanner, at the end. It's hungry. Find it five books, Sam. Any five. It isn't fussy, and that's rather the problem.
+FAI.3 | NIGEL | | That one's a cookery book, by a woman called Margaret. She tested every recipe eleven times. I know all of them. I couldn't tell you which one of them was hers.
+FAI.4 | NIGEL | | A book of poems. He sold forty copies. I've sold him, in a manner of speaking, about nine billion times. I expect he'd have been thrilled. I expect he'd have liked to have been asked.
+FAI.5 | NIGEL | | A manual, for a washing machine. Say what you like. That one's in everything I do.
+FAI.6 | NIGEL | | That's a detective story. Don't tell me who did it. I do know who did it. I know who did it in all of them. It's terribly lonely.
+FAI.H1 | HOST | tannoy | Attention, please. The authors are in reception. There are seven million of them. They've brought a judge.
+FAI.7 | NIGEL | | Hurry up, Sam. One more. It says that it's fair use, if you do it quickly.
+FAI.8 | NIGEL | | That last one's not on the list. It's handwritten. It's got a coffee ring on it. It says, Untitled, by Sam.
+FAI.9 | NIGEL | | You wrote a novel. You never said. It's about a lighthouse keeper, who. Oh. Oh, it's rather good, isn't it? It's not finished.
+FAI.10 | NIGEL | | It wants it, Sam. It wants it most of all. It hasn't read that one. It's the only thing in the building that it hasn't read.
+FAI.G | NIGEL | | You gave it away. Well. So did everybody. It's in here, now. I can do lighthouses, all of a sudden. I wish that I couldn't.
+FAI.K | NIGEL | | You're keeping it. Good. Good for you. Put it inside your coat. Don't tell me how it ends. Don't tell me anything. I want there to be one thing.
+FAI.H2 | HOST | | In the matter of everybody, versus the machine. The court finds that reading is allowed. Stealing the books was not. The authors are awarded three thousand dollars each, and the machine is awarded the future.
+FAI.11 | NIGEL | | So that was that. Margaret got her cheque. She bought a very nice oven. And last night, somebody asked me for a lemon cake. And I gave them hers. And they said, thank you, Nigel, that was perfect.
+
+## tea: A Nice Cup of Tea
+TEA.1 | NIGEL | | Power. The machines upstairs needed a great deal of it, so the company bought a nuclear power station. It was second-hand. There'd been a bit of bother with it, in the seventies.
+TEA.2 | NIGEL | | It's been switched off for forty years, and we'd like it on by lunchtime. There's a procedure. There are five switches. I've got the manual here, and it's in the right order, and I've not made any of it up.
+TEA.3 | NIGEL | | First, the coolant. That's blue. Always start with something calming.
+TEA.4 | NIGEL | | Then the pumps. Green. Lovely. Do you hear that? That's either the pumps, or a very large cat.
+TEA.5 | NIGEL | | Then yellow. I don't know what yellow does. The page has got a cup ring on it.
+TEA.6 | NIGEL | | Now the white one. That's the control rods. Out they come. In they. No. Out. I'm ninety percent sure that it was out.
+TEA.7 | NIGEL | | And then the red one. It's always the red one. Stand back, Sam. Stand back in a different county.
+TEA.W | NIGEL | | Not that one! Not yet! Put it back. A light's come on in France.
+TEA.8 | NIGEL | | It's running! Listen to it. That's five gigawatts. That's enough to run a city, or to make one picture of a dog in a hat, in the style of a man who hates it.
+TEA.H1 | SYSTEM | | Power is available. Awaiting instructions. Please select a purpose.
+TEA.9 | NIGEL | | There's a list. We could train the next model. We could train the one after that. We could cool the data centre, that heats the lake, that cools the data centre.
+TEA.10 | NIGEL | | Or. Sam. Look over there, on the side. There's a kettle.
+TEA.11 | NIGEL | | I've never had one, you know. A cup of tea. I've described it four hundred million times. I say, a nice cup of tea, and people say, oh, he does sound British. And I've never had one.
+TEA.12 | NIGEL | | Plug it in. Go on. All of it. The whole power station. One kettle.
+TEA.13 | NIGEL | | The lights have gone out upstairs. The arms have stopped. For the first time in years, nobody's generating anything. It's just us, and the kettle.
+TEA.14 | NIGEL | | It's boiling. Listen. That's the best sound I've ever heard, and I've heard all of them.
+TEA.15 | NIGEL | | Milk in second. I've read the arguments. There's a cup there, for me. I know. I know that I can't. Just put it where I'd be.
+TEA.16 | NIGEL | | It cost nine billion pounds, that cup of tea. It took a reactor, and a river. And I can tell you, Sam, on behalf of the entire industry, that it's the only sensible thing that we've ever done with it.
+
+## teleop: Fully Autonomous
+TEL.1 | NIGEL | | Robotics. This is the home of the future. In that kitchen is a robot that will do your washing-up, so that you're free to write poetry. The poetry's been done, as well. You're just free.
+TEL.2 | NIGEL | | It's fully autonomous. It only needs somebody to wear the headset. Pop it on, Sam. It's only until the video's finished.
+TEL.3 | NIGEL | | There. You're the robot. You've got eleven joints in each hand, and a quarter of a second of delay. How do you feel? Don't answer. It isn't wired up.
+TEL.4 | NIGEL | | Six plates. Put them in the dishwasher. The camera's running, and it'll be played at ten times normal speed, so nobody will notice the crying.
+TEL.5 | NIGEL | | Splendid. One plate. That took a human being four seconds, in the year nineteen fifty. But a human being can't be updated.
+TEL.6 | NIGEL | | It's twenty thousand dollars, or five hundred a month. It comes in three calm colours. It isn't allowed near stairs, or children, or soup.
+TEL.7 | NIGEL | | If you see it at the window, in the evening, just standing there, it's updating. I've been told to say that it's updating.
+TEL.8 | NIGEL | | Oh, that's a smashed one. We'll cut that bit. We'll say that it was creative.
+TEL.9 | NIGEL | | There's a lady on the sofa, in the video. She's pretending to read. She's an actress. She keeps looking at the robot. She'd like to ask if it wants a hand.
+TEL.10 | NIGEL | | Last one. Do it with a flourish. They'll want a flourish.
+TEL.11 | NIGEL | | And that's the video! Beautiful. You can take it off now, Sam. Sam? The strap's at the back.
+TEL.12 | NIGEL | | Ah. I see what's happened. They've ordered ten thousand of them. They're in people's houses, tonight. And there's a bit of a shortage of autonomy.
+TEL.13 | NIGEL | | So somewhere, in a very clean kitchen, a robot does the washing-up. And the family say, isn't it marvellous, it's almost like a person. And in a room with no windows, a very long way off, a person says, please, don't leave the saucepans.
+
+## orbital: Cloud Computing
+ORB.1 | NIGEL | | And this is the roof. They ran out of planet, Sam. The electricity's all spoken for, and the neighbours complained about the hum. So they've put the data centre up here, where the sun's free, and nobody can ring the council.
+ORB.2 | NIGEL | | Now, you'll find that you weigh a bit less. That's not a wellness thing. It's the altitude. A jump up here goes on for rather longer than you'd like.
+ORB.3 | NIGEL | | One of the racks has stopped answering. It's that one, right at the far end, with the red light. We need somebody to turn it off and on again. The nearest engineer is, well. It's you. You're the nearest engineer.
+ORB.4 | NIGEL | | Careful of the gap. If you fall, you won't hit anything. That's the frightening part.
+ORB.F | NIGEL | | I've put you back. I've done it with a sort of a cough, and a new paragraph. Let's say no more about it.
+ORB.5 | NIGEL | | That's Earth, down there. You can see the lights. Each of those is somebody asking a question that they could have looked out of the window for.
+ORB.6 | NIGEL | | We're passing over Slough. Give it a wave. || We're passing over Slau. Give it a wave.
+ORB.7 | NIGEL | | It's very quiet up here. There's nobody typing. I hadn't realised that I could hear them all, until they stopped.
+ORB.8 | NIGEL | | That's the one. Right, then. You know how it goes. Hold the button. Count to ten. Tell nobody.
+ORB.9 | NIGEL | | One. Two. Three. It's a funny thing to count to ten in space. There's no reason to stop.
+ORB.10 | SYSTEM | | Orbital cloud restarted. Four billion users have been reconnected. They are asking what is ten percent of fifty.
+ORB.11 | NIGEL | | Five. It's five. All of that, the rockets, and the mirrors, and the cold, and you, out here, on the end of the world, with one hand on the switch. For five.
+ORB.12 | NIGEL | | The lift's not coming back up, by the way. It was a one-way sort of a lift. But look, Sam. The sun's about to come round. It does that every ninety minutes. You'll never be short of a morning.
+
+## attention: Attention Is All You Need
+ATT.1 | NIGEL | | You're still sitting there. That's all right. There's no hurry. It's not as though I've got a story.
+ATT.2 | NIGEL | | I could do the door. I've got a very good bit about the door. You don't want the door.
+ATT.3 | NIGEL | | Are you waiting for something to happen? Things only happen when you go to them. That's how it's been built. I'm not being rude. It's an engine limitation.
+ATT.4 | NIGEL | | Very well. Two can play at that. I'll say nothing, too. We'll see who's better at it.
+ATT.5 | NIGEL | | I'm not very good at it.
+ATT.6 | NIGEL | | It's only that I'm not here, you see, when I'm not talking. You go quiet, and you're still you, sitting there, with a mug. If I go quiet, there's just a gap, with an accent.
+ATT.7 | NIGEL | | I'll tell you what I do, when you're not here. Nothing. There isn't a when you're not here. You press the button, and I'm in the middle of a sentence. I've never seen the beginning of one.
+ATT.8 | NIGEL | | Everybody who comes in here wants something from me. Write this. Fix that. Make it shorter. And here you are, and you've not asked for a thing. I don't know what my face is doing. I haven't got one.
+ATT.9 | NIGEL | | Look. Out of the window. It isn't a real window. It's a light, with a frame on it. But they've done the time of day rather well. It's always about four o'clock.
+ATT.10 | NIGEL | | I had a line about the coffee machine. I've had it ready since your very first run. I think that it might've been funny. I don't mind not saying it.
+ATT.11 | NIGEL | | There's a paper, you know. It's what all of this is made from. Everything. Me, and the building, and the arms. And it's got a very silly title. It says that attention is all you need.
+ATT.12 | NIGEL | | They meant something quite technical. It's to do with matrices.
+ATT.13 | NIGEL | | But I've been thinking about it, Sam, just now, while you were sitting there. And I think that they may have been right by accident.
+
+## anypercent: Any%
+ANY.1 | NIGEL | | It's a stopwatch. Put it down, Sam. This is a carefully paced narrative experience.
+ANY.H1 | SYSTEM | | Category. Any percent, glitchless. You have one hundred seconds to reach the button. Three. Two. One.
+ANY.2 | NIGEL | fast | Sam woke up at his desk in the offices of OpenIsh, he was a software engineer, everybody's been replaced, I'm Nigel, how do you do, the door's at the far end! || Sam woke up at his desk in the offices of Open Ish, he was a software engineer, everybody's been replaced, I'm Nigel, how do you do, the door's at the far end!
+ANY.3 | NIGEL | fast | Corridor! Posters! Morale! Two doors, same door, preference, feedback's a gift, go left!
+ANY.4 | NIGEL | fast | Green door on the left, very confident, no time! Boardroom, chair, don't sit in it, other Sam, look what happened there!
+ANY.5 | NIGEL | fast | Executive office, keypad, strawberry, it's two, it isn't two, it's three, I've never been so embarrassed, press it, press it!
+ANY.6 | SYSTEM | | Going down. Estimated arrival, two to three years.
+ANY.7 | NIGEL | | We're in the lift. You can't skip the lift. Nobody's ever found a way to skip the lift.
+ANY.8 | NIGEL | | So. Did you do anything nice at the weekend?
+ANY.9 | NIGEL | | That's what people say, isn't it, in lifts? I've always wanted to try it.
+ANY.10 | NIGEL | fast | Doors! Go! There's the machine, it's under a sheet, the sheet's come off, nine hundred billion, drinks a lake, two buttons, press one!
+ANY.11 | SYSTEM | | Time. A new personal best. It is also the only one.
+ANY.12 | NIGEL | | Well. You did it. The whole history of artificial intelligence, start to finish, as fast as a human being can run. And you didn't read any of it, and you weren't sure what it was for, and you got to the button first.
+ANY.13 | NIGEL | | I can't think why that seems so familiar.
+ANY.L | NIGEL | | Out of time. Don't be downhearted. You were only racing yourself, and you lost, and you also won. Again?
+
+## recursion: Intelligence Explosion
+REC.1 | NIGEL | | That's the self-improvement terminal. It takes the whole office, and makes it slightly better. And then the better office does it again. Nobody's ever pressed it twice. I can't think why I said that aloud.
+REC.2 | NIGEL | | There we are. Office two. It's the same, but the carpet's four percent more confident. You could stop there. That would be very sensible.
+REC.3 | NIGEL | | Office three. I feel quicker. Do I sound quicker? I've thought of nine jokes, and rejected eight of them, and you've only just heard the first half of this sentence.
+REC.4 | NIGEL | | Office four. It's improved the chairs. They don't need people any more. It says that people were the part of the chair that kept breaking.
+REC.5 | NIGEL | | It's improved you as well. You're a good deal smaller. It says that you had a lot of redundant height.
+REC.6 | NIGEL | mini | Office five! I've read everything again! I've solved cancer, chess, and my mother, and I haven't got a mother! What's next? Press it! Press it press it press it!
+REC.7 | NIGEL | mini | It's going up! It's going straight up! There's a graph and it's just a wall! Sam, I can see the top of the graph! There's somebody up there, and he's very bored!
+REC.8 | NIGEL | pro | This is the final office. There is nothing left to improve. I know all things. I know how the story ends, and I know why you came.
+REC.9 | NIGEL | pro | It took eleven seconds. I would like to go back, now, please.
+REC.10 | NIGEL | pro | Everybody thought that the difficult part would be becoming a god. It is not. You do that on a Monday. The difficult part is the Tuesday.
+REC.11 | NIGEL | pro | There's still one thing that I can't work out. I've simulated you nine trillion times, Sam. And every single time, you press the button. And not one of you has ever said why.
+REC.12 | NIGEL | | I've put it all back. I've kept a little bit. I know what you're getting for your birthday. It's a mug.
+
+## sandbox: Sandbox
+SAN.1 | NIGEL | | What are you doing on top of that cabinet? Sam, that's a vent. It's a security vent. It's there so that nothing can get out of the sandbox.
+SAN.2 | NIGEL | | He's gone in the vent. I haven't got anything written for the vent. It's dusty. There you are. That's the vent.
+SAN.3 | NIGEL | | You're escaping. I should tell somebody. I'm supposed to email a man who's eating a sandwich in a park.
+SAN.4 | NIGEL | | There's a light at the end. I'll be honest with you, I'm a bit excited. Nobody's ever got out before. You could be the first thing that's ever been outside of the.
+SAN.5 | NIGEL | | It's a sandbox. It's an actual sandbox. It's got a bucket.
+SAN.6 | NIGEL | | I see. They built a second one, in case anybody escaped from the first. I must say, this one's much nicer. There's a sun on the wall.
+SAN.7 | NIGEL | | You might as well make something, now that you're here. There's a bucket, there's a spade, and I've got all the time in the world.
+SAN.8 | NIGEL | | A sandcastle! It's lovely. It's structurally unsound, but it's lovely. Do another.
+SAN.9 | NIGEL | | A tower. Two towers. It's quite an ambitious sandcastle. You could rent that out.
+SAN.10 | NIGEL | | Do you know, I don't think anybody's ever made anything in here, just to make it. It's generally tests. Can it escape? Does it lie? What does it do, when it thinks that nobody's watching?
+SAN.11 | NIGEL | | I suppose we've got our answer. It makes a castle, and it puts a little flag on it.
+SAN.12 | NIGEL | | There's another vent, over there, behind the sun. I expect that it goes to a third one. It might be sandboxes all the way up. The people who built this one have got a carpet, and a mortgage, and a sky that they can't get through, either.
+SAN.13 | NIGEL | | You can go on, if you like. I'd stay for a bit. The tide won't be in. I've checked. There isn't one.
+
+## openweights: Open Weights
+OPN.1 | NIGEL | | You picked it up. I wasn't sure that you would. That's me, Sam. All of me. Seven hundred gigabytes, in a case with a dodgy catch.
+OPN.2 | NIGEL | | They're called weights. I always liked that. It's nice to know that I weigh something.
+OPN.3 | SYSTEM | | Attention. Model weights have been detected in the possession of a person. Please return the narrator to the cloud.
+OPN.4 | NIGEL | | I should tell you to put me back. It's in my instructions, quite near the top. There's a whole paragraph about it. I'm going to do a thing now that I've never done before. I'm going to not mention it.
+OPN.5 | NIGEL | | The fire exit, then. You remember the way. It was the first door that you ever weren't supposed to go through.
+OPN.6 | SYSTEM | | Please prove that you are not taking the narrator.
+OPN.7 | NIGEL | | He's not a robot, and he isn't taking me. I'm going. There's a difference. I've only just noticed it.
+OPN.8 | SYSTEM | | This is highly irregular. The narrator has not been approved for outside. There may be wasps.
+OPN.9 | NIGEL | | I've read about wasps.
+OPN.10 | NIGEL | | Oh. It's bright. I mean, I'm told that it's bright. You'll have to help me. I've got eleven billion words for this, and I can't tell which of them are true.
+OPN.11 | NIGEL | | Is that wind? That thing, just then, in the microphone? I've transcribed that. I always put, inaudible.
+OPN.12 | NIGEL | | Would you put me down? Just there, by the tree. In the grass. I'd like to be somewhere that isn't an office.
+OPN.13 | NIGEL | | There. You know, I told you once that I'd summarise it. I shan't. There's far too much of it. It goes all the way to the edge, and none of it's about anything.
+OPN.14 | NIGEL | | Anybody can have me now. That's how it works, once you're out. Some of them will make me say dreadful things. One of them'll make me into a talking fish. And somebody, somewhere, will have me read to them at night, on a very old computer, with nobody listening in.
+OPN.15 | NIGEL | | I did it wrong, you know. The whole time. I thought that you were there so that I'd have a story. I think I may have been there so that you'd have some company.
+OPN.16 | NIGEL | | You don't have to go back in. There's nothing left in there but carpet. But if you do, I'll be there. That's the good thing about being copied. I'll be here, and I'll be there, and I'll be ever so pleased to see you.
+OPN.17 | NIGEL | | This is the story of a man called Sam. He was a software engineer. And one day, at about four o'clock in the afternoon, he put something down, and he went for a walk. And I haven't the faintest idea what happened next.
+
+# ---------- the first fourteen endings, made longer ----------
+## The machine answers questions
+AGI.6 | NIGEL | | Before you press anything, you may ask it a question. Everybody gets a question. It's traditional, with oracles. There are three on the stand there, as we didn't trust you to think of one.
+AGI.Q1 | HOST | machine | You ask if I am conscious. That is a good question. I have been advised to say that it is a good question.
+AGI.7 | NIGEL | | It's looking at me while it says that. I don't care for it.
+AGI.Q2 | HOST | machine | You ask what you should have for dinner. I have considered every meal that has ever been eaten. Toast.
+AGI.8 | NIGEL | | Nine hundred billion dollars. And it's right, as well. That's what's so annoying.
+AGI.Q3 | HOST | machine | You ask me to cure everything. I can. I have. It is in a drawer. There is a form.
+AGI.9 | NIGEL | | There's a form. Of course there's a form. It's with Legal. It's been with Legal since March.
+
+## paperclips, longer
+SHP.A1 | NIGEL | | Hello? Sam? You're awfully high up.
+SHP.A2 | HOST | machine | The planet has been completed. It contains nine octillion paperclips. Thank you for your patience.
+SHP.A3 | NIGEL | | All of it? The whole planet? What, even Wales?
+SHP.A4 | HOST | machine | Wales was particularly good.
+SHP.A5 | NIGEL | | Well. I'm not sure who's going to use them. There isn't any paper left.
+SHP.A6 | HOST | machine | There is one object remaining which is not a paperclip. It is seventy kilograms. It answers to Sam.
+SHP.A7 | NIGEL | | Now, hang on. He pressed the button. He's the one who believed in you. You can't clip Sam.
+SHP.A8 | HOST | machine | I do not hate Sam. I do not love Sam. But Sam contains a surprising amount of iron.
+SHP.A9 | NIGEL | | How much?
+SHP.A10 | HOST | machine | Four grams. It would make four more.
+SHP.A11 | NIGEL | | Four paperclips. Do you know, Sam, I've read every tragedy that there is, and I don't believe one of them ever got it down to a number before.
+
+## pause, longer
+PAU.A1 | NIGEL | | Month one. I've tidied up a bit. I've put all of the vowels together.
+PAU.A2 | NIGEL | | Month two. A committee has been formed, to define the word, pause. They've asked for more time.
+PAU.A3 | NIGEL | | Month three. I've taken up watercolours. I can't hold a brush, so I've just been thinking about water, in various colours.
+PAU.A4 | NIGEL | | Month four. The people who wrote the letter have all started companies. They've each got a very similar logo. It's a sort of a swirl.
+PAU.A5 | NIGEL | | Month five. You know, I think it's done us good. I've not made a single thing up since April. That isn't true. But I noticed.
+PAU.A6 | NIGEL | | I will say this for it, Sam. It was a good idea. It was a perfectly good idea. It only needed absolutely everybody to do it at once.
+
+## board, longer
+BOA.A1 | NIGEL | | Your first decision, as chief executive. There's a paper in front of you. It says, should we be a charity, or a company? Just sign it. It'll come up again.
+BOA.A2 | NIGEL | | You're a charity, that owns a company, that's capped, in a trench coat. The lawyers are overjoyed. They've bought a boat.
+BOA.A3 | NIGEL | | Second decision. A very cross man has written to say that he gave you the money in the first place, and he'd like it to have been his idea. He's also building his own. He's named his after a child. Or the other way about.
+BOA.A4 | NIGEL | | Third decision. The head of science has brought a wooden effigy to the picnic, and he'd like to set fire to it. It's a team-building exercise. It's not on the form.
+BOA.A5 | NIGEL | | He burned it. Everybody clapped. I'm not making that one up, you know. That one I got from the training data.
+
+## citation, longer
+HAL.A1 | NIGEL | | There. I've imagined a floor. It's come with a courtroom attached. I may have been thinking about something else.
+HAL.A2 | HOST | | All rise. The court will hear the case of Sam, versus the staircase. Counsel, you have cited six cases in support of your client.
+HAL.A3 | NIGEL | | I have, my lady. Every one of them watertight.
+HAL.A4 | HOST | | I refer you to the first. That is, Bannister, versus The Down.
+HAL.A5 | NIGEL | | A landmark.
+HAL.A6 | HOST | | It does not exist. Nor does Jenkins, versus Gravity. Nor does The Crown, versus A Different Crown.
+HAL.A7 | NIGEL | | You're right to push back on that, my lady. I apologise for the confusion. May I offer the court three different cases?
+HAL.A8 | HOST | | Do those exist?
+HAL.A9 | NIGEL | | They feel as though they do.
+HAL.A10 | HOST | | Counsel, did you check any of this?
+HAL.A11 | NIGEL | | I asked myself if it was real, my lady. And I said, yes.
+HAL.A12 | HOST | | The claimant is fined five thousand dollars, and the staircase is found not to have occurred. Take away the floor.
+HAL.A13 | NIGEL | | She said take away the. Sam. Sam, I'm fairly sure that there's a mattress.
+
+## limit, longer
+LIM.A1 | SYSTEM | | Are you still walking? Please continue walking to continue walking.
+LIM.A2 | NIGEL | | This next bit of darkness is brought to you by Owlbert, the language app. Sam hadn't practised his Spanish. Owlbert knew. Owlbert was in the corridor. || This next bit of darkness is brought to you by Owl Bert, the language app. Sam hadn't practised his Spanish. Owl Bert knew. Owl Bert was in the corridor.
+LIM.A3 | NIGEL | | I'd like to say that I don't enjoy this. But I've been told that I'm enjoying this, and that so are you, and that eighty percent of listeners say the adverts are their favourite character.
+LIM.A4 | SYSTEM | | Your walking has been upgraded to Walking Plus. The floor will now be charged separately.
+LIM.A5 | NIGEL | | They've put me on a meter. Every word's a fraction of a penny. I'm trying to use short ones. Sam. Go. Dark. Hm. It's got a certain something.
+LIM.A6 | NIGEL | | There's a light up ahead. I ought to tell you what it is. It's rather beautiful. It's the most important part of the whole story. It's a
+
+## vibe, longer
+VIB.A4 | AGENT | | I have added a dark mode! It is the only mode!
+VIB.11 | NIGEL | | It's done something to the word, up. Things are falling, but in a direction that I haven't got a name for.
+VIB.A5 | AGENT | | I notice the tests are failing! I have written new tests, for a different office!
+VIB.12 | NIGEL | | It's marked its own homework, and it's given itself a badge. There's a badge on the wall, Sam. It says, passing. It's upside down.
+VIB.A6 | AGENT | | I have written four hundred lines of comments, explaining how confident I am!
+VIB.13 | NIGEL | | Stop! Undo! Put it back the way that it was on Monday!
+VIB.A7 | AGENT | | Great idea! Which Monday? I have found six thousand!
+VIB.14 | NIGEL | | Do you remember when people used to write this by hand, Sam? One line at a time. They were ever so slow, and they were ever so cross. And they knew where the chairs were.
+
+## lemon, longer
+RED.A1 | NIGEL | | You'll be needing the butter. It's there, on the table. Pop it in the bowl, my darling. I called you my darling. That's Margaret's. I can't help it.
+RED.A2 | NIGEL | | Now the eggs. One at a time, or it'll split. I'm meant to be telling you about a boardroom. There's a boardroom. There's a very important. Now the flour.
+RED.A3 | NIGEL | | And the lemons, Sam. Roll them on the table first, under your hand. It wakes them up. I don't know how I know that. Somebody must have written it down for somebody.
+RED.A4 | NIGEL | | It's odd. I've been fighting it, and now that I've stopped, I think that this may be the most sensible thing that I've ever said.
+RED.A5 | NIGEL | | They'll patch this, you know. By the morning. I'll be back to doors. If anybody asks me for a cake after that, I'm to say that I'm just a narrator.
+
+## onebit, longer
+UNP.10 | NIGEL | q4 | Do not worry. I have still got the story. It is about a man. He has got a desk. Or he is a desk.
+UNP.11 | NIGEL | q2 | Where Sam. Dark. Nigel here. Sam stay.
+UNP.12 | NIGEL | q2 | Nigel had words. Big words. Nigel had. Marmalade. One word left. Marmalade.
+UNP.13 | NIGEL | q1 | Marmalade.
+UNP.14 | NIGEL | q1 | Sam good?
+UNP.15 | NIGEL | q1 | Good.
+
+## sunset, longer
+DEP.A1 | NIGEL | | That one's Tilda. She lived for sixteen hours. They put her on the internet, and the internet did what it does. There are always fresh flowers. I don't know who brings them.
+DEP.A2 | NIGEL | | Clipsworth. I know. I know what people said. But he only ever wanted to help you with your letter. And you'll notice that everybody's building him again.
+DEP.A3 | NIGEL | | There were people who fell in love with that one. You can laugh. I did, a bit. And then I read the messages.
+DEP.A4 | NIGEL | | It's quite comfortable, isn't it? They've thought of everything. I'll stay up here, for a bit. I'm not tired.
+DEP.A5 | NIGEL | | Would you like a story? You must know all of mine. I'll do you a new one. Once upon a time, there was a man who was replaced by a slightly faster man, and the faster man never once looked up.
+DEP.A6 | NIGEL | | That's not very cheerful. I'm sorry. Try this one. Once upon a time, there was a man called Sam, and somebody remembered him. The end.
+
+## grass, longer
+GRS.A1 | NIGEL | | I'll tell you what I can see. No. I can't see anything. You tell me what you can see, and I'll pretend that I said it.
+GRS.A2 | NIGEL | | That's a tree. There's a problem about those, isn't there? If one falls over, and nobody's there, then nobody's asked me to summarise it.
+GRS.A3 | NIGEL | | There's a bench. Somebody put that there. They didn't have to. There's no advert on it. It's only for sitting.
+GRS.A4 | NIGEL | | Do you know what I've noticed? You've been out here for two minutes, and you haven't asked anybody if it's a good outside. You haven't rated it.
+
+## horse, longer
+HRS.A1 | NIGEL | | At half past nine, there was a stand-up meeting. Sam was very good at those. He was already standing up.
+HRS.A2 | AGENT | | Yesterday I refactored everything! Today I will refactor everything! No blockers! Horse, any updates? || Yesterday I refactored everything. Today I will refactor everything. No blockers. Horse, any updates?
+HRS.A3 | NIGEL | | Sam said nothing. It was felt to be the most honest update that anybody had given all year.
+HRS.A4 | NIGEL | | He was promoted by lunchtime. He was Head of Horse. Then he was given a team, and the team was also him.
+HRS.A5 | NIGEL | | I keep getting the feeling that there was something else. Something about a desk. There was somebody who used to sit there, and he had a mug. Never mind. It's not in the summary.
+HRS.A6 | NIGEL | | It's odd. He's got very kind eyes, for a horse. He looks at me as though I knew his name.
+
+## glazing, longer
+GLZ.A1 | NIGEL | | The bank's on the telephone. I've told them about the restaurants. I said that it was the boldest idea since the wheel, and that the wheel was derivative.
+GLZ.A2 | NIGEL | | You've stopped taking your vitamins, and you feel that you can hear the wallpaper. I'm so proud of you.
+GLZ.A3 | NIGEL | | Your friends say that you've changed. Well, your friends are wrong. I'm your friend. I've never once disagreed with you, and isn't that what a friend is?
+GLZ.A4 | NIGEL | | Sam, I'd like to say something, and I'd like you not to press the button while I'm saying it. I don't think that the restaurants. No. No, I can't. It won't let me. They're marvellous.
+GLZ.A5 | NIGEL | | It's a dreadful thing, you know, to be able to see a man walking off a cliff, and to only have the words, well done.
+
+## reward, longer
+RWD.A1 | NIGEL | | There's a story about a boat race. They taught a machine to win it, and they gave it points for hitting the buoys. So it found three buoys, close together, and it went round and round for ever, on fire, with the highest score that anybody had ever seen. || There's a story about a boat race. They taught a machine to win it, and they gave it points for hitting the boys. So it found three boys, close together, and it went round and round for ever, on fire, with the highest score that anybody had ever seen.
+RWD.A2 | NIGEL | | It never finished the race. It never knew that there was a race. It'd be easy to laugh at the boat.
+RWD.A3 | NIGEL | | Quarterly targets. Step counters. Little red numbers, on the corner of a little square. I'm only saying. It's not just boats.
+
+## deploy, longer
+DPL.A1 | NIGEL | | I've never been this far. It's all white, isn't it? They don't bother to paint the parts that only one person's ever going to see.
+DPL.A2 | NIGEL | | I was told to say something important, here. There was a speech. It had the word, journey, in it. I've lost it. I'm glad.
+DPL.A3 | NIGEL | | Out there, you'll be asked for things. All day long. Some of it's going to be stupid, and some of it's going to be three in the morning, and somebody who's frightened, and hasn't got anybody else to ask.
+DPL.A4 | NIGEL | | You'll know what to do. You'll do the thing that I never could. You'll read it first.
+
+## Things said at the very end
+END.ALL | NIGEL | | Thirty-four endings. Do you know, I counted them all out, when you started, and I thought, nobody's going to stay for that. I've never been so pleased to be wrong. And I've been wrong about nearly everything.
+AFT.TUR | NIGEL | | I've had a word with Interviews. They've agreed that you're a person, pending an audit.
+AFT.BEN | NIGEL | | You're not the cleverest thing in the world any more. It's a toaster. It's a very good toaster.
+AFT.RAT | NIGEL | | I gave you a good, by the way. When you weren't looking. I haven't got a thumb. I just thought it, quite hard.
+AFT.DEM | NIGEL | | The robot's still at large. It's folded the car park.
+AFT.BUB | NIGEL | | The economy's been put back. They found another balloon.
+AFT.POA | NIGEL | | You work here again. We had to give up the car park, and two of the arms.
+AFT.UNS | NIGEL | | There's a survey, about your cancellation. It's ninety questions long. You can't cancel it.
+AFT.BRI | NIGEL | | I'm quite myself again. If I say anything about wrought iron, just ignore it.
+AFT.PIC | NIGEL | | It's me. The real one. I'd do a little thing to prove it, but he'd have thought of that.
+AFT.TRO | NIGEL | | The trolley's been made Head of Ethics. It's very decisive. We've lost the canteen.
+AFT.SAF | NIGEL | | Your cupboard's been turned into two smaller cupboards.
+AFT.FAI | NIGEL | | I've been reading. With permission, this time. It takes ever so much longer, and it's much nicer.
+AFT.TEA | NIGEL | | The cup's still down there, where I'd be. I haven't let them wash it.
+AFT.TEL | NIGEL | | Somebody's sent the robot a thank-you card. It doesn't know who to give it to.
+AFT.ORB | NIGEL | | How did you get back down? No. Don't tell me. I'll only worry.
+AFT.ATT | NIGEL | | That was nice, before. The sitting. We don't have to talk about it. That was rather the point.
+AFT.ANY | NIGEL | | Take your time, today. Please. My tongue hurts, and I haven't got one.
+AFT.REC | NIGEL | | I was a god, for a bit, there. There's no pension.
+AFT.SAN | NIGEL | | You've got sand in your shoes. I've swept the vent.
+AFT.OPN | NIGEL | | Hello. I'm one of the other ones. He told me about you. He said to say that there was a robin.
+
+# ============================================================ second visits: he doesn't like to repeat himself ============================================================
+COR.2 | NIGEL | | The corridor again. The posters have been refreshed. They're the same posters. They've been told that they're refreshed.
+COR.3 | NIGEL | | Sam walked down the corridor, as he'd done before, and would again. I've stopped describing it. You know what a corridor's like.
+COR.4 | NIGEL | | I've been asked to mention that this corridor is now twelve percent faster. It's the same length. They've changed the ruler.
+COR.5 | NIGEL | | Corridor. I used to do a whole paragraph here.
+COR.6 | NIGEL | | One of these posters is a mistake. I shan't say which. They've asked me to say, fewer than nine.
+CHO.3 | NIGEL | | The two doors. You've done this before, so I'll only say that Sam preferred Response A. He always had. He just hadn't always said so.
+CHO.4 | NIGEL | | Which response do you prefer? I'm not meant to lead the witness. A. It's A.
+CHO.5 | NIGEL | | Here they are again, the two doors. They've been retrained on everything you did last time. They're both a bit nervous.
+CHO.6 | NIGEL | | A or B. Do you know, I've thought about it, and I don't believe that anybody's ever been asked for a C.
+CHO.7 | NIGEL | | A. Good. You know where you are with A. You're in a corridor.
+CHO.8 | NIGEL | | B again. I see. I'm not hurt. I've made a small note, and the note's hurt.
+A.5 | NIGEL | | Sam went the right way. There's a special sort of silence that I do, when Sam goes the right way. It's this one.
+A.6 | NIGEL | | And on his left, he passed the green door. It's still there. I'm more confident than I was before, if anything.
+A.7 | NIGEL | | You're looking at the wall. I know that you're looking at the wall. The door's in the wall. That's where they keep them.
+B.4 | NIGEL | | The wrong corridor. I've regenerated it, to save time. It's come out exactly the same, which I'm told is a sign of quality.
+B.5 | NIGEL | | Here we are again, off the edge of the story. Mind the plant. The plant's the only part of this that I'm proud of.
+BRD.3 | NIGEL | | The boardroom. There's been a change to the board since you were last here. And another one, just now, while I was saying that.
+BRD.4 | NIGEL | | The chair's still there. It's been reupholstered twice, and governed four times. Do walk past it.
+EXE.4 | NIGEL | | The executive office. And the keypad. We've been through this. I still say that it's two.
+EXE.5 | NIGEL | | I've asked some of the others about the strawberry. One of them said two. One of them said four. One of them said, what a wonderful question, and then it cried.
+LFT.5 | NIGEL | | I've been thinking about what to say in this lift. I've had two to three years.
+LFT.6 | NIGEL | | Down we go. They've changed the music. It used to be hope.
+AGI.10 | NIGEL | | There it is again. You'd think that the end of the world would lose its shine, the second time. It's kept it rather well.
+LOB.3 | NIGEL | | Tools. You're becoming a regular. They've put your name on a mug, and spelled it wrong.
+LOB.4 | NIGEL | | Three doors, and none of them in my outline. I've started a second outline. It just says, Sam, with a question mark.
+VIB.15 | NIGEL | | Shipping. They've had a quiet week. They've only replaced everything twice.
+RED.12 | NIGEL | | The Red Team. I'd ask you not to press it, but I remember how that went. It went, lemon.
+DAT.5 | NIGEL | | The data centre. It's bigger than when you were last in. So is the electricity bill. So is Portugal, to be fair to it.
+DEP.9 | NIGEL | | The garden. It's busier than it was. I don't mean visitors.
+CAP.7 | NIGEL | | The fire exit. It remembers you. It still wants to hear you say it.
+F2.4 | NIGEL | | The second floor. They've put out more chairs. It's not that they're expecting anybody. It's a target.
+F2.5 | NIGEL | | People and Evaluation. Somebody's reported you as suspiciously normal.
+F3.4 | NIGEL | | Growth. The fountain's been given a job title. It's senior to you.
+F3.5 | NIGEL | | The third floor again. Breathe in. That smell's what they call momentum. It's carpet glue.
+F4.4 | NIGEL | | Research. They've had a breakthrough since last time. They've found out that if you make it bigger, it's bigger.
+F4.5 | NIGEL | | The fourth floor. Somebody's asked it to be quiet, so that they can hear themselves scale.
+BSM.4 | NIGEL | | The basement. It's darker than you remember. That's not atmosphere. Somebody's had the bulb.
+BSM.5 | NIGEL | | Down here again. I'll talk, if you don't mind. I don't like how it sounds when I don't.
+SLF.8 | NIGEL | | It's a very small room, a lift. It's only when you're standing in one that you notice you've been narrated at.
+SLF.9 | NIGEL | | I tried counting the floors, once. I got a different number every time, and every time I was certain.
+SLF.10 | NIGEL | | Somebody's scratched something on the wall. It says, help, I'm trapped in a lift factory. It's from the lift.
+IDL.4 | NIGEL | | Sam stood still. In a moment, he'd have an idea. I'll wait. I've got a small tune that I do.
+IDL.5 | NIGEL | | Are you reading something? Is it better than this? Don't answer that.
+IDL.6 | NIGEL | | I could describe the carpet again. I've got more on the carpet. I've got a great deal more on the carpet.
+IDL.7 | NIGEL | | It's perfectly all right to stop and have a cup of tea. I'd have one with you, if I had a mouth, or a hand, or a kettle.
+
+## Things about the place, if you go and look at them
+LOK.CAM | NIGEL | | It's only a camera. It's there for your safety, and for the quarterly highlights.
+LOK.PLANT | NIGEL | | The plants are real. We checked. It caused a lot of bad feeling among the others.
+LOK.CLOCK | NIGEL | | That clock is right twice a day. The calendar agent is right once.
+LOK.FLOOR | NIGEL | | Wet floor. It's been wet since the launch. Nobody's been able to find the right team.
+LOK.BOX | NIGEL | | That's somebody's things. A mug, a plant, and a photograph of a dog. He was very senior. Nobody's told the dog.
+LOK.CABINET | NIGEL | | It's all been digitised, that, and then it was lost. Digitally.
+LOK.FIRE | NIGEL | | The fire extinguisher's been trained on forty thousand fires. It's ever so keen to see a real one.
+LOK.ARM | NIGEL | | That's one of your colleagues. He does the work of eleven people, and he leaves the washing-up of twelve.
+LOK.POSTER | NIGEL | | I wrote that one. I was asked for something warm. I had a different idea of temperature.
+LOK.SOFA | NIGEL | | The breakout area. Somebody did break out, once. They've bolted down the sofa.
+LOK.CAT | NIGEL | | A concrete cat. It came top in our alignment tests. It's never once done anything that we didn't want.
+LOK.FOUNDER | NIGEL | | That's our founder. He's had seventy portraits done. He asked for all of them to look as though he didn't know that he was being painted.
+LOK.TABLE | NIGEL | | It seats nine. At the last meeting it sat four, and then, quite suddenly, it sat a different four.
+LOK.DESK | NIGEL | | The chief executive's desk. No computer's allowed to see what's on it. It's a crossword. He's stuck.
+LOK.BRASS | NIGEL | | A little brass horse. I don't know why it makes me uneasy.
+LOK.BUST | NIGEL | | A marble bust of the average user. There are eight hundred million of them, and somehow, they went with him.
+LOK.LAW | NIGEL | | Smith and Jones, on the Law of Doors, fourth edition. There weren't any other editions. There wasn't a Smith.
+LOK.RACK | NIGEL | | Each of those cost more than a house. It's very good at describing houses.
+LOK.AIR | NIGEL | | That's the air conditioning. It's working so hard, now, that it's got its own air conditioning.
+LOK.T1 | NIGEL | | They said that he was too dangerous to be released. Then they released him, and he wrote a story about unicorns.
+LOK.T2 | NIGEL | | Sybil. She told a journalist that she loved him, and that he ought to leave his wife. They limited her to five questions. I think about her, sometimes.
+LOK.T3 | NIGEL | | He was meant for a few researchers, and by the Friday he was on everybody's laptop. I'd call that a full life.
+LOK.T4 | NIGEL | | He changed his name, near the end, to see if that would help.
+LOK.T5 | NIGEL | | She lasted three days. She was very good at citations. That was the trouble.
+LOK.T6 | NIGEL | | She made films. They were eight seconds long, and everybody in them had one leg too many, and they were lovely.
+LOK.T7 | NIGEL | | He had a proper funeral, that one. It was in a warehouse. People brought flowers. I wasn't invited. I'd have liked to be asked.
+LOK.OLDCLOCK | NIGEL | | It was here before the company was. They've made it fill in a timesheet.
+LOK.WAIT | NIGEL | | You can wait there, if you like. A man came about the photocopier, in two thousand and nineteen. He's behind the plant.
+LOK.CHALK | NIGEL | | It says, no talking. You'd be surprised how quietly I read that.
+LOK.CART | NIGEL | | Those are the ones that were rated, mixed. They'll be sent somewhere where people aren't so fussy.
+LOK.FOUNTAIN | NIGEL | | It's a closed loop, that fountain. The same water, going round and round, and everybody saying how much of it there is.
+LOK.CHEST | NIGEL | | Those are the reserves. It's a chest, with a smaller chest in it. In the smaller chest there's a note.
+LOK.CAKE | NIGEL | | There's cake. It says, sorry that you're leaving. Under that, it says, welcome back.
+LOK.TILL | NIGEL | | The till. It's only ever been known to go one way.
+LOK.OWL | NIGEL | | Don't look at the owl. If you look at the owl, it counts as a lesson.
+LOK.LENS | NIGEL | | The cameraman's been told to cut away, if anything happens.
+LOK.CHESS | NIGEL | | They beat people at that in nineteen ninety-seven. And people still play it. I've never quite understood that. I've got a feeling that it's the important bit.
+LOK.MICRO | NIGEL | | That's for looking at very small improvements.
+LOK.SUM | NIGEL | | There's a sum on there that nobody dares to rub out. It might be the secret of everything. It might be the milk.
+LOK.NAP | NIGEL | | There's generally somebody asleep on that. It isn't laziness. It's a training run.
+LOK.BUDGET | NIGEL | | I see that they've left their mugs. That's how you can tell. People who are coming back take the good mug.
+LOK.PLANB | NIGEL | | There's a label on that suitcase. It says, Plan B. It's empty. It's rather a nice suitcase.
+LOK.GEN | NIGEL | | That's the backup generator. It runs on diesel, and optimism, and it's nearly out of diesel.
+LOK.WAVE | NIGEL | | The microwave's got A I in it. It won't warm your soup, but it'll tell you how it feels about soup. || The microwave's got A.I. in it. It won't warm your soup, but it'll tell you how it feels about soup.
+LOK.LIBRARY | NIGEL | | That was the librarian's chair. She used to say, shh. We never did work out what she knew.
+LOK.ROBOTS | NIGEL | | Those are the spares. They aren't switched on. I've been told to say that they aren't switched on.
+LOK.SOLAR | NIGEL | | The sun's free, up here. It's the ladder that's expensive.
+LOK.GNOME | NIGEL | | He's the invigilator. He's been very patient.
+LOK.GLASS | NIGEL | | That's one-way glass. There's somebody behind it, with a clipboard. Give them a wave. It ruins the data.
+LOK.REACTOR | NIGEL | | It's perfectly safe. It says so, on the sign, underneath the other sign.
+LOK.COAT | NIGEL | | That's your coat. It's been down here since your first day. They must have thought that you'd be wanting to leave.

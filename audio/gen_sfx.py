@@ -24,9 +24,12 @@ def sfx(peak=-3, stereo=False):
     return w
 def step(lo, hi, d, thump=0, grit=0):
     y = filt(noise(.28), lo, hi) * env(T(.28), .004, d); y += thump * np.sin(2 * np.pi * 75 * T(.28)) * env(T(.28), .004, .04); return y + grit * filt(noise(.28), 2500) * env(T(.28), .02, .05) * (rng.random(len(y)) > .7)
-for i in range(4):
-    S[f"step_carpet{i}"] = (lambda i=i: step(110, 750 + 90 * i, .035, .7), -13); S[f"step_hard{i}"] = (lambda i=i: verb(step(400, 2600 + 250 * i, .018, .8), .4, .2), -11)
-    S[f"step_grass{i}"] = (lambda i=i: step(900, 5200 + 300 * i, .05, .2, .5), -13); S[f"step_hoof{i}"] = (lambda i=i: verb(modes(.25, [620 + 70 * i, 1180 + 60 * i, 1900], [.03, .02, .01]) + .3 * step(300, 1500, .01)[:int(.25 * SR)], .3, .15), -8)
+# footsteps are recordings: steps.py
+@sfx(-11)
+def hover(): return filt(noise(.04), 2200, 7000) * env(T(.04), .0005, .0025) + .35 * np.sin(2 * np.pi * 2300 * T(.04)) * env(T(.04), .0005, .005)
+@sfx(-7)
+def unlock():
+    y = np.zeros(int(1.8 * SR)); [put(y, modes(1.3, [f, 2 * f, 3.01 * f], [.6, .25, .12]) * v, a) for f, v, a in ((523, .7, 0), (784, .8, .09), (1046, 1, .19))]; return verb(put(y, .25 * filt(noise(.5), 3000, 9000) * np.sin(np.pi * T(.5) / .5) ** 2, .02), 1.1, .25)
 @sfx(-6)
 def click(): return filt(noise(.05), 1500, 7000) * env(T(.05), .0005, .004) + .5 * np.sin(2 * np.pi * 1900 * T(.05)) * env(T(.05), .0005, .006)
 @sfx(-5)
@@ -43,10 +46,6 @@ def reward():
 def wrong(): t = T(.55); s = np.sign(np.sin(2 * np.pi * 146 * t)) + np.sign(np.sin(2 * np.pi * 155 * t)); return filt(s, None, 1500) * (np.minimum(1, t / .005)) * (((t < .2) | (t > .27)) & (t < .5))
 @sfx(-6)
 def right(): y = np.zeros(int(.9 * SR)); [put(y, modes(.6, [f, 2 * f], [.25, .1]), a) for f, a in ((880, 0), (1318, .12))]; return verb(y, .5, .2)
-@sfx(-5)
-def door_open():
-    y = np.zeros(int(1.1 * SR)); put(y, filt(noise(.06), 600, 4000) * env(T(.06), .001, .01), 0); put(y, filt(noise(.06), 300, 2500) * env(T(.06), .001, .015), .09); t = T(.8)
-    return put(y, .16 * filt(np.sign(np.sin(2 * np.pi * np.cumsum(130 + 70 * np.sin(5 * t) + 60 * t) / SR)) * (rng.random(len(t)) > .4), 500, 2600) * np.sin(np.pi * t / .8) ** 2, .15)
 @sfx(-4)
 def door_close(): y = np.zeros(int(.5 * SR)); put(y, filt(noise(.3), 60, 900) * env(T(.3), .002, .05) + np.sin(2 * np.pi * 68 * T(.3)) * env(T(.3), .002, .08), .04); return verb(put(y, .4 * filt(noise(.05), 900, 4000) * env(T(.05), .001, .008), .1), .5, .2)
 @sfx(-2)
@@ -71,56 +70,63 @@ def power_down(): t = T(3.2); f = 220 * np.exp(-t * 1.1) + 20; return verb((swee
 def clunk(): return verb(modes(.6, [58, 121, 310, 640], [.18, .1, .05, .03]) + .5 * filt(noise(.6), 200, 2200) * env(T(.6), .001, .02), 1.3, .35)
 @sfx(-4)
 def spark(): y = np.zeros(int(.9 * SR)); [put(y, filt(noise(.05), 1800, 12000) * env(T(.05), .0003, .008) * rng.uniform(.3, 1), a) for a in np.sort(rng.random(22) ** 2 * .7)]; return y + .3 * np.sign(np.sin(2 * np.pi * 100 * T(.9))) * np.exp(-T(.9) / .15) * (rng.random(len(y)) > .5)
-@sfx(-5)
-def strain(): t = T(.8); return filt(np.sign(np.sin(2 * np.pi * np.cumsum(55 + 45 * t + 12 * np.sin(31 * t)) / SR)) + .5 * noise(.8), 120, 1300) * np.sin(np.pi * t / .8)
 for i, f in enumerate((3900, 4400, 5100)): S[f"clip{i}"] = (lambda f=f: modes(.5, [f, f * 1.47, f * 2.09, f * 2.9], [.09, .07, .04, .03]), -9)
-@sfx(-6)
-def clip_rain():
-    y = np.zeros(int(6 * SR)); [put(y, modes(.2, [f, f * 1.47, f * 2.1], [.05, .035, .02]) * rng.uniform(.1, 1), a) for f, a in zip(rng.uniform(2800, 6500, 900), rng.random(900) * 5.7)]; return looped(y + .15 * filt(noise(6), 2500, 9000))
-@sfx(-6)
-def applause():
-    y = np.zeros(int(6 * SR))
-    for _ in range(60):
-        a, p, f = rng.random() * .3, rng.uniform(.17, .27), rng.uniform(800, 1900); c = filt(noise(.04), f * .7, f * 1.6) * env(T(.04), .0008, .008) * rng.uniform(.3, 1)
-        while a < 5.9: put(y, c, a); a += p * rng.uniform(.9, 1.1)
-    return looped(verb(y, .9, .3)[:len(y)])
-@sfx(-7)
-def cheer(): t = T(2.4); y = sum(filt(noise(2.4), f * .93, f * 1.07) * q for f, q in ((480, 1), (760, 1.1), (1150, .9), (2300, .3))); return verb(y * np.sin(np.pi * np.minimum(1, t / 2.4)) ** .6, 1, .3)
 @sfx(-5)
 def pop(): t = T(.25); return sweep(900 * np.exp(-t * 25) + 180) * env(t, .001, .03) + .5 * filt(noise(.25), 800, 6000) * env(t, .001, .03)
-@sfx(-8)
-def fire(): y = .5 * filt(noise(6), 80, 700) * (1 + .4 * filt(noise(6), None, 4) * 20); [put(y, filt(noise(.03), 1200, 7000) * env(T(.03), .0004, .005) * rng.uniform(1, 5), a) for a in rng.random(110) * 5.9]; return looped(y)
 @sfx(-14)
 def servers(): t = T(8); return looped(filt(noise(8), 150, 1500) * .5 + sum(np.sin(2 * np.pi * f * t + f) * a for f, a in ((60, .5), (119.7, .35), (239, .12), (357, .09), (1180, .02))), 1)
 @sfx(-22)
 def room(): t = T(8); return looped(filt(noise(8), 60, 480) + .15 * np.sin(2 * np.pi * 100 * t) + .05 * np.sin(2 * np.pi * 200 * t), 1)
-@sfx(-12)
-def nature():
-    y = .22 * filt(noise(12), 200, 900) * (1 + .6 * np.sin(2 * np.pi * T(12) / 6))
-    for _ in range(26):
-        b, f, a = rng.integers(2, 6), rng.uniform(2600, 4800), rng.random() * 10.6; v = rng.uniform(.05, .4)
-        for k in range(b): t = T(.11); put(y, v * sweep(f * (1 + .18 * np.sin(np.pi * t / .11) * (1 if k % 2 else -.7))) * np.sin(np.pi * t / .11) ** 2, a + k * .14)
-    return looped(y, 1)
 @sfx(-9)
 def wind(): y = filt(noise(8), 180, 700); g = np.interp(np.arange(len(y)), np.linspace(0, len(y), 17), np.r_[rng.uniform(.3, 1, 16), .5]); return looped(y * g, 1)
-@sfx(-4)
-def neigh():
-    t = T(1.5); f = (1150 - 520 * t / 1.5) * (1 + .09 * np.sin(2 * np.pi * (13 - 4 * t) * t)) * np.minimum(1, .6 + t * 4); p = 2 * np.pi * np.cumsum(f) / SR
-    y = sum(np.sin(k * p + .7 * np.sin(p * .5)) / k ** .8 for k in range(1, 8)) + .5 * filt(noise(1.5), 1200, 4000); return verb(filt(y, 500, 4500) * np.minimum(1, t / .05) * (1 - t / 1.5) ** .6 * (.75 + .25 * np.sin(2 * np.pi * 26 * t)), .5, .15)
-@sfx(-6)
-def munch(): y = np.zeros(int(1.3 * SR)); [put(y, filt(noise(.16), 500, 4200) * np.sin(np.pi * T(.16) / .16) * (rng.random(int(.16 * SR)) > .5), a) for a in (0, .28, .56, .84)]; return y
 @sfx(-6)
 def glitch(): y = np.zeros(int(.7 * SR)); [put(y, np.sign(np.sin(2 * np.pi * rng.choice((110, 220, 440, 880, 1760, 3000)) * T(d))) * rng.uniform(.2, .6), a) for a, d in zip(np.sort(rng.random(14) * .6), rng.uniform(.01, .07, 14))]; return y
 @sfx(-6)
 def notify(): y = np.zeros(int(.7 * SR)); [put(y, modes(.5, [f, 2 * f], [.12, .05]), a) for f, a in ((660, 0), (990, .09))]; return y
 @sfx(-6)
 def swell(): t = T(3); return verb(sum(np.sin(2 * np.pi * f * t * (1 + .001 * i)) for i, f in enumerate((130.8, 196, 261.6, 329.6, 392, 523))) * np.sin(np.pi * t / 3) ** 2, 2, .4)
-@sfx(-3)
-def fall(): return _whoosh(4.5, 1200) + .3 * sweep(500 * np.exp(-T(4.5) * .5)) * np.sin(np.pi * T(4.5) / 4.5)
-@sfx(-7)
-def page(): return _whoosh(.35, 6000)
 S["whoosh"] = (lambda: _whoosh(1.1, 3500), -5)
+# ---- version 2: the other floors
+@sfx(-6)
+def land(): return put(np.zeros(int(.4 * SR)), step(90, 900, .05, 1.4), 0) + put(np.zeros(int(.4 * SR)), .3 * step(400, 2400, .03), .03)
+@sfx(-6)
+def torch(): return filt(noise(.07), 1200, 6000) * env(T(.07), .0004, .005) + .6 * np.sin(2 * np.pi * 900 * T(.07)) * env(T(.07), .0005, .008)
+@sfx(-5)
+def ring():
+    y = np.zeros(int(3 * SR)); t = T(.42); b = (np.sin(2 * np.pi * 1180 * t) + .8 * np.sin(2 * np.pi * 1475 * t) + .4 * np.sin(2 * np.pi * 2650 * t)) * (.55 + .45 * np.sign(np.sin(2 * np.pi * 22 * t))) * np.minimum(1, t / .01) * np.minimum(1, (.42 - t) / .05); put(y, b, 0); put(y, b, .6); return y
+@sfx(-5)
+def receiver(): y = np.zeros(int(.45 * SR)); put(y, filt(noise(.08), 400, 4000) * env(T(.08), .0008, .012), 0); return put(y, .7 * filt(noise(.08), 300, 3000) * env(T(.08), .0008, .016), .11)
+@sfx(-14)
+def belt(): t = T(6); y = filt(noise(6), 70, 420) * .6 + .3 * np.sign(np.sin(2 * np.pi * 47 * t)) * .3; [put(y, .8 * filt(noise(.05), 500, 2600) * env(T(.05), .001, .01), a) for a in np.arange(0, 5.9, .5)]; return looped(filt(y, 50, 3000))
+@sfx(-6)
+def balloon(): t = T(.7); return filt(np.sign(np.sin(2 * np.pi * np.cumsum(300 + 500 * t / .7 + 90 * np.sin(2 * np.pi * 34 * t)) / SR)) * .3 + noise(.7) * .5, 500, 3800) * np.sin(np.pi * t / .7) ** .7
+@sfx(-5)
+def tram_bell(): y = np.zeros(int(1.6 * SR)); [put(y, modes(1, [1760, 2790, 4200], [.35, .2, .1]), a) for a in (0, .22)]; return y
+@sfx(-3)
+def thud(): return verb(modes(.5, [70, 140, 260], [.12, .07, .04]) + .7 * filt(noise(.5), 150, 1800) * env(T(.5), .001, .03), .6, .2)
+@sfx(-4)
+def lever(): y = np.zeros(int(.9 * SR)); put(y, _whoosh(.3, 900), 0); return verb(put(y, modes(.5, [140, 330, 760, 1500], [.12, .08, .05, .03]) + .4 * filt(noise(.5), 500, 3500) * env(T(.5), .001, .015), .24), .6, .2)
+@sfx(-7)
+def buzzer(): t = T(.9); return filt(np.sign(np.sin(2 * np.pi * 98 * t)) + .5 * np.sign(np.sin(2 * np.pi * 196.6 * t)), None, 1800) * np.minimum(1, t / .01) * np.minimum(1, (.9 - t) / .02)
+@sfx(-5)
+def bell(): return verb(modes(2.4, [620, 1240, 1870, 2510, 3310], [1, .7, .4, .25, .15]), 1, .2)
+@sfx(-16)
+def tick(): y = np.zeros(int(2 * SR)); put(y, filt(noise(.03), 1500, 6000) * env(T(.03), .0004, .003), 0); return put(y, .7 * filt(noise(.03), 1100, 4500) * env(T(.03), .0004, .003), 1)
+@sfx(-5)
+def power_up(): t = T(4.5); f = 24 + 230 * (t / 4.5) ** 2; return verb((sweep(f) + .5 * sweep(2 * f) + .3 * sweep(3.01 * f)) * np.minimum(1, t / .3) * np.minimum(1, (4.5 - t) / .6), 1.2, .25)
+@sfx(-12)
+def reactor(): t = T(8); return looped(sum(np.sin(2 * np.pi * f * t) * a for f, a in ((50, 1), (100, .5), (150, .3), (75.3, .25))) * (.8 + .2 * np.sin(2 * np.pi * .5 * t)) + .5 * filt(noise(8), 40, 300), 1)
+@sfx(-6)
+def tannoy(): y = np.zeros(int(1.8 * SR)); [put(y, modes(1.1, [f, 2 * f, 3 * f], [.6, .3, .1]), a) for f, a in ((659, 0), (523, .35), (392, .7))]; return filt(verb(y, .8, .3), 350, 3200)
+@sfx(-13)
+def tense(): t = T(8); return looped(sum(np.sin(2 * np.pi * f * t) for f in (55, 58.3, 110.6)) * (.6 + .4 * np.sin(2 * np.pi * .25 * t)), 1)
+@sfx(-15)
+def space(): t = T(10); return looped(sum(np.sin(2 * np.pi * f * t + f) * a * (1 + .5 * np.sin(2 * np.pi * t / p)) for f, a, p in ((82.4, .5, 5), (123.5, .3, 10), (247, .06, 3.33), (41.2, .5, 2.5))) + .06 * filt(noise(10), 200, 700), 1)
+import sys
+import re; REAL = set(re.findall(r"^def (\w+)\(\)", (ROOT / "audio/real_sfx.py").read_text(), re.M)) | {"clip0", "clip1", "clip2"}   # recordings now: real_sfx.py
 for n, (f, pk) in S.items():
+    if n in REAL: continue
+    if len(sys.argv) > 1 and n not in sys.argv[1:]: continue
     y = np.asarray(f(), dtype=np.float64); y = y / np.abs(y).max() * 10 ** (pk / 20)
     write_ogg(OUT / f"{n}.ogg", y, SR, .4)
 print(len(S), "sounds")

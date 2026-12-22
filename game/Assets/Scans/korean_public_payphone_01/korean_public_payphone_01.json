@@ -1,0 +1,8 @@
+{
+ "scan_korean_public_payphone_01_0": {
+  "cut": false,
+  "diff": "scan_korean_public_payphone_01_0_diff.jpg",
+  "nor": "scan_korean_public_payphone_01_0_nor.jpg",
+  "ms": "scan_korean_public_payphone_01_0_ms.png"
+ }
+}
