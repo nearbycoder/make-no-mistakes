@@ -64,6 +64,7 @@ public static class Kit
     }
     static readonly List<(string n, float x0, float z0, float x1, float z1, float h, Transform z)> probeJobs = new();
     static void Probes(string n, float x0, float z0, float x1, float z1, float h) => probeJobs.Add((n, x0, z0, x1, z1, h, Cur));
+    static readonly List<(string n, float x, float z, float r, Transform t)> roundJobs = new(); public static void RoundProbes(string n, float x, float z, float r) => roundJobs.Add((n, x, z, r, Cur));
     public static void BuildProbes()
     {
         Physics.SyncTransforms(); int total = 0; foreach (var (n, x0, z0, x1, z1, h, z) in probeJobs)
@@ -72,17 +73,24 @@ public static class Kit
             foreach (var y in ys) for (int i = 0; i < nx; i++) for (int k = 0; k < nz; k++) { var p = new Vector3(Mathf.Lerp(x0 + .25f, x1 - .25f, i / (nx - 1f)), y, Mathf.Lerp(z0 + .25f, z1 - .25f, k / (nz - 1f))); if (!Physics.CheckSphere(p, .09f, ~0, QueryTriggerInteraction.Ignore)) pts.Add(p); }
             var g = new GameObject(n + "_probes").AddComponent<LightProbeGroup>(); g.transform.SetParent(z, false); g.probePositions = pts.ToArray(); total += pts.Count;
         }
-        probeJobs.Clear(); Debug.Log("SAM light probes " + total);
+        foreach (var (n, x, z, r, t) in roundJobs)
+        {
+            var pts = new List<Vector3>(); foreach (var y in new[] { .12f, .95f, 1.8f, 4, 8, 14 }) for (float a = -r; a <= r; a += 2.2f) for (float b = -r; b <= r; b += 2.2f) if (a * a + b * b < (r - 1) * (r - 1) && !Physics.CheckSphere(new Vector3(x + a, y, z + b), .09f, ~0, QueryTriggerInteraction.Ignore)) pts.Add(new Vector3(x + a, y, z + b));
+            var g = new GameObject(n + "_probes").AddComponent<LightProbeGroup>(); g.transform.SetParent(t, false); g.probePositions = pts.ToArray(); total += pts.Count;
+        }
+        probeJobs.Clear(); roundJobs.Clear(); Debug.Log("SAM light probes " + total);
     }
 
     // ---------- props ----------
     static readonly HashSet<string> Mapped = new() { "desk", "cabinet", "counter", "partition", "board_table", "exec_desk", "bookshelf", "lift", "doorframe", "window", "whiteboard", "plinth", "console", "vault_frame", "frame", "sign", "big_screen", "fence", "rack", "lift_frame", "door_portal" };
+    /// Models face +z. These scans do not, so they are turned first. script/unity.sh Photos.Models shows them all from the front
+    static readonly Dictionary<string, float> Turn = new() { ["desk_lamp_arm_01"] = 180, ["horse_statue_01"] = -90 };
     static readonly Dictionary<string, GameObject> Src = new();
     /// col: b box, m mesh, - none.   art fills the picture or the screen.   swap changes a material: "fabric=leather,wood=w_walnut"
     public static GameObject Prop(string name, float x, float y, float z, float yaw = 0, float s = 1, string art = null, string id = null, string col = "b", Transform p = null, string swap = null, bool still = true, Vector3? tilt = null)
     {
         if (!Src.TryGetValue(name, out var src) || !src) { src = AssetDatabase.LoadAssetAtPath<GameObject>($"Assets/Models/{name}.fbx") ?? AssetDatabase.LoadAssetAtPath<GameObject>($"Assets/Scans/{name}/{name}.fbx") ?? AssetDatabase.LoadAssetAtPath<GameObject>($"Assets/Scans/sam/{name}.fbx"); if (!src) { Debug.LogError("no model " + name); return new GameObject(name); } Src[name] = src; }
-        bool scan = AssetDatabase.GetAssetPath(src).Contains("Scans"); var root = new GameObject(name); var g = Object.Instantiate(src, root.transform); g.name = name; g.transform.localPosition = Vector3.zero; var sw = swap?.Split(',').Select(k => k.Split('=')).ToDictionary(k => k[0], k => k[1]);
+        bool scan = AssetDatabase.GetAssetPath(src).Contains("Scans"); var root = new GameObject(name); var g = Object.Instantiate(src, root.transform); g.name = name; g.transform.localPosition = Vector3.zero; if (Turn.TryGetValue(name, out var turn)) g.transform.Rotate(0, turn, 0, Space.World); var sw = swap?.Split(',').Select(k => k.Split('=')).ToDictionary(k => k[0], k => k[1]);
         foreach (var r in g.GetComponentsInChildren<MeshRenderer>())
         {
             r.sharedMaterials = r.sharedMaterials.Select(m => { var k = m ? m.name.Replace(" (Instance)", "") : "white"; if (sw != null && sw.TryGetValue(k, out var to)) k = to; if (art != null && k is "art" or "screen" && art != null) return Setup.ArtMat(art, k == "screen" || art.StartsWith("scr_") || art == "s_exit"); return M(k); }).ToArray();

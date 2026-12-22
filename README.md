@@ -35,8 +35,8 @@ script/titles.sh                       # photographs the title screen after each
 script/tour.sh                         # photographs every room
 script/trailer.py                      # cuts the trailer from pieces filmed with script/film.sh
 script/build.sh Web                    # or Mac, Windows, Linux, Android, IOS
-script/pack.sh 1.0.0                   # makes the downloads
-script/site.sh 1.0.0                   # makes the website
+script/pack.sh 1.0.1                   # makes the downloads
+script/site.sh 1.0.1                   # makes the website
 ```
 
 The scripts are written for a Mac.

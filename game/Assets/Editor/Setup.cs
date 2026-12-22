@@ -20,7 +20,7 @@ public static class Setup
 
     static void Project()
     {
-        PlayerSettings.companyName = "Nearby Coder"; PlayerSettings.productName = "Make No Mistakes"; PlayerSettings.bundleVersion = "1.0.0"; PlayerSettings.colorSpace = ColorSpace.Linear;
+        PlayerSettings.companyName = "Nearby Coder"; PlayerSettings.productName = "Make No Mistakes"; PlayerSettings.bundleVersion = "1.0.1"; PlayerSettings.colorSpace = ColorSpace.Linear;
         foreach (var t in new[] { NamedBuildTarget.Standalone, NamedBuildTarget.Android, NamedBuildTarget.iOS }) PlayerSettings.SetApplicationIdentifier(t, "com.nearbycoder.makenomistakes");
         PlayerSettings.runInBackground = true; PlayerSettings.defaultInterfaceOrientation = UIOrientation.AutoRotation; PlayerSettings.allowedAutorotateToPortrait = PlayerSettings.allowedAutorotateToPortraitUpsideDown = false; PlayerSettings.allowedAutorotateToLandscapeLeft = PlayerSettings.allowedAutorotateToLandscapeRight = true;
         PlayerSettings.defaultScreenWidth = 1600; PlayerSettings.defaultScreenHeight = 900; PlayerSettings.resizableWindow = true; PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow; PlayerSettings.statusBarHidden = true; PlayerSettings.gcIncremental = true; PlayerSettings.bakeCollisionMeshes = true;

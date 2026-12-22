@@ -38,6 +38,22 @@ def thin(o, keep, grow):
     bmesh.ops.delete(bm, geom=kill, context="VERTS"); bm.to_mesh(o.data); bm.free()
 
 
+def settle(n, obs):
+    """Two scans come as a display, with their pieces hanging in the air. Put those on the table (and some pencils in the cup)."""
+    if n not in ("stationery_supplies", "vintage_stapler"): return
+    bpy.context.view_layer.update(); by = {o.name.split(n + "_")[1]: o for o in obs}; body = by["pencilcup" if n[0] == "s" else "base"]
+    def low(o): return min((o.matrix_world @ v.co).z for v in o.data.vertices)
+    def put(o, x, y, rot, lift=0):
+        o.matrix_world = Matrix.Translation((x, y, 0)) @ rot @ Matrix.Translation(-sum((Vector(c) for c in o.bound_box), Vector()) / 8); bpy.context.view_layer.update()
+        o.matrix_world = Matrix.Translation((0, 0, low(body) + lift - low(o))) @ o.matrix_world; bpy.context.view_layer.update()
+    def turn(d, axis="Z"): return Matrix.Rotation(math.radians(d), 4, axis)
+    if n[0] == "v": put(by["staples"], .03, -.05, turn(12)); put(by["staple_single"], -.02, -.055, turn(-30)); return
+    cx, cy = body.matrix_world.translation.x, body.matrix_world.translation.y
+    for k, (o, a) in enumerate((("pencil_new_a", 20), ("pencil_new_b", 140), ("pen_blue", 260))): put(by[o], cx + .008 * math.cos(math.radians(a)), cy + .008 * math.sin(math.radians(a)), turn(a) @ turn(-80, "Y"), .006)
+    for o, y, a in (("pen_fancy", .012, 7), ("pen_red", -.012, -3), ("pencil_used", -.032, 4), ("pencil_old", .034, -6)): put(by[o], -.05, y, turn(a))
+    put(by["eraser"], .03, -.05, turn(24))
+
+
 def run(n):
     budget, size, keep = B[n]
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -46,6 +62,7 @@ def run(n):
     if keep != "-":
         for o in obs[1:]: bpy.data.objects.remove(o)
         obs = obs[:1]
+    settle(n, obs)
     leafy = {m for m in bpy.data.materials if (m.use_nodes and any(x.type == "BSDF_PRINCIPLED" and x.inputs["Alpha"].is_linked for x in m.node_tree.nodes)) or "lea" in m.name or "needle" in m.name}
     for o in obs:
         o.data = o.data.copy()
