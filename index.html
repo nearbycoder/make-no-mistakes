@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Make No Mistakes: a first-person comedy about AI</title>
+<meta name="description" content="You are Sam, a software engineer who presses Y for a living. A free, open source, first-person comedy with a British narrator and fourteen endings. Play it in your browser or download it.">
+<meta name="theme-color" content="#0b0c10">
+<meta property="og:type" content="website"><meta property="og:title" content="Make No Mistakes"><meta property="og:description" content="A first-person comedy about AI, with a narrator who is extremely confident and fourteen endings. Free, in your browser."><meta property="og:url" content="https://nearbycoder.github.io/make-no-mistakes/"><meta property="og:image" content="https://nearbycoder.github.io/make-no-mistakes/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/youngserif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+  <video class="bg" id="bg" muted loop playsinline preload="none" poster="img/hero.jpg" aria-hidden="true" tabindex="-1"><source src="img/hero.mp4" type="video/mp4"></video>
+  <div class="in">
+    <p class="badge" aria-hidden="true">✨ Introducing the future of pressing Y</p>
+    <h1 aria-label="Make no mistakes."><span id="t" aria-hidden="true">Make no<br>mistakes.</span></h1>
+    <p class="lede" data-h>You are Sam. You press Y when the AI asks you to. One night it asks for something new, and you don't read it.</p>
+    <p class="cta"><a class="go" href="play/">Play in your browser</a><a class="alt" href="#download">Download it</a></p>
+    <p class="fine">Free and open source. No account, no tokens.</p>
+  </div>
+</header>
+
+<main id="main">
+<section class="look" id="rooms" aria-labelledby="h-rooms">
+  <div class="view" id="view" tabindex="0" role="group" aria-label="A room from the game. Drag, or use the arrow keys, to look around">
+    <canvas id="pano" aria-hidden="true"></canvas>
+    <div id="spots"></div>
+    <div class="over"><h2 id="h-rooms" data-slop="Unlock the power of rooms">Have a look round</h2><p id="how">Drag to look. Press anything that glows.</p><nav class="tabs" id="tabs" aria-label="Rooms"></nav></div>
+  </div>
+</section>
+
+<section class="wide" id="trailer" aria-labelledby="h-tr">
+  <h2 id="h-tr" data-slop="Seamlessly narrate your journey">He's never been wrong. He'll tell you so himself.</h2>
+  <div class="text"><p data-h>Your narrator is Nigel, a language model with a British accent. He says what Sam does, and Sam does it. Or you could go through the other door, and find out what he does about that.</p></div>
+  <video controls playsinline preload="none" poster="img/trailer.jpg" class="hang"><source src="img/trailer.mp4" type="video/mp4"><track kind="captions" src="img/trailer.vtt" srclang="en" label="English"></video>
+</section>
+
+<section class="praise" id="praise" hidden aria-labelledby="h-pr">
+  <h2 id="h-pr" data-slop="Loved by teams everywhere">What people say</h2>
+  <div class="quotes">
+    <figure class="hang"><blockquote>As a customer, I have had an experience.</blockquote><figcaption>Jane Placeholder, Chief Jane Officer</figcaption></figure>
+    <figure class="hang"><blockquote>It changed how I press Y. I now press it with both hands.</blockquote><figcaption>A. Real-Person, Company</figcaption></figure>
+    <figure class="hang"><blockquote>Best narrator I've ever heard. Very handsome, for a voice.</blockquote><figcaption>Not Nigel</figcaption></figure>
+  </div>
+  <p class="fine">The agent made these up. You approved it.</p>
+</section>
+
+<section class="rail" aria-labelledby="h-rail">
+  <h2 id="h-rail" data-slop="A robust ecosystem of partners">Know your competitors</h2>
+  <div class="text"><p data-h>The corridors are lined with posters, to keep up morale. Any resemblance to a real company is a coincidence with 24,000 accounts.</p></div>
+  <div class="posters" id="posters" tabindex="0" role="region" aria-label="Posters from the game, scrolls sideways">
+    <button class="hang"><img src="img/p_misanthropic.webp" width="640" height="894" loading="lazy" alt="Misanthropic. We are deeply worried about what we are building. Here it is."></button><button class="hang"><img src="img/p_deepsneak.webp" width="640" height="894" loading="lazy" alt="DeepSneak. The same thing. $6."></button><button class="hang"><img src="img/p_chart.webp" width="640" height="894" loading="lazy" alt="Our best model ever, in chart form. The bar for 52% is taller than the bar for 69%."></button><button class="hang"><img src="img/p_envydia.webp" width="640" height="894" loading="lazy" alt="Envydia. In a gold rush, sell the shovels. Then fund the gold. Then fund people to buy shovels."></button><button class="hang"><img src="img/p_yai.webp" width="640" height="894" loading="lazy" alt="Y-AI. Maximally truth-adjacent."></button><button class="hang"><img src="img/p_days.webp" width="640" height="894" loading="lazy" alt="This workplace has gone 0 days without launching a new model."></button><button class="hang"><img src="img/p_beta.webp" width="640" height="894" loading="lazy" alt="Beta. Personal superintelligence, in a pair of sunglasses."></button><button class="hang"><img src="img/p_loop.webp" width="640" height="894" loading="lazy" alt="There is a human in the loop. More or less."></button><button class="hang"><img src="img/p_macrosoft.webp" width="640" height="894" loading="lazy" alt="Macrosoft. Co-Passenger is now in your spreadsheet. And your notepad. And your keyboard. Hello."></button><button class="hang"><img src="img/p_lesson.webp" width="640" height="894" loading="lazy" alt="The bitter lesson: more."></button><button class="hang"><img src="img/p_mistrial.webp" width="640" height="894" loading="lazy" alt="Mistrial. Oui."></button><button class="hang"><img src="img/p_thanks.webp" width="640" height="894" loading="lazy" alt="Every time you say thank you, a lake gets a bit smaller."></button><button class="hang"><img src="img/p_deepmined.webp" width="640" height="894" loading="lazy" alt="Goggle DeepMined. We invented all of this in 2017. We put it in a drawer."></button><button class="hang"><img src="img/p_models.webp" width="640" height="894" loading="lazy" alt="Which model should I use? A table of ten models with nearly the same name."></button><button class="hang"><img src="img/p_teamwrok.webp" width="640" height="894" loading="lazy" alt="Team wrok."></button><button class="hang"><img src="img/p_safety.webp" width="640" height="894" loading="lazy" alt="Safety is our number one priority. Of seven."></button>
+  </div>
+</section>
+
+<section class="ends" aria-labelledby="h-e">
+  <div class="split"><div>
+    <h2 id="h-e" data-slop="Fourteen outcomes, one platform">Your evaluation report</h2>
+    <div class="text"><p data-h id="score">There are fourteen endings, and a run takes a few minutes. Play in this browser and the report fills itself in. Press a black bar if you'd rather be told.</p></div>
+  </div><p class="tally" aria-hidden="true"><b id="got">0</b><span>of 14</span></p></div>
+  <ol id="ends"></ol>
+</section>
+
+<section class="get" id="download" aria-labelledby="h-d">
+  <h2 id="h-d" data-slop="Get started in seconds">Keep a copy</h2>
+  <div class="text"><p>The browser version is about 104 MB. The desktop versions look better.</p></div>
+  <ul>
+    <li data-os="windows"><b>Windows</b><span>Windows 10 or 11, 64-bit. Extract the zip and start the game. If Windows says it protected your PC, choose More info, then Run anyway.</span><a href="https://github.com/nearbycoder/make-no-mistakes/releases/download/v1.0.0/make-no-mistakes-1.0.0-windows.zip" aria-label="Download for Windows, 211 MB">Download, 211 MB<span hidden>for Windows</span></a></li>
+    <li data-os="mac"><b>Mac</b><span>macOS 12 or newer, Apple silicon or Intel. It isn't notarised: the first time, allow it in System Settings, under Privacy & Security.</span><a href="https://github.com/nearbycoder/make-no-mistakes/releases/download/v1.0.0/make-no-mistakes-1.0.0-mac.zip" aria-label="Download for Mac, 231 MB">Download, 231 MB<span hidden>for Mac</span></a></li>
+    <li data-os="linux"><b>Linux</b><span>64-bit x86. Unpack it and run MakeNoMistakes.x86_64.</span><a href="https://github.com/nearbycoder/make-no-mistakes/releases/download/v1.0.0/make-no-mistakes-1.0.0-linux.tar.gz" aria-label="Download for Linux, 220 MB">Download, 220 MB<span hidden>for Linux</span></a></li>
+    <li data-os="android"><b>Android</b><span>Android 8 or newer. Allow your browser to install apps, then open the file.</span><a href="https://github.com/nearbycoder/make-no-mistakes/releases/download/v1.0.0/make-no-mistakes-1.0.0-android.apk" aria-label="Download for Android, 148 MB">Download, 148 MB<span hidden>for Android</span></a></li>
+    <li data-os="ios"><b>iPhone and iPad</b><span>iOS 15 or newer. The file is unsigned, so install it with AltStore or Sideloadly. The browser version is easier.</span><a href="https://github.com/nearbycoder/make-no-mistakes/releases/download/v1.0.0/make-no-mistakes-1.0.0-ios-unsigned.ipa" aria-label="Download for iPhone and iPad, 118 MB">Download, 118 MB<span hidden>for iPhone and iPad</span></a></li>
+  </ul>
+  <p class="fine"><a href="https://github.com/nearbycoder/make-no-mistakes/releases/latest">All files and checksums</a></p>
+</section>
+
+<section class="made" aria-labelledby="h-m">
+  <h2 id="h-m" data-slop="Powered by innovation">Made by a machine, about machines</h2>
+  <div class="text"><p data-h>An AI agent wrote the script, the code and the rooms, and asked for permission a great deal. Nigel's voice and the music were generated on one Mac. The furniture is scanned from real furniture by <a href="https://polyhaven.com">Poly Haven</a>. It's built with Unity and Blender, and everything is on <a href="https://github.com/nearbycoder/make-no-mistakes">GitHub</a> under the MIT licence.</p></div>
+</section>
+</main>
+
+<footer><p>A parody. It isn't affiliated with, or endorsed by, any AI company, or The Stanley Parable, which it admires.</p></footer>
+
+<canvas id="clips" aria-hidden="true"></canvas>
+<div id="bit" aria-hidden="true"></div>
+<div class="dock" id="dock">
+  <div class="sub" id="sub" hidden><p id="line" aria-live="polite"></p></div>
+  <div class="agent" id="agent" role="region" aria-label="An agent that would like to change this website">
+    <p class="who"><span>agent</span> <span>~/website</span> <span>02:47</span></p>
+    <p class="ask" id="ask" aria-live="polite"></p>
+    <p class="keys"><button id="y"><kbd>Y</kbd>yes</button><button id="n"><kbd>N</kbd>no</button></p>
+    <p class="side"><button id="undo" hidden>Undo<span> it all</span></button><button id="ear" aria-pressed="false">Hear Nigel</button></p>
+  </div>
+</div>
+<div id="dive" aria-hidden="true"></div>
+<dialog id="big"><img alt=""><button autofocus>Close</button></dialog>
+<script src="lines.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
