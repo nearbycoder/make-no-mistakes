@@ -24,6 +24,19 @@ a { color: #ffb74d }
 <main id="load"><h1 id="t">Make no<br>mistkaes.</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><div id="fill"></div></div><p id="say" aria-live="polite">Asking permission to load</p></main>
 <div id="turn"><i></i><b>Turn your phone sideways.</b><p>Nigel only does widescreen.</p></div>
 <script>/* Unity 6.7 crashes on the first touch in browsers with JSPI (its touch handlers suspend outside a promising call). Without these it uses its own fallback. */ delete WebAssembly.promising; delete WebAssembly.Suspending</script>
+<script>
+/* Unity asks for the mouse a frame after the click. Safari only gives it from inside the click (or a timer the click started) and Unity treats a refusal as a crash.
+   So: refusals are ignored, and what the game asked for is asked again from the click itself. */
+{ const c = document.getElementById("game"), lock = c.requestPointerLock, exit = document.exitPointerLock; let want = false
+  const grab = () => { if (want && !document.pointerLockElement) try { lock.call(c)?.catch?.(() => {}) } catch {} }
+  const again = () => { if (c.style.cursor === "none") grab() }   // the game hides the cursor only while it wants the mouse
+  if (lock) {
+    c.requestPointerLock = () => { want = true; grab() }
+    document.exitPointerLock = () => { want = false; exit.call(document) }
+    document.addEventListener("pointerlockchange", () => { if (document.pointerLockElement) want = false })
+    for (const t of ["mousedown", "mouseup", "keydown"]) addEventListener(t, e => { if (e.key !== "Escape") for (const ms of [0, 30, 60, 120, 250, 500]) setTimeout(again, ms) }, true)
+  } }
+</script>
 <script src="Build/{{{ LOADER_FILENAME }}}"></script>
 <script>
 const $ = id => document.getElementById(id), canvas = $("game")
