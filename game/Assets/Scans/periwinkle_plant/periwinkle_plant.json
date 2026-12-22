@@ -1,0 +1,8 @@
+{
+ "scan_periwinkle_plant_0": {
+  "cut": true,
+  "diff": "scan_periwinkle_plant_0_diff.png",
+  "nor": "scan_periwinkle_plant_0_nor.jpg",
+  "ms": "scan_periwinkle_plant_0_ms.png"
+ }
+}

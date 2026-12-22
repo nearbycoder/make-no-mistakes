@@ -1,0 +1,8 @@
+{
+ "scan_fire_alarm_0": {
+  "cut": false,
+  "diff": "scan_fire_alarm_0_diff.jpg",
+  "nor": "scan_fire_alarm_0_nor.jpg",
+  "ms": "scan_fire_alarm_0_ms.png"
+ }
+}

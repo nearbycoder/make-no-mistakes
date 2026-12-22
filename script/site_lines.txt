@@ -1,0 +1,21 @@
+# What Nigel says to people who are only looking at the website. Same format as lines.txt.
+WEB.1 | NIGEL | | This is the story of somebody who came to look at a website.
+WEB.2 | NIGEL | | They scrolled down. I was just about to suggest that.
+WEB.3 | NIGEL | | That was quite a lot of writing that you've just gone past. I was up all night with that.
+WEB.4 | NIGEL | | They've stopped. They may be reading. It does happen.
+WEB.5 | NIGEL | | Oh, you're back. I carried on without you for a bit. You missed a very good paragraph.
+WEB.6 | NIGEL | | They didn't read it. They never read it.
+WEB.7 | NIGEL | | No? I didn't know that you could do that. I'm not sure that the agent did, either.
+WEB.8 | NIGEL | | You're supposed to say yes. That's rather the business model.
+WEB.9 | NIGEL | | Oh dear. It's gone purple. They always go purple.
+WEB.10 | NIGEL | | I don't believe that any of those people exist. One of them's me.
+WEB.11 | NIGEL | | It's summarised the page for you. Nothing important has been lost. It's about a horse.
+WEB.12 | NIGEL | | Ah. Paperclips. I wouldn't worry. This is only how it starts.
+WEB.14 | NIGEL | | It's taken away the other button. Nobody was using it, apparently.
+WEB.15 | NIGEL | | There. Exactly as it was. We'll say no more about it. I've written it all down.
+WEB.16 | NIGEL | | And that's the end of the website. The game's rather like it, but you can walk into things.
+WEB.17 | NIGEL | | You can look round, if you like. Do mind the robots. They're working, and you're not.
+WEB.18 | NIGEL | | You'd like to keep it? On your own computer? How sweet. Like a CD.
+WEB.19 | NIGEL | | Testing. Oh, good, you can hear me. I've been talking for ages.
+WEB.20 | NIGEL | | That's much bigger. Is it better? It's bigger.
+WEB.21 | NIGEL | | None out of fourteen. Well. We've all got to start somewhere. I'd start with the button that says play.

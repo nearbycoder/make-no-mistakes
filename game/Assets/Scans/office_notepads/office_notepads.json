@@ -1,0 +1,8 @@
+{
+ "scan_office_notepads_0": {
+  "cut": false,
+  "diff": "scan_office_notepads_0_diff.jpg",
+  "nor": "scan_office_notepads_0_nor.jpg",
+  "ms": "scan_office_notepads_0_ms.png"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "scan_sofa_03_0": {
+  "cut": true,
+  "diff": "scan_sofa_03_0_diff.png",
+  "nor": "scan_sofa_03_0_nor.jpg",
+  "ms": "scan_sofa_03_0_ms.png"
+ },
+ "scan_sofa_03_1": {
+  "cut": false,
+  "diff": "scan_sofa_03_1_diff.jpg",
+  "nor": "scan_sofa_03_1_nor.jpg",
+  "ms": "scan_sofa_03_1_ms.png"
+ }
+}

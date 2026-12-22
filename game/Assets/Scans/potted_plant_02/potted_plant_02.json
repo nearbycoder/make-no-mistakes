@@ -1,0 +1,14 @@
+{
+ "scan_potted_plant_02_0": {
+  "cut": true,
+  "diff": "scan_potted_plant_02_0_diff.png",
+  "nor": "scan_potted_plant_02_0_nor.jpg",
+  "ms": "scan_potted_plant_02_0_ms.png"
+ },
+ "scan_potted_plant_02_1": {
+  "cut": false,
+  "diff": "scan_potted_plant_02_1_diff.jpg",
+  "nor": "scan_potted_plant_02_1_nor.jpg",
+  "ms": "scan_potted_plant_02_1_ms.png"
+ }
+}

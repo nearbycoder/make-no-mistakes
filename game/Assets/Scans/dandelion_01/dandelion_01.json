@@ -1,0 +1,8 @@
+{
+ "scan_dandelion_01_0": {
+  "cut": true,
+  "diff": "scan_dandelion_01_0_diff.png",
+  "nor": "scan_dandelion_01_0_nor.jpg",
+  "ms": "scan_dandelion_01_0_ms.png"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "scan_street_lamp_01_0": {
+  "cut": false,
+  "diff": "scan_street_lamp_01_0_diff.jpg",
+  "nor": "scan_street_lamp_01_0_nor.jpg",
+  "ms": "scan_street_lamp_01_0_ms.png"
+ },
+ "scan_street_lamp_01_1": {
+  "cut": false,
+  "diff": "scan_street_lamp_01_1_diff.jpg",
+  "nor": "scan_street_lamp_01_1_nor.jpg",
+  "ms": "scan_street_lamp_01_1_ms.png"
+ },
+ "scan_street_lamp_01_2": {
+  "cut": true,
+  "diff": "scan_street_lamp_01_2_diff.png",
+  "nor": "scan_street_lamp_01_2_nor.jpg",
+  "ms": "scan_street_lamp_01_2_ms.png"
+ }
+}

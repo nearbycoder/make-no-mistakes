@@ -1,0 +1,8 @@
+{
+ "scan_modern_coffee_table_01_0": {
+  "cut": false,
+  "diff": "scan_modern_coffee_table_01_0_diff.jpg",
+  "nor": "scan_modern_coffee_table_01_0_nor.jpg",
+  "ms": "scan_modern_coffee_table_01_0_ms.png"
+ }
+}

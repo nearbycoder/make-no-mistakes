@@ -1,0 +1,8 @@
+{
+ "scan_stationery_supplies_0": {
+  "cut": false,
+  "diff": "scan_stationery_supplies_0_diff.jpg",
+  "nor": "scan_stationery_supplies_0_nor.jpg",
+  "ms": "scan_stationery_supplies_0_ms.png"
+ }
+}

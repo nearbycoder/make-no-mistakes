@@ -1,0 +1,20 @@
+# Unity
+game/Library/
+game/Temp/
+game/Obj/
+game/Logs/
+game/UserSettings/
+game/*.csproj
+game/*.sln*
+game/.vs/
+*.blend1
+.DS_Store
+__pycache__/
+audio/.lock
+audio/vo.*of*.json
+audio/raw/
+build/
+.work/
+node_modules/
+.cache/
+dist/

@@ -1,0 +1,8 @@
+{
+ "scan_painted_wooden_bench_0": {
+  "cut": false,
+  "diff": "scan_painted_wooden_bench_0_diff.jpg",
+  "nor": "scan_painted_wooden_bench_0_nor.jpg",
+  "ms": "scan_painted_wooden_bench_0_ms.png"
+ }
+}

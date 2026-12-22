@@ -1,0 +1,20 @@
+{
+ "scan_tree_small_02_0": {
+  "cut": false,
+  "diff": "scan_tree_small_02_0_diff.jpg",
+  "nor": "scan_tree_small_02_0_nor.jpg",
+  "ms": "scan_tree_small_02_0_ms.png"
+ },
+ "scan_tree_small_02_1": {
+  "cut": false,
+  "diff": "scan_tree_small_02_1_diff.jpg",
+  "nor": "scan_tree_small_02_1_nor.jpg",
+  "ms": "scan_tree_small_02_1_ms.png"
+ },
+ "scan_tree_small_02_2": {
+  "cut": true,
+  "diff": "scan_tree_small_02_2_diff.png",
+  "nor": "scan_tree_small_02_2_nor.jpg",
+  "ms": "scan_tree_small_02_2_ms.png"
+ }
+}

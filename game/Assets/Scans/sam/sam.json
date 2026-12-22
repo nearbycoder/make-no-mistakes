@@ -1,0 +1,39 @@
+{
+ "scan_sam_human": {
+  "cut": false,
+  "diff": "scan_sam_human_diff.png",
+  "rough": 0.62,
+  "metal": 0
+ },
+ "scan_sam_male_casualsuit01": {
+  "cut": false,
+  "diff": "scan_sam_male_casualsuit01_diff.png",
+  "nor": "scan_sam_male_casualsuit01_nor.png",
+  "rough": 0.85,
+  "metal": 0
+ },
+ "scan_sam_shoes03": {
+  "cut": false,
+  "diff": "scan_sam_shoes03_diff.png",
+  "rough": 0.85,
+  "metal": 0
+ },
+ "scan_sam_short02": {
+  "cut": true,
+  "diff": "scan_sam_short02_diff.png",
+  "rough": 0.85,
+  "metal": 0
+ },
+ "scan_sam_high-poly": {
+  "cut": false,
+  "diff": "scan_sam_high-poly_diff.png",
+  "rough": 0.85,
+  "metal": 0
+ },
+ "scan_sam_eyebrow001": {
+  "cut": true,
+  "diff": "scan_sam_eyebrow001_diff.png",
+  "rough": 0.35,
+  "metal": 0
+ }
+}

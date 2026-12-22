@@ -1,0 +1,8 @@
+{
+ "scan_rubber_duck_toy_0": {
+  "cut": false,
+  "diff": "scan_rubber_duck_toy_0_diff.jpg",
+  "nor": "scan_rubber_duck_toy_0_nor.jpg",
+  "ms": "scan_rubber_duck_toy_0_ms.png"
+ }
+}

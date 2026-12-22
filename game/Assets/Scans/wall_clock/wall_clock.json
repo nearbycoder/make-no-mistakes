@@ -1,0 +1,19 @@
+{
+ "scan_wall_clock_0": {
+  "cut": false,
+  "color": [
+   0.800000011920929,
+   0.800000011920929,
+   0.800000011920929,
+   1.0
+  ],
+  "glass": true,
+  "ms": "scan_wall_clock_0_ms.png"
+ },
+ "scan_wall_clock_1": {
+  "cut": false,
+  "diff": "scan_wall_clock_1_diff.jpg",
+  "nor": "scan_wall_clock_1_nor.jpg",
+  "ms": "scan_wall_clock_1_ms.png"
+ }
+}

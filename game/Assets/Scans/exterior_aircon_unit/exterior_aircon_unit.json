@@ -1,0 +1,26 @@
+{
+ "scan_exterior_aircon_unit_0": {
+  "cut": true,
+  "diff": "scan_exterior_aircon_unit_0_diff.png",
+  "nor": "scan_exterior_aircon_unit_0_nor.jpg",
+  "ms": "scan_exterior_aircon_unit_0_ms.png"
+ },
+ "scan_exterior_aircon_unit_1": {
+  "cut": false,
+  "diff": "scan_exterior_aircon_unit_1_diff.jpg",
+  "nor": "scan_exterior_aircon_unit_1_nor.jpg",
+  "ms": "scan_exterior_aircon_unit_1_ms.png"
+ },
+ "scan_exterior_aircon_unit_2": {
+  "cut": true,
+  "diff": "scan_exterior_aircon_unit_2_diff.png",
+  "nor": "scan_exterior_aircon_unit_2_nor.jpg",
+  "ms": "scan_exterior_aircon_unit_2_ms.png"
+ },
+ "scan_exterior_aircon_unit_3": {
+  "cut": false,
+  "diff": "scan_exterior_aircon_unit_3_diff.jpg",
+  "nor": "scan_exterior_aircon_unit_3_nor.jpg",
+  "ms": "scan_exterior_aircon_unit_3_ms.png"
+ }
+}

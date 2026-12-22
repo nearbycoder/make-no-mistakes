@@ -1,0 +1,8 @@
+{
+ "scan_wooden_bookshelf_worn_0": {
+  "cut": false,
+  "diff": "scan_wooden_bookshelf_worn_0_diff.jpg",
+  "nor": "scan_wooden_bookshelf_worn_0_nor.jpg",
+  "ms": "scan_wooden_bookshelf_worn_0_ms.png"
+ }
+}

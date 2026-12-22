@@ -1,0 +1,20 @@
+{
+ "scan_modern_ceiling_lamp_01_0": {
+  "cut": false,
+  "diff": "scan_modern_ceiling_lamp_01_0_diff.jpg",
+  "nor": "scan_modern_ceiling_lamp_01_0_nor.jpg",
+  "ms": "scan_modern_ceiling_lamp_01_0_ms.png"
+ },
+ "scan_modern_ceiling_lamp_01_1": {
+  "cut": false,
+  "diff": "scan_modern_ceiling_lamp_01_1_diff.jpg",
+  "nor": "scan_modern_ceiling_lamp_01_1_nor.jpg",
+  "ms": "scan_modern_ceiling_lamp_01_1_ms.png"
+ },
+ "scan_modern_ceiling_lamp_01_2": {
+  "cut": false,
+  "diff": "scan_modern_ceiling_lamp_01_2_diff.jpg",
+  "nor": "scan_modern_ceiling_lamp_01_2_nor.jpg",
+  "ms": "scan_modern_ceiling_lamp_01_2_ms.png"
+ }
+}

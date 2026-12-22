@@ -1,0 +1,7 @@
+office,1.2,1.6,8,0,0
+choice,0,1.6,29,0,0
+silo,-400,1.6,-9.9,0,0,agi_light0+agi_light1+agi_light2+agi_light3+-agi_sheet+sheet_heap+agi_eyes
+data,2.6,1.6,89.6,0,0
+garden,-30.5,1.6,82,0,0
+red,10,1.6,68.6,0,0,cake_set
+grass,403.5,1.6,1.5,0,0

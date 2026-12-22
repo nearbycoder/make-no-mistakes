@@ -1,0 +1,8 @@
+{
+ "scan_metal_office_desk_0": {
+  "cut": false,
+  "diff": "scan_metal_office_desk_0_diff.jpg",
+  "nor": "scan_metal_office_desk_0_nor.jpg",
+  "ms": "scan_metal_office_desk_0_ms.png"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "scan_rock_07_0": {
+  "cut": false,
+  "diff": "scan_rock_07_0_diff.jpg",
+  "nor": "scan_rock_07_0_nor.jpg",
+  "ms": "scan_rock_07_0_ms.png"
+ }
+}
