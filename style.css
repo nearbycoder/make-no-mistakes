@@ -59,7 +59,7 @@ kbd { font: inherit; font-weight: 800; display: inline-grid; place-items: center
 
 .get ul { list-style: none; padding: 0; margin: 34px var(--pad) 26px; max-width: 1240px; display: flex; flex-direction: column } .get li { display: grid; grid-template-columns: minmax(150px, 1fr) 2.4fr auto; gap: 6px 28px; align-items: center; padding: 20px 0; border-top: 1px solid #ffffff1c } .get b { font: 400 30px/1.1 var(--serif) } .get span { color: var(--dim); font-size: 16px; line-height: 1.45 }
 .get li a { white-space: nowrap; font-weight: 800; color: #17120a; background: var(--amber); text-decoration: none; padding: 12px 20px; border-radius: 10px } .get li a:hover { background: #ffc872 } .get .fine { padding: 0 var(--pad) } .get li.mine { order: -1 } .get .mine b::after { content: "for you, probably"; display: block; font: 500 15px/1.5 Archivo, sans-serif; color: var(--amber) }
-footer { margin-top: clamp(80px, 10vw, 150px); padding: 30px var(--pad) 40px; background: var(--wall); color: var(--dim); font-size: 16px } footer p { margin: 0 }
+footer { margin-top: clamp(80px, 10vw, 150px); padding: 30px var(--pad) 40px; background: var(--wall); color: var(--dim); font-size: 16px } footer p { margin: 0 } footer p + p { margin-top: 10px }
 
 /* the agent, and what Nigel says about it */
 .dock { position: fixed; inset: auto 0 0; z-index: 20; pointer-events: none } .dock > * { pointer-events: auto }
